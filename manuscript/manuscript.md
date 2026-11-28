@@ -1,10 +1,13 @@
 ---
 title: "Sequence and apo-structure descriptors for cryptic binding-site prediction in human proteins"
-subtitle: "PocketShift AI · Draft for author review"
+author: "Jace E. Roman"
+affiliation: "Temple University"
+email: "jace@qevora.dev"
 geometry: margin=1in
 ---
 
-Author names, affiliations, and corresponding author are to be confirmed.
+**Jace E. Roman**  
+Temple University · Correspondence: `jace@qevora.dev`
 
 # Abstract
 
@@ -212,7 +215,13 @@ On Set A, full fusion achieved **0.183 AP** and static geometry achieved **0.226
 
 From 89 metadata-eligible chains, 26 passed structural screening. One representative per component gave 25 chains with members spanning 25 structural components. We detected zero links to development across 2,200 whole-chain and 3,225 mapped domain comparisons, and zero links in 225 whole-chain comparisons with the first external cohort. Twenty representatives had evaluable outcomes, increasing the external evidence from nine chains in four components to 29 chains in 24 components across sources. One CryptoBank and four D3PM representatives failed outcome mapping. [27]
 
-CryptoBank included 12 chains with 163 positives among 2,645 evaluated residues. Full fusion achieved **0.181 AP** versus **0.175** for static geometry, a difference of **+0.007 AP** (95% component-bootstrap interval −0.057 to 0.068). D3PM included eight chains with 124 positives among 1,529 evaluated residues. Full fusion achieved **0.275 AP** versus **0.277**, a difference of **−0.002 AP** (95% interval −0.055 to 0.054). [27]
+CryptoBank included 12 chains with 163 positives among 2,645 evaluated residues. Full fusion achieved **0.181 AP** versus **0.175** for static geometry, a difference of **+0.007 AP** (95% component-bootstrap interval −0.057 to 0.068). D3PM included eight chains with 124 positives among 1,529 evaluated residues. Full fusion achieved **0.275 AP** versus **0.277**, a difference of **−0.002 AP** (95% interval −0.055 to 0.054). In a pooled sensitivity check across all 20 components under the unified 5 Å holo ligand-contact rule (4,174 evaluated residues, 287 positives), full fusion scored **0.219 AP** versus **0.215** for static geometry, a paired difference of **+0.003 AP** (95% component-bootstrap interval −0.039 to +0.046). [27]
+
+| Source stratum | Chains (components) | Residues (positives) | Baseline AP | Static geometry AP | Full fusion AP | Full − static (95% CI) | Top model (AP) |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| CryptoBank | 12 (12) | 2,645 (163) | 0.070 | 0.175 | 0.181 | +0.007 (−0.057 to +0.068) | ESM-2 + static (0.208) |
+| D3PM | 8 (8) | 1,529 (124) | 0.108 | 0.277 | 0.275 | −0.002 (−0.055 to +0.054) | Static + network (0.317) |
+| Combined sensitivity | 20 (20) | 4,174 (287) | 0.085 | 0.215 | 0.219 | +0.003 (−0.039 to +0.046) | — |
 
 ![Expanded external human cohort and frozen model comparisons](figures/expanded_external_human.png)
 
@@ -256,9 +265,11 @@ The original human CryptoBench analysis found a 0.097 AP gain for full fusion ov
 
 **Ethics and scope.** The project used public molecular structures, protein sequences, and annotations. It involved no participant recruitment, patient records, or new wet-lab experiments.
 
-**Funding, competing interests, author contributions, and affiliations.** These declarations require author confirmation before submission.
+**Author contributions and affiliation.** Jace E. Roman (Temple University; `jace@qevora.dev`) conceived the study, directed the analysis, and wrote the manuscript.
 
-**AI use.** OpenAI Codex assisted with implementation, analysis execution, figure preparation, and drafting. The authors should review the verified artifacts and the draft before submission.
+**Funding and competing interests.** The author declares no competing interests and no external funding specific to this study.
+
+**AI use.** Automated coding and drafting assistants were used for implementation support, analysis execution, figure preparation, and manuscript editing; the author verified all artifacts and text.
 
 # References
 

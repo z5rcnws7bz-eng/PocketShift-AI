@@ -79,21 +79,13 @@
 
 \title{Sequence and apo-structure descriptors for cryptic binding-site
 prediction in human proteins}
-\usepackage{etoolbox}
-\makeatletter
-\providecommand{\subtitle}[1]{% add subtitle to \maketitle
-  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
-}
-\makeatother
-\subtitle{PocketShift AI · Draft for author review}
-\author{}
+\author{Jace E. Roman\\
+Temple University\\
+\texttt{jace@qevora.dev}}
 \date{}
 
 \begin{document}
 \maketitle
-
-Author names, affiliations, and corresponding author are to be
-confirmed.
 
 \section{Abstract}\label{abstract}
 
@@ -830,7 +822,26 @@ for static geometry, a difference of \textbf{+0.007 AP} (95\%
 component-bootstrap interval −0.057 to 0.068). D3PM included eight
 chains with 124 positives among 1,529 evaluated residues. Full fusion
 achieved \textbf{0.275 AP} versus \textbf{0.277}, a difference of
-\textbf{−0.002 AP} (95\% interval −0.055 to 0.054). {[}27{]}
+\textbf{−0.002 AP} (95\% interval −0.055 to 0.054). In a pooled
+sensitivity check across all 20 components under the unified 5 Å holo
+ligand-contact rule (4,174 evaluated residues, 287 positives), full fusion
+scored \textbf{0.219 AP} versus \textbf{0.215} for static geometry, a
+paired difference of \textbf{+0.003 AP} (95\% component-bootstrap
+interval −0.039 to +0.046). {[}27{]}
+
+{\def\LTcaptype{none}
+\begin{longtable}[]{@{}lrrrrll@{}}
+\toprule\noalign{}
+Source stratum & Chains & Residues (pos.) & Base AP & Static AP & Full AP & Full − static (95\% CI) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+CryptoBank & 12 & 2,645 (163) & 0.070 & 0.175 & 0.181 & +0.007 (−0.057 to +0.068) \\
+D3PM & 8 & 1,529 (124) & 0.108 & 0.277 & 0.275 & −0.002 (−0.055 to +0.054) \\
+Combined sensitivity & 20 & 4,174 (287) & 0.085 & 0.215 & 0.219 & +0.003 (−0.039 to +0.046) \\
+\end{longtable}
+}
 
 \pandocbounded{\includegraphics[keepaspectratio,alt={Expanded external
 human cohort and frozen model
@@ -991,13 +1002,16 @@ records are available through ACF, CryptoBank and D3PM. {[}1, 16--27{]}
 protein sequences, and annotations. It involved no participant
 recruitment, patient records, or new wet-lab experiments.
 
-\textbf{Funding, competing interests, author contributions, and
-affiliations.} These declarations require author confirmation before
-submission.
+\textbf{Author contributions and affiliation.} Jace E. Roman (Temple
+University; \texttt{jace@qevora.dev}) conceived the study, directed the
+analysis, and wrote the manuscript.
 
-\textbf{AI use.} OpenAI Codex assisted with implementation, analysis
-execution, figure preparation, and drafting. The authors should review
-the verified artifacts and the draft before submission.
+\textbf{Funding and competing interests.} The author declares no
+competing interests and no external funding specific to this study.
+
+\textbf{AI use.} Automated coding and drafting assistants were used for
+implementation support, analysis execution, figure preparation, and
+manuscript editing; the author verified all artifacts and text.
 
 \section{References}\label{references}
 
