@@ -1,0 +1,2806 @@
+[
+  {
+    "classified_observed_residues": 284,
+    "entry_response": true,
+    "key": "1BHS:A",
+    "observed_residues": 284,
+    "response_sha256": "309bd656c6dbdc43df61189203f10605e220ace9d30fc56e622234869cea4551",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.720": 284
+    }
+  },
+  {
+    "classified_observed_residues": 297,
+    "entry_response": true,
+    "key": "1BZJ:A",
+    "observed_residues": 297,
+    "response_sha256": "ad8437e470cf1f760ac0e482381980be1a9c7dfdba245d74e4fbc0a2e7553a48",
+    "split": "test",
+    "superfamilies": {
+      "3.90.190.10": 297
+    }
+  },
+  {
+    "classified_observed_residues": 250,
+    "entry_response": true,
+    "key": "1E3G:A",
+    "observed_residues": 250,
+    "response_sha256": "77c2bbb1b7b258dc9b3903cdc49ae8abaece5ebf70c4db0fd60a0e9002470123",
+    "split": "train",
+    "superfamilies": {
+      "1.10.565.10": 250
+    }
+  },
+  {
+    "classified_observed_residues": 282,
+    "entry_response": true,
+    "key": "1EFH:B",
+    "observed_residues": 282,
+    "response_sha256": "5de5a5df67307f1d7ecec7dfc9b61bb607a424b13525f88cf1c00214ea2184ad",
+    "split": "validation",
+    "superfamilies": {
+      "3.40.50.300": 282
+    }
+  },
+  {
+    "classified_observed_residues": 145,
+    "entry_response": true,
+    "key": "1F8A:B",
+    "observed_residues": 155,
+    "response_sha256": "f460ff82e5a45b5a41d86cfb665e2e9dd586b0cca8e85b821cc162ebf7ad8be8",
+    "split": "train",
+    "superfamilies": {
+      "2.20.70.10": 35,
+      "3.10.50.40": 110
+    }
+  },
+  {
+    "classified_observed_residues": 219,
+    "entry_response": true,
+    "key": "1FDP:A",
+    "observed_residues": 220,
+    "response_sha256": "2c005a6aa11ac332b4a8610a7d8b67a7f9dd0d244a2539d3aad8615d9a460aea",
+    "split": "validation",
+    "superfamilies": {
+      "2.40.10.10": 219
+    }
+  },
+  {
+    "classified_observed_residues": 290,
+    "entry_response": true,
+    "key": "1FVR:A",
+    "observed_residues": 299,
+    "response_sha256": "5d13c583b60f394ce47a89b5f6f17f0b4866643881964c922ad2fda915bf5cf5",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 204,
+      "3.30.200.20": 86
+    }
+  },
+  {
+    "classified_observed_residues": 302,
+    "entry_response": true,
+    "key": "1J8F:C",
+    "observed_residues": 303,
+    "response_sha256": "ffd70ee3f4a53f0e848d64c898b34b83dd2310319f5248d906eda05bc5384d23",
+    "split": "train",
+    "superfamilies": {
+      "3.30.1600.10": 110,
+      "3.40.50.1220": 192
+    }
+  },
+  {
+    "classified_observed_residues": 226,
+    "entry_response": true,
+    "key": "1K0N:A",
+    "observed_residues": 226,
+    "response_sha256": "e06ef2149b34824a2bebc898080075a93b824cd7a3a0b4cdb65dce319357fa85",
+    "split": "validation",
+    "superfamilies": {
+      "1.20.1050.10": 134,
+      "3.40.30.10": 92
+    }
+  },
+  {
+    "classified_observed_residues": 128,
+    "entry_response": true,
+    "key": "1KSG:B",
+    "observed_residues": 128,
+    "response_sha256": "adf556cbdbe4fe96a11ed459130d11fe71bccd551b46c279783b3c5a7924137b",
+    "split": "test",
+    "superfamilies": {
+      "2.70.50.40": 128
+    }
+  },
+  {
+    "classified_observed_residues": 259,
+    "entry_response": true,
+    "key": "1LUG:A",
+    "observed_residues": 259,
+    "response_sha256": "5b9670abfda95147dc754d50d816092b8a51242b16d9a830776a8e4a6e44d195",
+    "split": "train",
+    "superfamilies": {
+      "3.10.200.10": 259
+    }
+  },
+  {
+    "classified_observed_residues": 257,
+    "entry_response": true,
+    "key": "1MUF:A",
+    "observed_residues": 257,
+    "response_sha256": "95379f4a505a24910aa5ee364c3cf11e907ac4bce247519438845368a2f3d22d",
+    "split": "validation",
+    "superfamilies": {
+      "2.170.270.10": 144,
+      "2.20.110.10": 113
+    }
+  },
+  {
+    "classified_observed_residues": 53,
+    "entry_response": true,
+    "key": "1NBF:B",
+    "observed_residues": 347,
+    "response_sha256": "108dbc70da532327c2cb27308871eeb960f2a883d7cbb3c94d77044f90ee7059",
+    "split": "validation",
+    "superfamilies": {
+      "2.20.210.10": 53
+    }
+  },
+  {
+    "classified_observed_residues": 374,
+    "entry_response": true,
+    "key": "1ND7:A",
+    "observed_residues": 374,
+    "response_sha256": "099af575834ee11a7f2e14ee1a94ccfafdb85d30e894426248f6791578f7b70d",
+    "split": "test",
+    "superfamilies": {
+      "3.30.2160.10": 80,
+      "3.30.2410.10": 113,
+      "3.90.1750.10": 181
+    }
+  },
+  {
+    "classified_observed_residues": 121,
+    "entry_response": true,
+    "key": "1NKO:A",
+    "observed_residues": 121,
+    "response_sha256": "8af313ec530b4871fb60f78f0fb5405ebd825aa29b8ac3f5ba99d18e9eb234d6",
+    "split": "validation",
+    "superfamilies": {
+      "2.60.40.10": 121
+    }
+  },
+  {
+    "classified_observed_residues": 221,
+    "entry_response": true,
+    "key": "1NN6:A",
+    "observed_residues": 222,
+    "response_sha256": "073dc66ebed6766c8cfcdf20425eaf69827a4990dfcf53f91a7c23db9f8f9137",
+    "split": "validation",
+    "superfamilies": {
+      "2.40.10.10": 221
+    }
+  },
+  {
+    "classified_observed_residues": 165,
+    "entry_response": true,
+    "key": "1OS2:B",
+    "observed_residues": 165,
+    "response_sha256": "092d8d2c2b894b2e6975a50d2ff45d2bdac9a04304cc5ebe0eef1aba1a9aa161",
+    "split": "validation",
+    "superfamilies": {
+      "3.40.390.10": 165
+    }
+  },
+  {
+    "classified_observed_residues": 308,
+    "entry_response": true,
+    "key": "1P4O:B",
+    "observed_residues": 314,
+    "response_sha256": "b88bff2b0e37c1adfcfc8004abae490b41926cfbdab30a93ebb62daf2b2f2e7a",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 205,
+      "3.30.200.20": 103
+    }
+  },
+  {
+    "classified_observed_residues": 269,
+    "entry_response": true,
+    "key": "1P9O:A",
+    "observed_residues": 269,
+    "response_sha256": "6acf34c36c3a0b48cda70290b794dc6a063f464ccf13fc75eecbc3a6444f7401",
+    "split": "test",
+    "superfamilies": {
+      "3.40.50.10300": 269
+    }
+  },
+  {
+    "classified_observed_residues": 158,
+    "entry_response": true,
+    "key": "1PU5:C",
+    "observed_residues": 158,
+    "response_sha256": "eaf282eed91f731db2a518d68a96dca61ae8861a34b030ddec7b2d3732101c48",
+    "split": "test",
+    "superfamilies": {
+      "2.70.220.10": 158
+    }
+  },
+  {
+    "classified_observed_residues": 222,
+    "entry_response": true,
+    "key": "1Q4K:A",
+    "observed_residues": 222,
+    "response_sha256": "72d600bd34f23ee6ccd6d95b0dc18f51f2838bf1c24837a26b4c2dad436a18ac",
+    "split": "test",
+    "superfamilies": {
+      "3.30.1120.30": 222
+    }
+  },
+  {
+    "classified_observed_residues": 230,
+    "entry_response": true,
+    "key": "1QRZ:C",
+    "observed_residues": 246,
+    "response_sha256": "2fbb353be91d2e4f1fd7a365ff78607c878e668168cedb68b2f894bf3f12f78f",
+    "split": "train",
+    "superfamilies": {
+      "2.40.10.10": 230
+    }
+  },
+  {
+    "classified_observed_residues": 298,
+    "entry_response": true,
+    "key": "1RJB:A",
+    "observed_residues": 298,
+    "response_sha256": "a9d8e825a8927037822f16b2e30dd096eed0be9a3c5a3f07446e4a5e6893b7a8",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 180,
+      "3.30.200.20": 118
+    }
+  },
+  {
+    "classified_observed_residues": 150,
+    "entry_response": true,
+    "key": "1RXD:C",
+    "observed_residues": 150,
+    "response_sha256": "81a3a0bc470adb4699312a6a9340fdf70763a92462f461bc1e720530924165e9",
+    "split": "validation",
+    "superfamilies": {
+      "3.90.190.10": 150
+    }
+  },
+  {
+    "classified_observed_residues": 214,
+    "entry_response": true,
+    "key": "1S8C:C",
+    "observed_residues": 214,
+    "response_sha256": "e7b6f239f92ded68e10fcbb6c76e4ec8df7deb6886824ead45df50e39740050d",
+    "split": "validation",
+    "superfamilies": {
+      "1.20.910.10": 214
+    }
+  },
+  {
+    "classified_observed_residues": 268,
+    "entry_response": true,
+    "key": "1T8T:A",
+    "observed_residues": 268,
+    "response_sha256": "b8108b2790a440d0054dfbfafc3dd3569787d6a5eb2a51a0f74ea583f64984c1",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.300": 268
+    }
+  },
+  {
+    "classified_observed_residues": 301,
+    "entry_response": true,
+    "key": "1T9R:A",
+    "observed_residues": 301,
+    "response_sha256": "638494aa758eb84abc8bd22360373f68bb06a16d216595d755ea1063f9911dc9",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.1300.10": 301
+    }
+  },
+  {
+    "classified_observed_residues": 468,
+    "entry_response": true,
+    "key": "1TQN:A",
+    "observed_residues": 468,
+    "response_sha256": "7d40fcaf8a1e7d5c64fa8823a3cf1b2a5fbb59bc1ce2f565426df89cb6d08d1c",
+    "split": "train",
+    "superfamilies": {
+      "1.10.630.10": 468
+    }
+  },
+  {
+    "classified_observed_residues": 67,
+    "entry_response": true,
+    "key": "1U4P:A",
+    "observed_residues": 67,
+    "response_sha256": "0f9cfe81f4296f3a13db77eca0d067896a85bbfea5c63ea4b83272aec3f0156c",
+    "split": "train",
+    "superfamilies": {
+      "2.40.50.40": 67
+    }
+  },
+  {
+    "classified_observed_residues": 273,
+    "entry_response": true,
+    "key": "1VR2:A",
+    "observed_residues": 275,
+    "response_sha256": "12450cd718c3cb4805688972ee8d87a959aa61077fec02858683a5d86ae754f8",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 174,
+      "3.30.200.20": 99
+    }
+  },
+  {
+    "classified_observed_residues": 215,
+    "entry_response": true,
+    "key": "1VSN:A",
+    "observed_residues": 215,
+    "response_sha256": "49d1e3cd30d14b73061a846f819618e68262efa881561fd872457e3783d72599",
+    "split": "test",
+    "superfamilies": {
+      "3.90.70.10": 215
+    }
+  },
+  {
+    "classified_observed_residues": 315,
+    "entry_response": true,
+    "key": "1XGD:A",
+    "observed_residues": 315,
+    "response_sha256": "9b82419f97bc1b42f34f4181a50f24fe866f6971b9e42ab3041935170a8acc36",
+    "split": "test",
+    "superfamilies": {
+      "3.20.20.100": 315
+    }
+  },
+  {
+    "classified_observed_residues": 277,
+    "entry_response": true,
+    "key": "1XQZ:A",
+    "observed_residues": 277,
+    "response_sha256": "0d8ea5db7331e7badd93db201157991dd21edcaf19ed5b93b95329c46b0c0ff4",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 184,
+      "3.30.200.20": 93
+    }
+  },
+  {
+    "classified_observed_residues": 293,
+    "entry_response": true,
+    "key": "1YHV:A",
+    "observed_residues": 293,
+    "response_sha256": "82cc820ba2ab121d5d0dc838311760f53d2c6ab4798acb9d516228ca0f00e030",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 195,
+      "3.30.200.20": 98
+    }
+  },
+  {
+    "classified_observed_residues": 171,
+    "entry_response": true,
+    "key": "1YS0:A",
+    "observed_residues": 171,
+    "response_sha256": "b03403d36d78dbc2c8632f1e7300dc86f843914089be46e864cc22e5ac8a00d1",
+    "split": "train",
+    "superfamilies": {
+      "3.40.250.10": 171
+    }
+  },
+  {
+    "classified_observed_residues": 202,
+    "entry_response": true,
+    "key": "1Z7G:D",
+    "observed_residues": 202,
+    "response_sha256": "9c22179c6d76ca8ea76410d1cb7d81142fcd4f513b48ddb01ce198b45509901f",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.2020": 202
+    }
+  },
+  {
+    "classified_observed_residues": 96,
+    "entry_response": true,
+    "key": "1ZM0:A",
+    "observed_residues": 96,
+    "response_sha256": "53c8e4d8471fb92e0bee4c47423ac917b2d3224063ac66f6cfb7e35a4211906a",
+    "split": "test",
+    "superfamilies": {
+      "2.30.29.30": 96
+    }
+  },
+  {
+    "classified_observed_residues": 233,
+    "entry_response": true,
+    "key": "2B23:B",
+    "observed_residues": 233,
+    "response_sha256": "c5b829999d554aa5aa047567b1692429e5d8bffe28733592c541bdea60e5c51b",
+    "split": "train",
+    "superfamilies": {
+      "1.10.565.10": 233
+    }
+  },
+  {
+    "classified_observed_residues": 159,
+    "entry_response": true,
+    "key": "2BEI:B",
+    "observed_residues": 159,
+    "response_sha256": "e5e9a5256dbdfc8bb1818ff9368d279886815b6e199775f8d5fa4dd48f1b7a3a",
+    "split": "train",
+    "superfamilies": {
+      "3.40.630.30": 159
+    }
+  },
+  {
+    "classified_observed_residues": 211,
+    "entry_response": true,
+    "key": "2BIV:B",
+    "observed_residues": 211,
+    "response_sha256": "ad03fe32c1728491fdf2a855545de96c3762944e3e906fc9ff3d7999772df930",
+    "split": "validation",
+    "superfamilies": {
+      "2.30.30.140": 211
+    }
+  },
+  {
+    "classified_observed_residues": 273,
+    "entry_response": true,
+    "key": "2BVA:A",
+    "observed_residues": 273,
+    "response_sha256": "1c00948c85e99970a9edff359c2497898959908cba456ea9091e767b5e6f5541",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 188,
+      "3.30.200.20": 85
+    }
+  },
+  {
+    "classified_observed_residues": 348,
+    "entry_response": true,
+    "key": "2CKQ:B",
+    "observed_residues": 348,
+    "response_sha256": "b4d7660dc6366d6b6fa1dc59e9b9239eca9263025dd86caabb2bb1e3c47f3960",
+    "split": "train",
+    "superfamilies": {
+      "3.30.200.20": 81,
+      "3.90.1200.10": 267
+    }
+  },
+  {
+    "classified_observed_residues": 188,
+    "entry_response": true,
+    "key": "2CL3:A",
+    "observed_residues": 202,
+    "response_sha256": "6c6c7c7d0a116a604beb87e96da03250e86f2cc74e2ca0f4815d1eee78fa83aa",
+    "split": "validation",
+    "superfamilies": {
+      "3.90.79.10": 188
+    }
+  },
+  {
+    "classified_observed_residues": 221,
+    "entry_response": true,
+    "key": "2D0T:B",
+    "observed_residues": 374,
+    "response_sha256": "3737b517768fce6820eb0daf736f12dc95d30dd5f56190bb0762f8bb1d6f08a4",
+    "split": "train",
+    "superfamilies": {
+      "1.20.58.480": 221
+    }
+  },
+  {
+    "classified_observed_residues": 110,
+    "entry_response": true,
+    "key": "2E3K:B",
+    "observed_residues": 110,
+    "response_sha256": "a61e86c13446984f3ba5dec8b84fc16cf9b6fe2d45e220741cebd619c76eef2e",
+    "split": "validation",
+    "superfamilies": {
+      "1.20.920.10": 110
+    }
+  },
+  {
+    "classified_observed_residues": 237,
+    "entry_response": true,
+    "key": "2E3M:A",
+    "observed_residues": 237,
+    "response_sha256": "adfef95e489963e532ba7a27ffc75e91967f45cce2c10e0cf53c8edf49a3ac67",
+    "split": "train",
+    "superfamilies": {
+      "3.30.530.20": 237
+    }
+  },
+  {
+    "classified_observed_residues": 279,
+    "entry_response": true,
+    "key": "2EXX:B",
+    "observed_residues": 279,
+    "response_sha256": "6b6688ed1e155627d877f644c3f22b360179f54c73b7c4f35af290ecedfb14b1",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.720": 193,
+      "3.90.25.10": 86
+    }
+  },
+  {
+    "classified_observed_residues": 224,
+    "entry_response": true,
+    "key": "2FIM:A",
+    "observed_residues": 224,
+    "response_sha256": "07302ebfe41b093e08a6154a4f1d9646c80853f03b7e26f001f15f9cd66d5163",
+    "split": "train",
+    "superfamilies": {
+      "3.20.90.10": 224
+    }
+  },
+  {
+    "classified_observed_residues": 133,
+    "entry_response": true,
+    "key": "2FRS:B",
+    "observed_residues": 133,
+    "response_sha256": "23c4fd346e0eb072995a0dd21cfa162b1365a8b6ff12e7c44d979220a20cbcf0",
+    "split": "train",
+    "superfamilies": {
+      "2.40.128.20": 133
+    }
+  },
+  {
+    "classified_observed_residues": 256,
+    "entry_response": true,
+    "key": "2H6D:A",
+    "observed_residues": 256,
+    "response_sha256": "a84f7e333733167bc8f7e6eebf7e6757522379b76d8e99b4aa4bb43d1b92c4de",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 170,
+      "3.30.200.20": 86
+    }
+  },
+  {
+    "classified_observed_residues": 283,
+    "entry_response": true,
+    "key": "2HE7:A",
+    "observed_residues": 283,
+    "response_sha256": "064e94b5d3e03043e3afa431a8efe0606fa7f73d14af09ee5fb51185e612ddab",
+    "split": "validation",
+    "superfamilies": {
+      "1.20.80.10": 108,
+      "2.30.29.30": 95,
+      "3.10.20.90": 80
+    }
+  },
+  {
+    "classified_observed_residues": 263,
+    "entry_response": true,
+    "key": "2HYY:A",
+    "observed_residues": 263,
+    "response_sha256": "6cab6f3a7d2e50571ee6ea5dc03e1dda6d3311893d82ae4dedcfe030e007c666",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 181,
+      "3.30.200.20": 82
+    }
+  },
+  {
+    "classified_observed_residues": 286,
+    "entry_response": true,
+    "key": "2I3R:A",
+    "observed_residues": 286,
+    "response_sha256": "072a17527c73077290001a19cef3444bd6f7b3d4e31f317de8d1ac27e9bf3be8",
+    "split": "test",
+    "superfamilies": {
+      "3.90.190.10": 286
+    }
+  },
+  {
+    "classified_observed_residues": 343,
+    "entry_response": true,
+    "key": "2I6A:B",
+    "observed_residues": 343,
+    "response_sha256": "250cb48ae8d56e4ed6a1c23d3b2ed02867b59dedab039a54fac24bc74e9070ad",
+    "split": "train",
+    "superfamilies": {
+      "3.30.1110.10": 63,
+      "3.40.1190.20": 280
+    }
+  },
+  {
+    "classified_observed_residues": 360,
+    "entry_response": true,
+    "key": "2JDW:A",
+    "observed_residues": 360,
+    "response_sha256": "5623d5a70ee26e93fc28405815d96d90a2d0f598b2176b750a621664ff4613ea",
+    "split": "train",
+    "superfamilies": {
+      "3.75.10.10": 360
+    }
+  },
+  {
+    "classified_observed_residues": 279,
+    "entry_response": true,
+    "key": "2O8Y:A",
+    "observed_residues": 280,
+    "response_sha256": "1452438a2ab9a4f54036eadca1943b68df236fc700b3baed9f48b8bafb575248",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 189,
+      "3.30.200.20": 90
+    }
+  },
+  {
+    "classified_observed_residues": 102,
+    "entry_response": true,
+    "key": "2RFJ:B",
+    "observed_residues": 106,
+    "response_sha256": "27f06a2c176a161571337182e7d34209607c88635902d1f3b7cf99ecce6309c3",
+    "split": "test",
+    "superfamilies": {
+      "1.20.920.10": 102
+    }
+  },
+  {
+    "classified_observed_residues": 161,
+    "entry_response": true,
+    "key": "2VL2:C",
+    "observed_residues": 161,
+    "response_sha256": "311c2bdda79af3e3de1bccb3adcd8c41e6ddb24311596d172353894af0103ebb",
+    "split": "test",
+    "superfamilies": {
+      "3.40.30.10": 161
+    }
+  },
+  {
+    "classified_observed_residues": 85,
+    "entry_response": true,
+    "key": "2VYR:A",
+    "observed_residues": 85,
+    "response_sha256": "934604f797ae441305d31883d1b8605a9530c57b5119831cdcccedb6ce225e68",
+    "split": "test",
+    "superfamilies": {
+      "1.10.245.10": 85
+    }
+  },
+  {
+    "classified_observed_residues": 265,
+    "entry_response": true,
+    "key": "2W5H:A",
+    "observed_residues": 265,
+    "response_sha256": "088167e40db7554f82d6bd3593165067c6b9430fa9632595023201bab1a6fa24",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 199,
+      "3.30.200.20": 66
+    }
+  },
+  {
+    "classified_observed_residues": 480,
+    "entry_response": true,
+    "key": "2W8N:A",
+    "observed_residues": 480,
+    "response_sha256": "31c790ed48d30b325cdb10c5efc0425ad553da2d3c9b66ca817c1119100632ab",
+    "split": "test",
+    "superfamilies": {
+      "3.40.309.10": 191,
+      "3.40.605.10": 289
+    }
+  },
+  {
+    "classified_observed_residues": 178,
+    "entry_response": true,
+    "key": "2X36:D",
+    "observed_residues": 178,
+    "response_sha256": "d0266632dfcc0fd072d6cd2adcb5e68dcb5a60530b83c657370379ba8e5b1a43",
+    "split": "train",
+    "superfamilies": {
+      "3.30.230.10": 178
+    }
+  },
+  {
+    "classified_observed_residues": 229,
+    "entry_response": true,
+    "key": "2X47:A",
+    "observed_residues": 229,
+    "response_sha256": "98797ae197447a0049cccfa91de584e4a2c3d8914640a70969caa3d4b065336c",
+    "split": "test",
+    "superfamilies": {
+      "3.40.220.10": 229
+    }
+  },
+  {
+    "classified_observed_residues": 394,
+    "entry_response": true,
+    "key": "2XE6:A",
+    "observed_residues": 413,
+    "response_sha256": "c9a5ce757fd93226bbbbe281fa86efa36379c9dd5ce49812d158ceb7d2fec487",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.1260": 394
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "2XTP:A",
+    "observed_residues": 221,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 276,
+    "entry_response": true,
+    "key": "2Y7A:B",
+    "observed_residues": 276,
+    "response_sha256": "2c0c7427d40ebb6c496b98ad1ca807b3ddb93bbcc166a1ddafa69783bd135ffa",
+    "split": "train",
+    "superfamilies": {
+      "3.90.550.10": 276
+    }
+  },
+  {
+    "classified_observed_residues": 199,
+    "entry_response": true,
+    "key": "2YD5:A",
+    "observed_residues": 199,
+    "response_sha256": "21ee4fbfd16025d2c921c95f7146133f92a336aeb071826154fc25059f6fbc0f",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 199
+    }
+  },
+  {
+    "classified_observed_residues": 266,
+    "entry_response": true,
+    "key": "2YJR:A",
+    "observed_residues": 278,
+    "response_sha256": "decb963d98366118a4c271089ed586efecbb1e25efdf3285b20e2b3a426c105f",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 176,
+      "3.30.200.20": 90
+    }
+  },
+  {
+    "classified_observed_residues": 120,
+    "entry_response": true,
+    "key": "2Z15:B",
+    "observed_residues": 120,
+    "response_sha256": "f52b39838e7f6f444e6dd212bc31779f3f6a360742e39b0546140995688c9367",
+    "split": "train",
+    "superfamilies": {
+      "3.90.640.90": 120
+    }
+  },
+  {
+    "classified_observed_residues": 164,
+    "entry_response": true,
+    "key": "2Z6W:B",
+    "observed_residues": 164,
+    "response_sha256": "c2ee6566402b2739eab2c379d99dee6d9e3560c5d9e4c362f7ebaa7d367f50be",
+    "split": "train",
+    "superfamilies": {
+      "2.40.100.10": 164
+    }
+  },
+  {
+    "classified_observed_residues": 290,
+    "entry_response": true,
+    "key": "3A7G:A",
+    "observed_residues": 290,
+    "response_sha256": "e7fe1751d2a293289b2f06315b2975e96654a5003e2433f5c5429ca9bb361170",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 197,
+      "3.30.200.20": 93
+    }
+  },
+  {
+    "classified_observed_residues": 537,
+    "entry_response": true,
+    "key": "3B7W:A",
+    "observed_residues": 537,
+    "response_sha256": "b459f280bbe1d52f4c3e6f2041acc40762c5a8e656da9ab4e625f1b1840eac0d",
+    "split": "train",
+    "superfamilies": {
+      "3.30.300.30": 107,
+      "3.40.50.12780": 430
+    }
+  },
+  {
+    "classified_observed_residues": 289,
+    "entry_response": true,
+    "key": "3BL7:B",
+    "observed_residues": 289,
+    "response_sha256": "8a96fd0bccd6137896d4a0214696bfa1e7f8c88cde75a2b8785be3daa52353a7",
+    "split": "train",
+    "superfamilies": {
+      "3.30.200.40": 95,
+      "3.30.2240.10": 75,
+      "3.30.428.10": 119
+    }
+  },
+  {
+    "classified_observed_residues": 198,
+    "entry_response": true,
+    "key": "3BLJ:B",
+    "observed_residues": 198,
+    "response_sha256": "3ee47101165b49ba36037fc19f8e7915e0196f3f42f9699cd16c98fb543eb96a",
+    "split": "train",
+    "superfamilies": {
+      "3.90.228.10": 198
+    }
+  },
+  {
+    "classified_observed_residues": 241,
+    "entry_response": true,
+    "key": "3BN9:A",
+    "observed_residues": 241,
+    "response_sha256": "46b28686107ad462466c2f06b5c8f1ca22f0e9f68072e1b9417febd713f3f6a7",
+    "split": "train",
+    "superfamilies": {
+      "2.40.10.10": 241
+    }
+  },
+  {
+    "classified_observed_residues": 259,
+    "entry_response": true,
+    "key": "3BV9:B",
+    "observed_residues": 259,
+    "response_sha256": "88364733b7241d44a8e51d0fe496e5d9c427f2161d09c115def7428e0cf2aa7c",
+    "split": "validation",
+    "superfamilies": {
+      "2.40.10.10": 259
+    }
+  },
+  {
+    "classified_observed_residues": 258,
+    "entry_response": true,
+    "key": "3CBJ:A",
+    "observed_residues": 258,
+    "response_sha256": "f7d786f771e371397ffff9d6f2c36b02b2967419d5bf5d6e3282afde03bd0983",
+    "split": "train",
+    "superfamilies": {
+      "3.90.70.10": 258
+    }
+  },
+  {
+    "classified_observed_residues": 219,
+    "entry_response": true,
+    "key": "3CJJ:A",
+    "observed_residues": 219,
+    "response_sha256": "4853b2673975e0cea5d05b6bdcad96402b62bdc339ae6747dd6aac342453b98c",
+    "split": "validation",
+    "superfamilies": {
+      "2.60.40.10": 219
+    }
+  },
+  {
+    "classified_observed_residues": 372,
+    "entry_response": true,
+    "key": "3CVM:B",
+    "observed_residues": 372,
+    "response_sha256": "ee4f92174d5263c6b8d1e0e0bfa71717f1a87415e6f4cff9b098260b0bbe5387",
+    "split": "train",
+    "superfamilies": {
+      "2.30.39.10": 156,
+      "3.30.497.10": 216
+    }
+  },
+  {
+    "classified_observed_residues": 140,
+    "entry_response": true,
+    "key": "3DB3:A",
+    "observed_residues": 140,
+    "response_sha256": "257cf62b13e147e064211fa31b3bd00035ed4a8a7d4dce9ee2fce896e6ec72d3",
+    "split": "train",
+    "superfamilies": {
+      "2.30.30.140": 66,
+      "2.30.30.30": 74
+    }
+  },
+  {
+    "classified_observed_residues": 248,
+    "entry_response": true,
+    "key": "3DFJ:A",
+    "observed_residues": 248,
+    "response_sha256": "41e29f1cc156fd326f9de5893f0f463fd16e801e70d3189fd2660e8571385dea",
+    "split": "validation",
+    "superfamilies": {
+      "2.40.10.10": 248
+    }
+  },
+  {
+    "classified_observed_residues": 113,
+    "entry_response": true,
+    "key": "3DLM:A",
+    "observed_residues": 208,
+    "response_sha256": "97bf3bf18c5d297747805961c4963487191c03e9d0147a15b52162c7b7c152d3",
+    "split": "train",
+    "superfamilies": {
+      "2.30.30.140": 113
+    }
+  },
+  {
+    "classified_observed_residues": 134,
+    "entry_response": true,
+    "key": "3FLG:A",
+    "observed_residues": 135,
+    "response_sha256": "e086a590fed5b9fa482a6736becb1cd7395a0dedfd87fafa0ae0da04eb734997",
+    "split": "test",
+    "superfamilies": {
+      "1.10.720.50": 69,
+      "2.30.30.140": 65
+    }
+  },
+  {
+    "classified_observed_residues": 258,
+    "entry_response": true,
+    "key": "3FZO:A",
+    "observed_residues": 262,
+    "response_sha256": "d900fe4be581cf8a4178f89cee73757e13a1620c9c00c2b03fc0f787734a5faa",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 173,
+      "3.30.200.20": 85
+    }
+  },
+  {
+    "classified_observed_residues": 229,
+    "entry_response": true,
+    "key": "3H11:B",
+    "observed_residues": 229,
+    "response_sha256": "bcb0d466c9202baa30c082094254797c9a933db6754beaa08aa91f40fc4e1ebe",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.1460": 229
+    }
+  },
+  {
+    "classified_observed_residues": 180,
+    "entry_response": true,
+    "key": "3HI6:A",
+    "observed_residues": 180,
+    "response_sha256": "7a21fb4fc8014543c3299d022b7a949fe4130718d5856443d6fb1aab1990612b",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.410": 180
+    }
+  },
+  {
+    "classified_observed_residues": 445,
+    "entry_response": true,
+    "key": "3IDH:A",
+    "observed_residues": 447,
+    "response_sha256": "89e5fd6f8b1a5e10cffb5fd05068cff3381b6d7bed233439cf7568a2d61c16d1",
+    "split": "test",
+    "superfamilies": {
+      "3.30.420.40": 163,
+      "3.40.367.20": 282
+    }
+  },
+  {
+    "classified_observed_residues": 313,
+    "entry_response": true,
+    "key": "3IEC:B",
+    "observed_residues": 313,
+    "response_sha256": "2de57ebdb2054d677a4ca3876f8eee95449d85415a63eeb7039b989e7b31d8d5",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 190,
+      "1.10.8.10": 42,
+      "3.30.200.20": 81
+    }
+  },
+  {
+    "classified_observed_residues": 359,
+    "entry_response": true,
+    "key": "3JZG:A",
+    "observed_residues": 359,
+    "response_sha256": "4495130170a227b7aefe5a7edb8526cacae97f241c0b13cceb273b25edd53e19",
+    "split": "test",
+    "superfamilies": {
+      "2.130.10.10": 359
+    }
+  },
+  {
+    "classified_observed_residues": 193,
+    "entry_response": true,
+    "key": "3L15:A",
+    "observed_residues": 193,
+    "response_sha256": "4d6a57629eef7ddea21284a39706ef32acb64e9c338340d61bc0f0d8a7e1fadb",
+    "split": "validation",
+    "superfamilies": {
+      "2.70.50.80": 193
+    }
+  },
+  {
+    "classified_observed_residues": 270,
+    "entry_response": true,
+    "key": "3LCK:A",
+    "observed_residues": 271,
+    "response_sha256": "65e6a669861cde7f997bd09abf01e8edc6eeb700474447f2bbdc3945e31b1452",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 182,
+      "3.30.200.20": 88
+    }
+  },
+  {
+    "classified_observed_residues": 258,
+    "entry_response": true,
+    "key": "3MO7:A",
+    "observed_residues": 258,
+    "response_sha256": "120842d34567359320aef3dc8932193a1ba216d8f842fc17e6a45c18ce80afdd",
+    "split": "train",
+    "superfamilies": {
+      "3.20.20.70": 258
+    }
+  },
+  {
+    "classified_observed_residues": 296,
+    "entry_response": true,
+    "key": "3MP4:D",
+    "observed_residues": 296,
+    "response_sha256": "e269620521d2950f6aa0c8f03b3705ddd490b58c99c56c06f95ecee33c870ff4",
+    "split": "train",
+    "superfamilies": {
+      "3.20.20.70": 296
+    }
+  },
+  {
+    "classified_observed_residues": 275,
+    "entry_response": true,
+    "key": "3NAX:A",
+    "observed_residues": 278,
+    "response_sha256": "a03b233bbc5187c6e217f8926caff49fc114b616c22c00e3b172211e11c6230b",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 185,
+      "3.30.200.20": 90
+    }
+  },
+  {
+    "classified_observed_residues": 325,
+    "entry_response": true,
+    "key": "3OGU:A",
+    "observed_residues": 326,
+    "response_sha256": "7e70894fc873801a899766ed784664dcd607b9ae27f700a2114a85bb4627d37f",
+    "split": "train",
+    "superfamilies": {
+      "1.10.150.110": 82,
+      "1.10.150.20": 57,
+      "3.30.210.10": 63,
+      "3.30.460.10": 123
+    }
+  },
+  {
+    "classified_observed_residues": 247,
+    "entry_response": true,
+    "key": "3OY6:U",
+    "observed_residues": 247,
+    "response_sha256": "f34080d7461e7b5247bad3dffd7cedfb8c20c96a5725c544c3fd9bb53539735a",
+    "split": "train",
+    "superfamilies": {
+      "2.40.10.10": 247
+    }
+  },
+  {
+    "classified_observed_residues": 258,
+    "entry_response": true,
+    "key": "3P08:B",
+    "observed_residues": 258,
+    "response_sha256": "7c6843d57d58a092cfb68cf2757a16a6c1708bf0874b7f9966bf3df1fb420ee7",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 176,
+      "3.30.200.20": 82
+    }
+  },
+  {
+    "classified_observed_residues": 139,
+    "entry_response": true,
+    "key": "3P6E:A",
+    "observed_residues": 139,
+    "response_sha256": "b8791a58c689327da362be7d1033327c8aea94b9f8ee4d37d24811b2e1f5f694",
+    "split": "train",
+    "superfamilies": {
+      "2.40.128.20": 139
+    }
+  },
+  {
+    "classified_observed_residues": 287,
+    "entry_response": true,
+    "key": "3Q6U:A",
+    "observed_residues": 287,
+    "response_sha256": "d1b007f282f06ff6d97aa50b96a101f4ce04be2124ab69ce21bd123be678918f",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 175,
+      "3.30.200.20": 112
+    }
+  },
+  {
+    "classified_observed_residues": 98,
+    "entry_response": true,
+    "key": "3RJ3:F",
+    "observed_residues": 107,
+    "response_sha256": "bef070a8337b697d945976867498fd28e5854f5e6b85ffbc065ea632043c3baf",
+    "split": "train",
+    "superfamilies": {
+      "2.10.70.10": 98
+    }
+  },
+  {
+    "classified_observed_residues": 185,
+    "entry_response": true,
+    "key": "3RWV:A",
+    "observed_residues": 205,
+    "response_sha256": "70fc2bbdcacc6e17a7d7a0d9d535ee0bccfc86b001aa84b6fa4f06b845840916",
+    "split": "test",
+    "superfamilies": {
+      "1.10.3520.10": 185
+    }
+  },
+  {
+    "classified_observed_residues": 52,
+    "entry_response": true,
+    "key": "3S6W:A",
+    "observed_residues": 52,
+    "response_sha256": "e70d685a4e51811b8dcb2b996abf02edad67b5974f2f0bc09e07be902a90a975",
+    "split": "validation",
+    "superfamilies": {
+      "2.30.30.140": 52
+    }
+  },
+  {
+    "classified_observed_residues": 183,
+    "entry_response": true,
+    "key": "3UMI:A",
+    "observed_residues": 183,
+    "response_sha256": "deb47896851c0b02e6b984a831e67dc1b958ef31da2646bbadf67f3302736888",
+    "split": "train",
+    "superfamilies": {
+      "1.20.120.770": 183
+    }
+  },
+  {
+    "classified_observed_residues": 368,
+    "entry_response": true,
+    "key": "3V55:A",
+    "observed_residues": 368,
+    "response_sha256": "4adca9205fe41b40618c8e65b4039c57ac9abf4f770cf09270a4edbd921d51b1",
+    "split": "test",
+    "superfamilies": {
+      "2.60.40.3360": 139,
+      "3.40.50.1460": 229
+    }
+  },
+  {
+    "classified_observed_residues": 112,
+    "entry_response": true,
+    "key": "3VIA:B",
+    "observed_residues": 112,
+    "response_sha256": "6c1693e3670fa2a3948da4fd4f70c6359e5e398abef19406bc9510a90df23aa2",
+    "split": "validation",
+    "superfamilies": {
+      "2.30.29.30": 112
+    }
+  },
+  {
+    "classified_observed_residues": 330,
+    "entry_response": true,
+    "key": "3VJB:D",
+    "observed_residues": 330,
+    "response_sha256": "2dc4e534cf950eec76bc1f3fc0b37209207cd8f49382f08f0d3488f527d62065",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.600.10": 330
+    }
+  },
+  {
+    "classified_observed_residues": 347,
+    "entry_response": true,
+    "key": "3VZC:A",
+    "observed_residues": 347,
+    "response_sha256": "2565e97f7cdf37990b55df684743bdb7c768525ce07d9d44490d3ad5ee6a246d",
+    "split": "validation",
+    "superfamilies": {
+      "2.60.200.40": 202,
+      "3.40.50.10330": 145
+    }
+  },
+  {
+    "classified_observed_residues": 133,
+    "entry_response": true,
+    "key": "3W59:D",
+    "observed_residues": 133,
+    "response_sha256": "23d009ec44815d8ff2bf898b8810972322f584a9322699ad1c49403ef70de604",
+    "split": "validation",
+    "superfamilies": {
+      "2.60.120.200": 133
+    }
+  },
+  {
+    "classified_observed_residues": 272,
+    "entry_response": true,
+    "key": "3X13:A",
+    "observed_residues": 276,
+    "response_sha256": "3cd334a2889e4e9e70c9480e4555a26cf58973f84cfb633c5b9dbc42191a6d09",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 91,
+      "3.30.500.10": 181
+    }
+  },
+  {
+    "classified_observed_residues": 360,
+    "entry_response": true,
+    "key": "4D1N:A",
+    "observed_residues": 420,
+    "response_sha256": "1ca5f6c44c3948a27ea17340620a04efc1f677e9851e9bd9de3f2ee15041c5e1",
+    "split": "train",
+    "superfamilies": {
+      "3.90.1230.10": 89,
+      "3.90.340.10": 168,
+      "3.90.440.10": 103
+    }
+  },
+  {
+    "classified_observed_residues": 268,
+    "entry_response": true,
+    "key": "4DNC:B",
+    "observed_residues": 268,
+    "response_sha256": "fdae3010c1ac38ed2107ccfe208152a58723a474a6f72b6f013b1cb81e4c0191",
+    "split": "test",
+    "superfamilies": {
+      "1.10.10.10": 69,
+      "3.30.60.60": 55,
+      "3.40.630.30": 144
+    }
+  },
+  {
+    "classified_observed_residues": 278,
+    "entry_response": true,
+    "key": "4F0I:A",
+    "observed_residues": 284,
+    "response_sha256": "8c5b2db4dd0f737f1c047b5e55ea464d006a85e65f6fdc3217a587ce382df796",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 193,
+      "3.30.200.20": 85
+    }
+  },
+  {
+    "classified_observed_residues": 161,
+    "entry_response": true,
+    "key": "4GOJ:C",
+    "observed_residues": 161,
+    "response_sha256": "edc5416636ae574b70d03fe285156c1aae8bdd02b0257d67037e3cb7680df89d",
+    "split": "train",
+    "superfamilies": {
+      "2.70.50.40": 161
+    }
+  },
+  {
+    "classified_observed_residues": 475,
+    "entry_response": true,
+    "key": "4GOY:A",
+    "observed_residues": 475,
+    "response_sha256": "071548e66bb99325603d53aae0cb64a93f09a235f758d228016f8373bd12d001",
+    "split": "validation",
+    "superfamilies": {
+      "2.80.10.50": 475
+    }
+  },
+  {
+    "classified_observed_residues": 235,
+    "entry_response": true,
+    "key": "4GPI:C",
+    "observed_residues": 235,
+    "response_sha256": "16f80dea62b4a5ef6e447a4c8bd1cf87e7eb170fa2a549080e36c0c1d2ad66fd",
+    "split": "test",
+    "superfamilies": {
+      "3.40.50.1240": 235
+    }
+  },
+  {
+    "classified_observed_residues": 325,
+    "entry_response": true,
+    "key": "4HC4:A",
+    "observed_residues": 326,
+    "response_sha256": "84ca9d213d6a50284fa67b10c78cd262f88ca3ebd88fbaab63bd1bb343df0233",
+    "split": "train",
+    "superfamilies": {
+      "2.70.160.11": 186,
+      "3.40.50.150": 139
+    }
+  },
+  {
+    "classified_observed_residues": 330,
+    "entry_response": true,
+    "key": "4HON:B",
+    "observed_residues": 330,
+    "response_sha256": "b1432f6eead5d2e4b965b73227b59275324c8dd43cb6db1b4cd7073feb945732",
+    "split": "train",
+    "superfamilies": {
+      "2.60.120.650": 330
+    }
+  },
+  {
+    "classified_observed_residues": 261,
+    "entry_response": true,
+    "key": "4HZR:A",
+    "observed_residues": 261,
+    "response_sha256": "cdbfe90b15f99259e08e64ea2a2f9ffd25271aa9cd7ea6484389c642eeceb51b",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 182,
+      "3.30.200.20": 79
+    }
+  },
+  {
+    "classified_observed_residues": 320,
+    "entry_response": true,
+    "key": "4IAN:B",
+    "observed_residues": 320,
+    "response_sha256": "8127c3c906c9b23a400b6fd9a288d03280a7003c9fb32d8be0fe86dcef5ff292",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 233,
+      "3.30.200.20": 87
+    }
+  },
+  {
+    "classified_observed_residues": 192,
+    "entry_response": true,
+    "key": "4JMI:A",
+    "observed_residues": 192,
+    "response_sha256": "c2de84fc4a25e5e81ec1877eb79ab3c29f15e7689783f8de7a1eb0d7013fb4c9",
+    "split": "train",
+    "superfamilies": {
+      "1.10.1000.11": 112,
+      "1.10.220.20": 80
+    }
+  },
+  {
+    "classified_observed_residues": 87,
+    "entry_response": true,
+    "key": "4K76:C",
+    "observed_residues": 87,
+    "response_sha256": "9e92872258c02e4546cd3b0322a6afa5c9cb7565dfc73f6103304bfa89279312",
+    "split": "train",
+    "superfamilies": {
+      "2.30.42.10": 87
+    }
+  },
+  {
+    "classified_observed_residues": 470,
+    "entry_response": true,
+    "key": "4K86:A",
+    "observed_residues": 488,
+    "response_sha256": "60b20d363f6e4f77c98d14624fbe8802bd4212f7c8feab74b4814aade8b08aac",
+    "split": "validation",
+    "superfamilies": {
+      "3.30.110.30": 79,
+      "3.30.930.10": 281,
+      "3.40.50.800": 110
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "4KMY:A",
+    "observed_residues": 207,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 150,
+    "entry_response": true,
+    "key": "4KU8:A",
+    "observed_residues": 150,
+    "response_sha256": "a982269ebc89758860e8d0c32953f159cc3d545a87937d39c5b7f2eb90c0da0a",
+    "split": "train",
+    "superfamilies": {
+      "2.60.120.10": 150
+    }
+  },
+  {
+    "classified_observed_residues": 250,
+    "entry_response": true,
+    "key": "4LG4:D",
+    "observed_residues": 250,
+    "response_sha256": "910c05dc5bbf25bde994569764546f0492f0b15f6a68821c5a5867f6aae2506b",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 189,
+      "3.30.200.20": 61
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": true,
+    "key": "4LJP:A",
+    "observed_residues": 215,
+    "response_sha256": "8ca2cc59c72dbe75ad8b813ab79b288800e7679988951005af4a347380364d14",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 409,
+    "entry_response": true,
+    "key": "4MQE:A",
+    "observed_residues": 409,
+    "response_sha256": "982ad5910c53df4cde82027c410197594cb8f74b9ffb00c7f05d132bb8f0cdf2",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.2300": 409
+    }
+  },
+  {
+    "classified_observed_residues": 266,
+    "entry_response": true,
+    "key": "4MWI:A",
+    "observed_residues": 266,
+    "response_sha256": "9ed727ca8f7fefcac9a4044590746101e40146d0775a6c7ef0360d2975eb9800",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 171,
+      "3.30.200.20": 95
+    }
+  },
+  {
+    "classified_observed_residues": 193,
+    "entry_response": true,
+    "key": "4MZI:A",
+    "observed_residues": 193,
+    "response_sha256": "dde41a6534fa8e1edbac21bcf6a481aa9094b710aff6251bc5363d9419b66ba4",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.720": 193
+    }
+  },
+  {
+    "classified_observed_residues": 398,
+    "entry_response": true,
+    "key": "4N4A:A",
+    "observed_residues": 398,
+    "response_sha256": "aca712915f93f0e5fd1d090fc4b1bfa42420111a85f2b7636124b83a8b984e7d",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.12760": 398
+    }
+  },
+  {
+    "classified_observed_residues": 209,
+    "entry_response": true,
+    "key": "4N5G:B",
+    "observed_residues": 209,
+    "response_sha256": "d3803f5b9f6250dab03b0d0a05846fc46a3256923fc2192770544b772c7004ad",
+    "split": "train",
+    "superfamilies": {
+      "1.10.565.10": 209
+    }
+  },
+  {
+    "classified_observed_residues": 122,
+    "entry_response": true,
+    "key": "4NB3:B",
+    "observed_residues": 122,
+    "response_sha256": "0b48cd288d39c313e73faf769e343fee60c54652706a63724761fd8a059901b2",
+    "split": "train",
+    "superfamilies": {
+      "2.40.50.140": 122
+    }
+  },
+  {
+    "classified_observed_residues": 120,
+    "entry_response": true,
+    "key": "4NFC:A",
+    "observed_residues": 120,
+    "response_sha256": "b8c9a732fb6ab559dd89ee67f6ec5f4cb1729b9b68f9044bd798b944a932692d",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 120
+    }
+  },
+  {
+    "classified_observed_residues": 206,
+    "entry_response": true,
+    "key": "4NQT:A",
+    "observed_residues": 208,
+    "response_sha256": "fe4afd17d5b12482537c8f77f457d9312f1c2fac5bc671b45ce48a0ab283307b",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 206
+    }
+  },
+  {
+    "classified_observed_residues": 99,
+    "entry_response": true,
+    "key": "4NQV:F",
+    "observed_residues": 99,
+    "response_sha256": "18492a7fe72067c22e3608a0d9a556601cfb4ea44c056ad4a3726a444afb6ac4",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 99
+    }
+  },
+  {
+    "classified_observed_residues": 313,
+    "entry_response": true,
+    "key": "4O7D:A",
+    "observed_residues": 313,
+    "response_sha256": "33c1ee82e8971d9ee9bc8df37334e74e97ce3d51ac47876bff78422c06cf5dca",
+    "split": "train",
+    "superfamilies": {
+      "3.40.710.10": 313
+    }
+  },
+  {
+    "classified_observed_residues": 162,
+    "entry_response": true,
+    "key": "4OS8:B",
+    "observed_residues": 162,
+    "response_sha256": "a4d5edd1e792980c282546d431104bd37eb55b30cfc612494bd101e7127aa9b1",
+    "split": "train",
+    "superfamilies": {
+      "2.40.128.20": 162
+    }
+  },
+  {
+    "classified_observed_residues": 191,
+    "entry_response": true,
+    "key": "4PNT:D",
+    "observed_residues": 191,
+    "response_sha256": "21829534e80dae1906bd92b298a040dcb18087b36926656805495cbb5874a57f",
+    "split": "train",
+    "superfamilies": {
+      "3.90.228.10": 191
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "4PVR:A",
+    "observed_residues": 298,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 245,
+    "entry_response": true,
+    "key": "4PWN:A",
+    "observed_residues": 245,
+    "response_sha256": "e761d95ca11e550def58ce52c07af493e6076f7143db928ccf6eca40080a435c",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 167,
+      "3.30.200.20": 78
+    }
+  },
+  {
+    "classified_observed_residues": 106,
+    "entry_response": true,
+    "key": "4QC1:B",
+    "observed_residues": 106,
+    "response_sha256": "d8a44b510a30df64438073a58906ad7238edd22a66b379f5cadc6485220292e0",
+    "split": "train",
+    "superfamilies": {
+      "1.20.920.10": 106
+    }
+  },
+  {
+    "classified_observed_residues": 122,
+    "entry_response": true,
+    "key": "4R0X:A",
+    "observed_residues": 122,
+    "response_sha256": "ef6443811d53bf7978694b5f3d18008b64d7096fad0282c544cf04e142983eac",
+    "split": "test",
+    "superfamilies": {
+      "3.10.50.40": 122
+    }
+  },
+  {
+    "classified_observed_residues": 297,
+    "entry_response": true,
+    "key": "4RVT:B",
+    "observed_residues": 297,
+    "response_sha256": "59fcb171e079c4f9a7c599bd00f3c27d18a04323392e44d6324f1a1804c0ee76",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 204,
+      "3.30.200.20": 93
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "4WBH:A",
+    "observed_residues": 347,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 369,
+    "entry_response": true,
+    "key": "4WJX:A",
+    "observed_residues": 369,
+    "response_sha256": "3cfbf5da3efa8fd5581e053f5cb331daba499ab3796d3b7606884ff5ae1ea894",
+    "split": "train",
+    "superfamilies": {
+      "3.10.50.10": 69,
+      "3.20.20.80": 300
+    }
+  },
+  {
+    "classified_observed_residues": 259,
+    "entry_response": true,
+    "key": "4XG2:A",
+    "observed_residues": 259,
+    "response_sha256": "0c5bc4b0c4f6c1052478ba7120f3c966728575ad2d490dfd9792868c6ca73382",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 182,
+      "3.30.200.20": 77
+    }
+  },
+  {
+    "classified_observed_residues": 249,
+    "entry_response": true,
+    "key": "4XV1:B",
+    "observed_residues": 249,
+    "response_sha256": "0c8f04bda7186a0604a519399c4738ec41abc4f3da39b452fedae3a18e4a63d5",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 169,
+      "3.30.200.20": 80
+    }
+  },
+  {
+    "classified_observed_residues": 148,
+    "entry_response": true,
+    "key": "4XZP:A",
+    "observed_residues": 148,
+    "response_sha256": "501f66ee490c916b78ee7629319c140f9f50ba6b0e2a03fa65f06dc26f33cff2",
+    "split": "train",
+    "superfamilies": {
+      "2.60.120.200": 148
+    }
+  },
+  {
+    "classified_observed_residues": 130,
+    "entry_response": true,
+    "key": "4YYN:A",
+    "observed_residues": 130,
+    "response_sha256": "61bac54d498df0e26fb0eb03bd6441192b18b973a0732df8a96d8bc2f7ea8a6d",
+    "split": "train",
+    "superfamilies": {
+      "1.20.920.10": 130
+    }
+  },
+  {
+    "classified_observed_residues": 262,
+    "entry_response": true,
+    "key": "4Z49:A",
+    "observed_residues": 262,
+    "response_sha256": "e282b7b1b0fc42bb9aabd3f3e0e10a5bea31cb0871be792a84cdcc9cf43117f5",
+    "split": "train",
+    "superfamilies": {
+      "1.10.1470.20": 77,
+      "3.40.50.1820": 185
+    }
+  },
+  {
+    "classified_observed_residues": 363,
+    "entry_response": true,
+    "key": "5AJO:A",
+    "observed_residues": 495,
+    "response_sha256": "178ed9a816bd64cfe3f931f4be62b7f81b5708096e5bbd2d1c5283bf46bbbad5",
+    "split": "validation",
+    "superfamilies": {
+      "3.90.550.10": 363
+    }
+  },
+  {
+    "classified_observed_residues": 285,
+    "entry_response": true,
+    "key": "5AR2:B",
+    "observed_residues": 285,
+    "response_sha256": "1e131937faac5059a83b2bdb9c16f52ff9a7617dbcbff73ff3ae364df93fa3c0",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.510.10": 285
+    }
+  },
+  {
+    "classified_observed_residues": 173,
+    "entry_response": true,
+    "key": "5CSQ:A",
+    "observed_residues": 173,
+    "response_sha256": "66f778df2fc6c331a8909fb704ccd08517313cbd8cbc63eb510faa5836633c3c",
+    "split": "train",
+    "superfamilies": {
+      "2.40.20.10": 85,
+      "3.50.4.10": 88
+    }
+  },
+  {
+    "classified_observed_residues": 292,
+    "entry_response": true,
+    "key": "5CXY:B",
+    "observed_residues": 292,
+    "response_sha256": "e6b508c7418f91f776cb0329f065f500bb7cbbe366b477d8c259e616e4c19be4",
+    "split": "train",
+    "superfamilies": {
+      "3.90.1480.20": 292
+    }
+  },
+  {
+    "classified_observed_residues": 154,
+    "entry_response": true,
+    "key": "5D27:A",
+    "observed_residues": 154,
+    "response_sha256": "86aa6882f8759ceb3b6841b1dd5d3131b9302029d2535f2d7a80f884f7559737",
+    "split": "train",
+    "superfamilies": {
+      "2.30.29.30": 154
+    }
+  },
+  {
+    "classified_observed_residues": 249,
+    "entry_response": true,
+    "key": "5E0V:A",
+    "observed_residues": 249,
+    "response_sha256": "c486e8ff3f10076ccc81fceaf156370c695cfaadc0edd8e964da04fe853d0b73",
+    "split": "test",
+    "superfamilies": {
+      "3.70.10.10": 249
+    }
+  },
+  {
+    "classified_observed_residues": 203,
+    "entry_response": true,
+    "key": "5F3K:B",
+    "observed_residues": 203,
+    "response_sha256": "a1f4edb7b3425294ec6fd1848a29522f88806f86ca0d0f4bf4f8c4de9a706557",
+    "split": "validation",
+    "superfamilies": {
+      "3.30.565.10": 203
+    }
+  },
+  {
+    "classified_observed_residues": 113,
+    "entry_response": true,
+    "key": "5GGS:Z",
+    "observed_residues": 113,
+    "response_sha256": "e076fb3b89bf2c94cc7ebb54f3d67f8b192470e180c1a0e7fe859dc59c081189",
+    "split": "train",
+    "superfamilies": {
+      "2.60.40.10": 113
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "5GL7:A",
+    "observed_residues": 597,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 87,
+    "entry_response": true,
+    "key": "5HI5:B",
+    "observed_residues": 87,
+    "response_sha256": "41ac68798caf10a9e26f90f0fbd227d020a9fd171594344f94641942ca541d08",
+    "split": "train",
+    "superfamilies": {
+      "2.10.90.10": 87
+    }
+  },
+  {
+    "classified_observed_residues": 426,
+    "entry_response": true,
+    "key": "5HQ8:A",
+    "observed_residues": 426,
+    "response_sha256": "cf8da602f325e91f13551ac9266c390730f23f66fb04d874ee7b6d6f81608777",
+    "split": "train",
+    "superfamilies": {
+      "1.10.220.160": 86,
+      "1.25.40.10": 75,
+      "1.25.40.970": 80,
+      "2.170.270.10": 136,
+      "6.10.140.2220": 49
+    }
+  },
+  {
+    "classified_observed_residues": 259,
+    "entry_response": true,
+    "key": "5ICS:C",
+    "observed_residues": 259,
+    "response_sha256": "74d10a7f611b30d61d862b9368025122c233521dee8bc2f02bd1b8fb117ed709",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.720": 259
+    }
+  },
+  {
+    "classified_observed_residues": 213,
+    "entry_response": true,
+    "key": "5IHB:A",
+    "observed_residues": 213,
+    "response_sha256": "af4c35e64c5499758a4f2d047bfa9689a16ad23ec33eb1b136e5c103156165d1",
+    "split": "validation",
+    "superfamilies": {
+      "2.60.40.10": 213
+    }
+  },
+  {
+    "classified_observed_residues": 455,
+    "entry_response": true,
+    "key": "5K7K:A",
+    "observed_residues": 455,
+    "response_sha256": "eb50ada2e1f54a651d6d644622e7a9da10a502e19e0df5e242017a9a62961bfe",
+    "split": "train",
+    "superfamilies": {
+      "1.10.630.10": 455
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "5LOR:B",
+    "observed_residues": 291,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 85,
+    "entry_response": true,
+    "key": "5LSO:A",
+    "observed_residues": 103,
+    "response_sha256": "eae8383b07b8ce2d657c48187399037652428f45d00a4d65226c5e8210d28104",
+    "split": "train",
+    "superfamilies": {
+      "3.30.70.330": 85
+    }
+  },
+  {
+    "classified_observed_residues": 115,
+    "entry_response": true,
+    "key": "5LXH:B",
+    "observed_residues": 115,
+    "response_sha256": "b57173b707c35e87284ff79eef7e4780c8d3611ebc1ad9e72f21c7855b8ab6e1",
+    "split": "validation",
+    "superfamilies": {
+      "3.10.20.90": 115
+    }
+  },
+  {
+    "classified_observed_residues": 595,
+    "entry_response": true,
+    "key": "5NIA:A",
+    "observed_residues": 609,
+    "response_sha256": "96b268766125f9558f3a079e257cec4ec27c55e1011a06636c0b8e24ddd1719a",
+    "split": "train",
+    "superfamilies": {
+      "1.10.390.10": 157,
+      "1.25.40.320": 148,
+      "2.60.40.1730": 193,
+      "3.30.2010.30": 97
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "5NIN:B",
+    "observed_residues": 141,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 336,
+    "entry_response": true,
+    "key": "5NZX:A",
+    "observed_residues": 336,
+    "response_sha256": "a87201d9aa03201e6b12b600b8d9b69868870f0572fb97eb90f43a397f9f96d5",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.12650": 142,
+      "3.60.15.10": 194
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "5RAR:B",
+    "observed_residues": 344,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 147,
+    "entry_response": true,
+    "key": "5T7T:A",
+    "observed_residues": 147,
+    "response_sha256": "5e5f6c852d7e56352d7a0563a3ec57c40c16345839d07ef907a6806c94cc9a87",
+    "split": "train",
+    "superfamilies": {
+      "2.60.120.200": 147
+    }
+  },
+  {
+    "classified_observed_residues": 166,
+    "entry_response": true,
+    "key": "5TC0:B",
+    "observed_residues": 250,
+    "response_sha256": "45a1a3050124008e068d0febc65f6ed2da939267360f7ef19107ba7a1fbe6529",
+    "split": "test",
+    "superfamilies": {
+      "1.10.510.10": 166
+    }
+  },
+  {
+    "classified_observed_residues": 284,
+    "entry_response": true,
+    "key": "5UZV:Z",
+    "observed_residues": 348,
+    "response_sha256": "441d767300e4a38c13a3a221b8cf8de5c41cc7e2139fd50286b9f373d67b565a",
+    "split": "validation",
+    "superfamilies": {
+      "1.10.150.20": 78,
+      "3.40.50.1010": 206
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": true,
+    "key": "5V1Y:C",
+    "observed_residues": 72,
+    "response_sha256": "2f21e8ce8e5e7dec0c37b78c39cd7fbc6cbc8a5ec515c84aa799a5ff6ade71c7",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 302,
+    "entry_response": true,
+    "key": "5WBM:B",
+    "observed_residues": 302,
+    "response_sha256": "8be9a2695ba3f7d1ee2b155c445217736e14fee6378de3899256a9d92805064d",
+    "split": "test",
+    "superfamilies": {
+      "3.40.1190.20": 302
+    }
+  },
+  {
+    "classified_observed_residues": 127,
+    "entry_response": true,
+    "key": "5X1O:B",
+    "observed_residues": 127,
+    "response_sha256": "0f18d9a51b173f589bf324d4441d49f8d7f2801f5c2449d057e143f76768fabc",
+    "split": "train",
+    "superfamilies": {
+      "2.80.10.50": 127
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "5ZIC:B",
+    "observed_residues": 496,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6AA3:A",
+    "observed_residues": 162,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6ACE:A",
+    "observed_residues": 267,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 448,
+    "entry_response": true,
+    "key": "6BN5:B",
+    "observed_residues": 448,
+    "response_sha256": "21a9fb6946b2c6222b5873da37e7fa50a7766afa36c1ab505f6a5224a5fe266a",
+    "split": "validation",
+    "superfamilies": {
+      "3.30.505.10": 171,
+      "3.90.190.10": 277
+    }
+  },
+  {
+    "classified_observed_residues": 128,
+    "entry_response": true,
+    "key": "6BTY:B",
+    "observed_residues": 128,
+    "response_sha256": "e25fc3ac781bf7623bd254e5daf7e4959ccc50fa02c23595b668f63e1bf98c93",
+    "split": "test",
+    "superfamilies": {
+      "2.60.40.150": 128
+    }
+  },
+  {
+    "classified_observed_residues": 245,
+    "entry_response": true,
+    "key": "6CFS:A",
+    "observed_residues": 245,
+    "response_sha256": "621bfd30dbca181f5bdb7faa638da1b26410eb10a533ba7a4129db698fa34015",
+    "split": "train",
+    "superfamilies": {
+      "3.30.1240.20": 102,
+      "3.40.50.1000": 143
+    }
+  },
+  {
+    "classified_observed_residues": 350,
+    "entry_response": true,
+    "key": "6CJF:A",
+    "observed_residues": 350,
+    "response_sha256": "a104d0a2edaccee6f85191f0a153584cf8454d5d2054613d966823f6c17f3cc5",
+    "split": "validation",
+    "superfamilies": {
+      "3.20.20.70": 350
+    }
+  },
+  {
+    "classified_observed_residues": 119,
+    "entry_response": true,
+    "key": "6CO1:F",
+    "observed_residues": 119,
+    "response_sha256": "f2f5fbb244caa3326612e2674954febbd550e5f9fa96aab6807acec2992b7b48",
+    "split": "train",
+    "superfamilies": {
+      "2.30.30.140": 54,
+      "2.30.30.30": 65
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6CQE:B",
+    "observed_residues": 287,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 206,
+    "entry_response": true,
+    "key": "6CSW:C",
+    "observed_residues": 319,
+    "response_sha256": "158c4bcaeb455727e2924a5ed20a9a53809db13ba13781742225238abfdb37d8",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 206
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6DDL:B",
+    "observed_residues": 469,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6DU4:A",
+    "observed_residues": 287,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6EIF:B",
+    "observed_residues": 338,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 245,
+    "entry_response": true,
+    "key": "6EQJ:A",
+    "observed_residues": 245,
+    "response_sha256": "ec3773d494d3d22fcf52db15adfb8be6559d594b7ecb93d8d764a3571e304340",
+    "split": "test",
+    "superfamilies": {
+      "3.90.550.10": 245
+    }
+  },
+  {
+    "classified_observed_residues": 252,
+    "entry_response": true,
+    "key": "6ESN:A",
+    "observed_residues": 252,
+    "response_sha256": "4018084728ac15b5f5f99a1a40c3b3d7aa145961a05c4667d9f4cb89562e5225",
+    "split": "train",
+    "superfamilies": {
+      "1.10.565.10": 252
+    }
+  },
+  {
+    "classified_observed_residues": 235,
+    "entry_response": true,
+    "key": "6F4M:A",
+    "observed_residues": 235,
+    "response_sha256": "41b9d3c50f3d77791cf2619ddfae1ed8e25357c328ff51040c0fe1ec2beef216",
+    "split": "train",
+    "superfamilies": {
+      "2.60.120.650": 235
+    }
+  },
+  {
+    "classified_observed_residues": 373,
+    "entry_response": true,
+    "key": "6F56:B",
+    "observed_residues": 373,
+    "response_sha256": "e8396ec7d95f024f570d82232d48c2669eb1a98c876be0c99c98068e8517e39d",
+    "split": "validation",
+    "superfamilies": {
+      "3.40.630.170": 373
+    }
+  },
+  {
+    "classified_observed_residues": 319,
+    "entry_response": true,
+    "key": "6G6Y:A",
+    "observed_residues": 319,
+    "response_sha256": "fcb1f2c7cc4cd8d4e6fc609f47ff03bf1bd7b378108908f0443d9e0eef9383b2",
+    "split": "test",
+    "superfamilies": {
+      "3.40.850.10": 319
+    }
+  },
+  {
+    "classified_observed_residues": 121,
+    "entry_response": true,
+    "key": "6G9Z:A",
+    "observed_residues": 121,
+    "response_sha256": "f7c2a0bc428e5935e9bb4503b5e685cc5bee9f91ff669788cc51f07614cd2224",
+    "split": "train",
+    "superfamilies": {
+      "3.30.428.10": 121
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6HEI:A",
+    "observed_residues": 346,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 231,
+    "entry_response": true,
+    "key": "6HL0:A",
+    "observed_residues": 231,
+    "response_sha256": "bddd49e7ba36a05e3df41a5ee3a0c7b13f3c4f0b4bf4c454bd7f9f1c4cf96b43",
+    "split": "train",
+    "superfamilies": {
+      "1.10.565.10": 231
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6I1S:A",
+    "observed_residues": 322,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 316,
+    "entry_response": true,
+    "key": "6I5G:B",
+    "observed_residues": 316,
+    "response_sha256": "7a181dd062ead1a970504dc1497424514e411e7d8dbcd97e07fba78a3b6d390e",
+    "split": "train",
+    "superfamilies": {
+      "3.40.50.1820": 316
+    }
+  },
+  {
+    "classified_observed_residues": 227,
+    "entry_response": true,
+    "key": "6ISU:A",
+    "observed_residues": 227,
+    "response_sha256": "e27c6be6d2bf2df309f28fd71bc174eb92e7af1b9ec807a46a0c50a64b68234f",
+    "split": "test",
+    "superfamilies": {
+      "3.40.532.10": 227
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6KYQ:A",
+    "observed_residues": 318,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6L1I:B",
+    "observed_residues": 68,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6LIO:B",
+    "observed_residues": 371,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6NFL:A",
+    "observed_residues": 182,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6O4F:H",
+    "observed_residues": 509,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6OAH:F",
+    "observed_residues": 343,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6P5B:C",
+    "observed_residues": 148,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6PLF:B",
+    "observed_residues": 292,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6PUV:A",
+    "observed_residues": 121,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6Q6J:A",
+    "observed_residues": 220,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 376,
+    "entry_response": true,
+    "key": "6Q8Z:D",
+    "observed_residues": 376,
+    "response_sha256": "cbc6854b7b9def426c9d4b27775a06dcfbfd45e9ebba2041daf405949f196106",
+    "split": "train",
+    "superfamilies": {
+      "3.30.230.10": 206,
+      "3.30.70.890": 170
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6QB5:D",
+    "observed_residues": 305,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 189,
+    "entry_response": true,
+    "key": "6QFL:A",
+    "observed_residues": 287,
+    "response_sha256": "a2ba3406bac7d95685ce294b2c8817803c6e8c30d1b7020890d17c85d197642e",
+    "split": "train",
+    "superfamilies": {
+      "1.10.510.10": 189
+    }
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6QLB:C",
+    "observed_residues": 173,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6TBT:B",
+    "observed_residues": 123,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6TX0:B",
+    "observed_residues": 479,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6VLE:A",
+    "observed_residues": 460,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6W3C:C",
+    "observed_residues": 404,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6XL4:C",
+    "observed_residues": 302,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6XUE:A",
+    "observed_residues": 516,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6Z6Z:A",
+    "observed_residues": 172,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "6ZDC:A",
+    "observed_residues": 350,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7AQB:B",
+    "observed_residues": 274,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7AV9:AAA",
+    "observed_residues": 124,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7BN2:BBB",
+    "observed_residues": 361,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7BTC:B",
+    "observed_residues": 169,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7DJN:A",
+    "observed_residues": 561,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7EGU:A",
+    "observed_residues": 248,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7F2M:B",
+    "observed_residues": 323,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7FT3:A",
+    "observed_residues": 191,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7G8E:B",
+    "observed_residues": 245,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7JHK:D",
+    "observed_residues": 330,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7KQL:T",
+    "observed_residues": 110,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7L8Q:A",
+    "observed_residues": 165,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7M2G:A",
+    "observed_residues": 130,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7N6Z:A",
+    "observed_residues": 312,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7NDL:B",
+    "observed_residues": 655,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7R00:AAA",
+    "observed_residues": 130,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7RX7:A",
+    "observed_residues": 204,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7S5G:A",
+    "observed_residues": 92,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7SE6:A",
+    "observed_residues": 229,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7UJR:A",
+    "observed_residues": 268,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7XGF:E",
+    "observed_residues": 151,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7YJC:A",
+    "observed_residues": 381,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "7YMF:A",
+    "observed_residues": 263,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8B9P:A",
+    "observed_residues": 596,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "test",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8BDI:I",
+    "observed_residues": 142,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8C3U:A",
+    "observed_residues": 152,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8CQL:B",
+    "observed_residues": 88,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8ELM:A",
+    "observed_residues": 205,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8FMU:B",
+    "observed_residues": 174,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8G25:H",
+    "observed_residues": 218,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8GHC:B",
+    "observed_residues": 648,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8H0N:B",
+    "observed_residues": 217,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8I7X:C",
+    "observed_residues": 162,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8J1K:A",
+    "observed_residues": 198,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8JIS:R",
+    "observed_residues": 386,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8PFP:A",
+    "observed_residues": 409,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8T2L:A",
+    "observed_residues": 126,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "validation",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "8VDY:A",
+    "observed_residues": 109,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  },
+  {
+    "classified_observed_residues": 0,
+    "entry_response": false,
+    "key": "9BHR:B",
+    "observed_residues": 299,
+    "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "split": "train",
+    "superfamilies": {}
+  }
+]

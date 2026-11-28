@@ -1,0 +1,65 @@
+{
+  "cath": {
+    "development_with_mappings": 149,
+    "heldout_sharing_superfamily": 19,
+    "heldout_with_both_flags": 15,
+    "heldout_with_either_flag": 26,
+    "heldout_with_mappings": 35,
+    "pairs_sharing_superfamily": 185,
+    "shared_superfamilies": [
+      "1.10.510.10",
+      "1.20.920.10",
+      "2.30.29.30",
+      "2.30.30.140",
+      "2.70.50.40",
+      "3.10.50.40",
+      "3.30.200.20",
+      "3.40.1190.20",
+      "3.40.30.10",
+      "3.40.50.1460",
+      "3.40.630.30",
+      "3.90.190.10",
+      "3.90.550.10",
+      "3.90.70.10"
+    ],
+    "source": "https://www.ebi.ac.uk/pdbe/api/v2/mappings/cath"
+  },
+  "frozen_cohort_sha256": "ff12db8ad02a692a6b6b0aae266cba31cd5b473bcdbace978e44c37b5382caf4",
+  "frozen_predictions_sha256": "2b62634846a6595bd6553f22a196d76e9eab1b0a9207688683549ed672534729",
+  "historical_pretraining_proxy": {
+    "actual_checkpoint_training_membership_verified": false,
+    "canonical_available": 47,
+    "canonical_exact_full_matches": 2,
+    "construct_exact_contiguous_matches_including_full": 11,
+    "construct_ge_95_identity_ge_90_coverage": 46,
+    "heldout_examined": 47,
+    "release": "2021_04",
+    "source": "https://rest.uniprot.org/unisave"
+  },
+  "post_hoc_frozen_scores": {
+    "either_structural_or_cath_flag": {
+      "full_macro_ap": 0.4158643819084481,
+      "n": 26,
+      "static_macro_ap": 0.27200918786511963
+    },
+    "neither_flag_with_a_cath_mapping": {
+      "full_macro_ap": 0.20498916323974828,
+      "n": 14,
+      "static_macro_ap": 0.16635816084194607
+    },
+    "neither_flag_without_a_cath_mapping": {
+      "full_macro_ap": 0.2511302385396748,
+      "n": 7,
+      "static_macro_ap": 0.21426142940857754
+    }
+  },
+  "structural_comparison": {
+    "comparison_pairs": 10105,
+    "cutoff": 0.5,
+    "heldout_with_high_similarity": 22,
+    "high_similarity_pairs": 256,
+    "normalization": "minimum of TM-scores normalized independently to each observed chain length",
+    "program": "US-align",
+    "upstream_commit": "23f14ffcf8647f2dc1c0e01043db3a7f3a661c28"
+  }
+}

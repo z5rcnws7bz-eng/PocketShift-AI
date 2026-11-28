@@ -1,0 +1,174 @@
+---
+title: "Sequence and apo-structure descriptors for cryptic binding-site prediction in human proteins"
+subtitle: "PocketShift AI · Draft for author review"
+geometry: margin=1in
+---
+
+Author names, affiliations, and corresponding author are to be confirmed.
+
+# Abstract
+
+**Background.** Ligand-associated conformations can expose binding regions that are difficult to identify in a single apo structure. Protein language model embeddings and structural descriptors may improve residue ranking, but benchmark relatedness and pretraining exposure complicate interpretation.
+
+**Methods.** We compared eight logistic models on a human subset of CryptoBench. Development and test partitions were separated by components based on RCSB 30% sequence clusters, exact sequences, UniProt accessions, and co-occurring annotated chains. The primary comparison was full fusion of frozen ESM-2 embeddings, apo C$\alpha$ geometry, and harmonic network features versus a static model selected on validation. A retrospective audit assessed whole-chain similarity with US-align, domain homology with CATH, and historical canonical sequence availability in the UniRef source-release period.
+
+**Results.** Across 47 held-out apo structures, full fusion achieved macro per-protein average precision (AP) of 0.329 versus 0.232 for static geometry. The paired gain was 0.097 AP (95% family-bootstrap interval 0.044 to 0.153). Adding harmonic features to ESM-2 plus geometry gave a smaller gain of 0.006 AP (95% interval −0.002 to 0.015). Validation-fitted calibration slightly increased full-model Brier error. Twenty-six held-out chains shared high whole-chain similarity, a CATH homologous superfamily, or both with development. Forty-six deposited constructs closely aligned to their historical UniProtKB counterparts. Actual exposure of the ESM-2 checkpoint remains unresolved.
+
+**Conclusions.** Sequence embeddings and apo geometry improved annotation ranking in this human benchmark subset. Structural relatedness and possible pretraining exposure constrain claims about generalization to unseen folds or sequences.
+
+# Introduction
+
+A protein can adopt multiple conformations, and ligand binding can stabilize a state in which a binding region is accessible. A static apo structure may therefore offer limited information about a cryptic site. PocketMiner demonstrated that a graph model can learn cryptic-site predictions from simulation-derived supervision and make predictions from a single structure. CryptoBench provides paired experimental structures and an annotation strategy for evaluating those predictions. Its method-specific evaluation subsets also illustrate why comparative models should be tested on the same proteins and labels. [1, 2]
+
+Sequence embeddings may complement apo geometry. CryptoBench includes a protein language model comparator. UniPocket uses frozen embeddings for general ligand-binding and cryptic-site prediction, and Seq2Pocket examines spatially consistent predictions based on sequence representations. The contribution tested here is the incremental value of predefined feature groups on the same human apo structures, together with an audit of the remaining dependencies between benchmark partitions. [1, 3, 4]
+
+BACE1 provides an Alzheimer-associated example with experimentally resolved apo and inhibitor-bound structures. Conformational changes in the BACE1 active-site region and a BACE1 cryptic pocket have been investigated previously. Clinical studies of BACE inhibition illustrate the distance between evidence at the molecular level and benefit to patients. We use BACE1 to demonstrate structural mapping and describe two deposits. We evaluate model performance separately in the human benchmark cohort. [5–7]
+
+We asked whether combining sequence embeddings, apo geometry, and harmonic network features improves residue ranking over a development-selected static comparator. Secondary questions concerned the incremental contribution of the feature blocks, the out-of-sample Brier error after validation calibration, and possible residual structural and historical-sequence overlap.
+
+# Methods
+
+## Benchmark and cohort
+
+We used the official CryptoBench annotation and fold files [1], with pinned SHA-256 digests. The original annotation links apo entries and chains to holo-associated residue selections. For the audit we preserved the official folds and expanded multi-chain annotation labels against deposited author-chain records. We mapped the chains to polymer entities and a dated RCSB 30% sequence-cluster snapshot. This resource defines an operational sequence-family grouping. It does not assign evolutionary relationships to all structural domains. [8]
+
+The modeling cohort consisted of entries with one annotated apo chain, one matching human UniProt accession, a mapped sequence cluster, and 40–700 standard amino acids in the deposited construct. BACE1 was reserved for the separate structural comparison. Family components linked chains by RCSB cluster, exact deposited sequence, shared UniProt accession, or co-occurrence in the same annotated apo entry. We formed these components across the source data before selecting eligible human chains. The holdout retained eligible official test entries. Development entries in any component present in official test were removed. Validation used eligible entries in the original train-0 fold. Training used eligible entries from the other development folds after removing validation components. [16]
+
+![Study workflow and model design](figures/study_design.png)
+
+**Figure 1.** Executed PocketShift workflow and model design. The retrospective structural audit followed frozen holdout scoring.
+
+## Coordinate mapping and study outcome
+
+We used model 1 of each deposited apo chain. An observed C$\alpha$ atom was retained when its polymer position and residue identity agreed with the deposited construct and its author residue identifier was unambiguous. Alternate locations were resolved by highest occupancy with a deterministic tie-break. Author identifiers retained insertion codes.
+
+An observed residue was positive if it appeared in the union of upstream apo pocket selections for that chain. Other observed residues served as comparison labels. Some may be involved in unannotated binding sites. The outcome describes recovery of curated positives under the benchmark annotation procedure. Holo structures and labels contributed only to the upstream definition of the outcome. The predictors used sequence and apo coordinates. Development labels were staged separately for fitting. Holdout scores were written and hashed before the test labels were mapped for evaluation. [1, 16, 17]
+
+## Features and model fitting
+
+The residue-identity baseline used one-hot amino-acid features. The sequence block used the frozen six-layer, eight-million-parameter ESM-2 checkpoint esm2_t6_8M_UR50D, pinned to its distributed revision. It returned 320 features for each deposited sequence position. Embeddings were matched to observed apo residues by deposited sequence position. [9, 10]
+
+The static block used C$\alpha$ contact counts at 6, 8, 10, 12, and 16 Å, distance to the chain centroid, the nearest nonlocal C$\alpha$ distance, and the mean of the five nearest nonlocal C$\alpha$ distances. Nonlocal neighbors were separated by more than three construct positions. The contact-count comparator used the first five features. For harmonic features, we formed C$\alpha$ contact graphs at 8 and 12 Å and diagonalized their Laplacians. At each cutoff we retained the inverse-eigenvalue-weighted squared contribution of all positive modes, the contribution of the ten lowest positive modes, and the mean contribution of neighboring residues. These are harmonic descriptors of one observed apo coordinate set. No experimental ensemble, simulated trajectory, or pocket-opening population was estimated. [11]
+
+Eight standardized L2-regularized logistic models used fixed inverse regularization C = 0.1 and unweighted training residues. Feature combinations were residue identity, ESM-2, contact counts, static geometry, harmonic networks, ESM-2 plus static geometry, static geometry plus harmonic networks, and full fusion. The model with higher validation macro AP among the two static candidates served as the primary comparator. We fit a separate logistic calibration transform on validation decision scores for each model. AP was computed on raw model rankings, and Brier error was computed on raw and calibrated probabilities. [16]
+
+## Metrics and uncertainty
+
+We computed non-interpolated AP separately for each structure with at least one mapped positive and one comparison residue. Each evaluable structure contributed equally to macro AP. Under a constant score, its AP is the fraction of observed positive residues. For probability error we computed residue-weighted Brier score. The reliability diagram used ten equal-width probability bins.
+
+The primary effect was the paired mean per-protein AP change between full fusion and the selected static comparator. The 95% percentile interval resampled entire held-out sequence-family components 2,000 times. Three secondary contrasts tested adding ESM-2 to static and harmonic features, adding static geometry to ESM-2, and adding harmonic features to ESM-2 plus static geometry. Secondary inference used 2,000 two-sided family-level sign-flip draws with Holm adjustment. The seed was 20261128. The notebook workflow fixed the comparison and generated a lock before test outcomes were evaluated. [16, 17]
+
+The four-panel performance figure also shows pooled residue precision–recall and selective Brier error after calibration. The precision–recall curves weight residues in the pooled test set. For selective Brier error, we retained residues in decreasing order of the absolute difference between the calibrated probability and 0.5, kept tied scores together, and displayed coverage from 5% to 100%. These are descriptive plots of frozen predictions. The pooled metric differs from the prespecified macro per-protein endpoint.
+
+## Retrospective structural and pretraining audits
+
+We compared every held-out apo chain with every training and validation chain using pinned US-align source and the same observed C$\alpha$ atoms used in preprocessing. A whole-chain similarity flag required both length-normalized TM-scores to be at least 0.50. We independently checked PDBe mappings to CATH homologous superfamilies. A domain assignment had to match the deposited author and label chain identifiers and overlap at least one observed position. The same complete CATH code in a held-out and development chain was a domain-homology flag. An unassigned chain has unknown CATH status. This design distinguishes global topology similarity from annotated domain-level homology. [12, 13, 18]
+
+The ESM-2 model release documents UniRef 2021_04 as its source, and the model authors confirmed the release. The training procedure sampled sequences from clustered UniRef data. We queried UniSave for the historical UniProtKB canonical sequence of each held-out target in the corresponding release. We measured exact identity of the complete construct, exact contiguous occurrence in the canonical sequence, and a close local alignment using BLOSUM62 and gap penalties of −11 for opening and −1 for extension. Close alignment required at least 95% identity across aligned residue pairs and at least 90% construct coverage. We used historical availability as evidence of possible pretraining exposure. The sources examined did not provide per-checkpoint sample membership. Historical UniProtKB records alone cannot establish whether a sequence or its close homolog was presented during training. [9, 10, 14, 18]
+
+## Alzheimer-associated structures and implementation
+
+We aligned model 1 of human BACE1 chain A from apo 3TPJ and inhibitor-bound 3TPP. We matched observed C$\alpha$ atoms by deposited construct position, validated author numbering, and used a proper-rotation least-squares fit. The study also checked the deposited context of GSK3B 1Q5K and CDK5 1H4L. The former is inhibitor-bound and the latter contains the p25 partner. APOE, TREM2, and MAPT remain candidate targets for separate review of isoform, assembly, construct, or disorder. [5, 15, 19]
+
+Computations ran on an Apple Silicon system using Python 3.11. The repository provides versions, source and workflow hashes, and an executable notebook sequence. The structural audit pins the US-align source revision and records hashes of the PDBe and UniSave inputs for each chain. [16–19]
+
+# Results
+
+## Dataset and partition audit
+
+The official dataset had 1,107 apo structures and 1,281 annotated author chains. All chains mapped to polymer entities. Two lacked an RCSB 30% sequence-cluster assignment. Among the 1,069 distinct observed clusters, 14 crossed official folds and three crossed the original development–test boundary. The derived human cohort contained 156 training, 59 validation, and 47 held-out structures. Its 46 test family components were disjoint from development under the stated sequence-family rule. The 47 evaluable test structures contributed 13,398 observed residues, including 945 mapped positive annotations. Five annotated positive identifiers lacked a matched observed position. [16, 17]
+
+## Held-out ranking and probability error
+
+Static geometry was selected on validation (macro AP 0.182 versus 0.147 for contact counts). Full fusion achieved a held-out macro AP of 0.329 versus 0.232 for static geometry. The paired gain was 0.097 AP (95% interval 0.044 to 0.153). ESM-2 alone achieved 0.293 and ESM-2 plus static geometry achieved 0.322. The held-out constant-score reference was 0.088. [17]
+
+| Model | Validation macro AP | Held-out macro AP |
+|---|---:|---:|
+| Residue identity | 0.110 | 0.137 |
+| ESM-2 | 0.236 | 0.293 |
+| Static contact counts | 0.147 | 0.184 |
+| Static geometry | 0.182 | 0.232 |
+| Harmonic network | 0.116 | 0.136 |
+| ESM-2 plus static geometry | 0.271 | 0.322 |
+| Static geometry plus harmonic network | 0.190 | 0.236 |
+| Full fusion | 0.270 | 0.329 |
+
+Table 1. Macro per-protein AP for all fitted models, rounded to three decimals.
+
+Adding ESM-2 to static and harmonic features increased AP by 0.092 (95% interval 0.040 to 0.148, Holm-adjusted p = 0.0045). Adding static geometry to ESM-2 increased AP by 0.029 (95% interval 0.011 to 0.049, adjusted p = 0.0110). Adding the harmonic block to ESM-2 plus static geometry increased AP by 0.006 (95% interval −0.002 to 0.015, adjusted p = 0.188). [17]
+
+Full-model Brier error increased from 0.05692 to 0.05724 after validation calibration. Static-geometry error increased from 0.06197 to 0.06212. The full model had lower average probability error than static geometry in the holdout, but calibration increased this error for both models. Reliability estimates in sparsely populated higher-score bins warrant caution. [17]
+
+![Held-out precision–recall, ablations, reliability and selective error](figures/heldout_panels.png)
+
+**Figure 2.** Held-out performance from frozen residue scores. A, pooled precision–recall. B, paired ablation effects with 95% family-bootstrap intervals. C, calibrated reliability with markers sized by residue count. D, selective calibrated Brier error at different levels of retained coverage.
+
+## Structural homology and historical sequence exposure
+
+US-align compared 10,105 pairs. In 256 pairs the minimum of the two normalized TM-scores was at least 0.50, involving 22 of 47 held-out chains. CATH assignments covered 35 held-out and 149 of 215 development chains. Nineteen held-out chains shared a CATH homologous superfamily with at least one development chain. Fifteen had both audit flags and 26 had either flag. Residual relatedness therefore remained after filtering on the sequence-family rule. [18]
+
+With the original predictions unchanged, the 26 chains with either flag had descriptive macro AP of 0.416 for full fusion and 0.272 for static geometry. The 14 with a CATH mapping and neither flag had corresponding AP of 0.205 and 0.166. Seven others had neither observed flag and lacked a CATH mapping. This post hoc partition is small and may differ in label prevalence, structure coverage, or prediction difficulty. The subgroup comparison cannot estimate the causal impact of relatedness or establish performance on novel folds. [18]
+
+All 47 held-out targets had a historical canonical entry in UniProtKB release 2021_04. Two deposited constructs exactly matched the complete historical canonical sequence, and eleven occurred as exact contiguous sequences, including those two. Forty-six met the close-alignment threshold. These observations support likely availability of related sequences in the source era, even for many engineered or truncated constructs. They leave checkpoint-specific pretraining membership unresolved. [18]
+
+![Structural and historical sequence audit](figures/overlap_audit.png)
+
+**Figure 3.** A, mutually exclusive structural audit categories. B, overlapping historical sequence evidence categories. An exact full match also counts as a contiguous match. The historical comparison does not assign ESM-2 training membership.
+
+## Exploratory human BACE1 comparison
+
+Both entries report an engineered BACE1 construct with K75A and E77A mutations. The apo and bound entries retained 377 and 375 observed C$\alpha$ atoms, respectively. Superposition of 375 matched atoms gave a global RMSD of 0.421 Å. The maximum matched displacement was 3.650 Å at author residue Ser10. The comparison demonstrates a reproducible mapping and quantifies structural differences between the deposits. It does not identify a cryptic pocket. GSK3B and CDK5 remained structure-catalog cases. [5, 15, 19]
+
+![BACE1 coordinate comparison](figures/bace1_coordinates.png)
+
+**Figure 4.** Deposited BACE1 structures 3TPJ and 3TPP. A, matched C$\alpha$ traces projected onto the first two apo principal axes after superposition. B, matched-residue displacement. Gaps indicate missing correspondences.
+
+# Discussion
+
+Full fusion improved held-out residue ranking relative to a static model selected on development. The ablations support complementary contributions from ESM-2 and apo geometry. The harmonic features were a narrow test of structure-derived flexibility. Their incremental effect was uncertain, so this study cannot resolve whether explicitly sampled conformations or more accurate dynamics would improve generalization. A future test would need independently chosen apo conformations and a clear policy for how missing or incompatible states are handled.
+
+Probability error after calibration provides a different assessment from ranking. The full model’s lower Brier error than static geometry coexisted with a small deterioration after validation-fitted calibration. Both the scores and the calibration target depend on the rate and quality of the benchmark annotations. A high residue score does not quantify the thermodynamic probability that a pocket will open. The descriptive selective curve uses confidence with respect to the binary annotation and should be interpreted in light of class imbalance.
+
+The structural audit changes how the held-out result should be read. Filtering by RCSB sequence clusters, exact sequences, and accessions controlled a measurable part of redundancy. Domain annotations and whole-chain alignments recovered relatedness that survived those filters. The lower AP values in the subset with neither observed flag are consistent with a harder subset, but differences in its composition prevent a causal interpretation. CATH coverage and global alignments also leave some local or remote similarities unresolved. A prospective analysis would define structural grouping before data partitioning, with complete mapping or explicit handling of missing assignments.
+
+The UniSave audit likewise distinguishes historical sequence availability from confirmed model exposure. Coverage of the historical human sequences was high, making pretraining novelty an unsupported interpretation of the ESM-2 result. The benchmark evaluates transfer of a frozen representation to residue annotations. Demonstrating generalization to sequences outside ESM-2’s training distribution would require an exact training membership record or a separately justified temporal and homology exclusion design.
+
+The eligible human cohort is small and selected based on deposited structures, resolved residues, and recorded paired conformations. Some unannotated residues may be positives. Single-chain selection excludes cross-chain pocket contexts, and construct filters limit relevance to larger or more disordered systems. Published CryptoBench and related method scores may use other subsets, annotations, or metrics, so the matched internal comparison is the direct evidence here. [1–4]
+
+The BACE1 comparison illustrates good residue mapping practice and provides a bounded Alzheimer-associated application. Clinical experience with BACE inhibition underscores why a structural signal cannot stand in for therapeutic evidence. Disorders involving tau fibrils or lipid-associated APOE pose additional biological questions outside this single-chain benchmark. The study used public data and performed no wet-lab, pharmacological, or clinical validation. [5–7, 15]
+
+# Conclusion
+
+For this human CryptoBench subset, frozen ESM-2 embeddings and apo geometry improved residue-level cryptic-site annotation ranking compared with a static geometry model. The added contribution of harmonic descriptors was uncertain, and validation-fitted calibration did not improve full-model Brier error. The structural and historical sequence audits bound the result to a sequence-family-controlled cohort with residual relatedness and possible pretraining exposure.
+
+# Declarations
+
+**Data and code availability.** CryptoBench is archived in OSF and the experimental structures are available through the Protein Data Bank. PocketShift AI provides executed notebooks, input manifests, frozen predictions, per-protein AP, and the retrospective audit. [1, 16–19]
+
+**Ethics and scope.** The project used public molecular structures, protein sequences, and annotations. It involved no participant recruitment, patient records, or new wet-lab experiments.
+
+**Funding, competing interests, author contributions, and affiliations.** These declarations require author confirmation before submission.
+
+**AI use.** OpenAI Codex assisted with implementation, analysis execution, figure preparation, and drafting. The authors should review the verified artifacts and the draft before submission.
+
+# References
+
+1. Škrhák V, Novotný M, Feidakis CP, Krivák R, Hoksza D. CryptoBench: cryptic protein–ligand binding sites dataset and benchmark. *Bioinformatics*. 2025;41:btae745. [Article](https://doi.org/10.1093/bioinformatics/btae745) · [Dataset](https://doi.org/10.17605/OSF.IO/PZ4A9)
+2. Meller A, Ward M, Borowsky J, et al. Predicting locations of cryptic pockets from single protein structures using the PocketMiner graph neural network. *Nat Commun*. 2023;14:1177. [Article](https://doi.org/10.1038/s41467-023-36699-3)
+3. Zhao L, Zhai T, Shen L. UniPocket: unified ligand and cryptic pocket prediction from protein language model embeddings. *ACM BCB*. 2026. [Conference paper](https://doi.org/10.1145/3807503.3819482)
+4. Škrhák V, Polák P, Novotný M, Hoksza D. Seq2Pocket: augmenting protein language models for spatially consistent binding site prediction. *Bioinformatics*. 2026;42:btag778. [Article](https://doi.org/10.1093/bioinformatics/btag778)
+5. Xu YC, Li MJ, Greenblatt H, et al. Flexibility of the flap in the active site of BACE1 as revealed by crystal structures and molecular dynamics simulations. *Acta Crystallogr D Biol Crystallogr*. 2012;68:13–25. [Article](https://doi.org/10.1107/S0907444911047251) · [3TPJ](https://doi.org/10.2210/pdb3TPJ/pdb) · [3TPP](https://doi.org/10.2210/pdb3TPP/pdb)
+6. Pont C, Ginex T, Griñán-Ferré C, et al. From virtual screening hits targeting a cryptic pocket in BACE-1 to a nontoxic brain permeable multitarget anti-Alzheimer lead with disease-modifying and cognition-enhancing effects. *Eur J Med Chem*. 2021;225:113779. [Article](https://doi.org/10.1016/j.ejmech.2021.113779)
+7. Egan MF, Kost J, Voss T, et al. Randomized trial of verubecestat for prodromal Alzheimer’s disease. *N Engl J Med*. 2019;380:1408–1420. [Article](https://doi.org/10.1056/NEJMoa1812840)
+8. RCSB Protein Data Bank. Sequence-based clustering and archive download services. [Documentation](https://www.rcsb.org/docs/grouping-structures/sequence-based-clustering) · [Pinned family excerpt](../data/manifests/rcsb_family_snapshot.json)
+9. Lin Z, Akin H, Rao R, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. *Science*. 2023;379:1123–1130. [Article](https://doi.org/10.1126/science.ade2574)
+10. ESM authors. Checkpoint table and clarification of the UniRef release used for ESM-2. [Model repository](https://github.com/Biohub/esm-archive) · [Release clarification](https://github.com/Biohub/esm-archive/discussions/388) · [UniRef archive](https://ftp.uniprot.org/pub/databases/uniprot/previous_releases/release-2021_04/uniref/)
+11. Tama F, Sanejouand YH. Conformational change of proteins arising from normal mode calculations. *Protein Eng*. 2001;14:1–6. [Article](https://doi.org/10.1093/protein/14.1.1)
+12. Zhang C, Shine M, Pyle AM, Zhang Y. US-align: universal structure alignments of proteins, nucleic acids, and macromolecular complexes. *Nat Methods*. 2022;19:1109–1115. [Article](https://doi.org/10.1038/s41592-022-01585-1)
+13. CATH and PDBe. Homologous-superfamily definitions and domain mappings. [CATH classification](https://www.cathdb.info/wiki/doku/?id=about%3Aintro) · [PDBe mappings](https://www.ebi.ac.uk/training/online/courses/exploring-pdb-entry/pdb-entry-overview/domains/)
+14. Leinonen R, Diez FG, Binns D, Fleischmann W, Lopez R, Apweiler R. UniSave: the UniProtKB Sequence/Annotation Version database. *Bioinformatics*. 2006;22:1284–1285. [Article](https://doi.org/10.1093/bioinformatics/btl105)
+15. RCSB Protein Data Bank. Experimental human structure records for GSK3B and CDK5. [1Q5K](https://www.rcsb.org/structure/1Q5K) · [1H4L](https://www.rcsb.org/structure/1H4L)
+16. PocketShift AI. Human benchmark specification and official family audit. [Protocol](../protocols/human_benchmark_v0.2.md) · [Family audit](../results/study/family_audit.json)
+17. PocketShift AI. Frozen held-out model evaluation. [Metrics](../results/study/heldout_metrics.json) · [Per-protein AP](../results/study/per_protein_ap.json) · [Residue mapping](../results/study/test_label_mapping.json)
+18. PocketShift AI. Retrospective structural and historical-sequence overlap audit. [Audit](../results/overlap/README.md) · [Summary](../results/overlap/overlap_summary.json)
+19. PocketShift AI. Exploratory BACE1 structural pilot. [Structural summary](../results/pilot/bace1_summary.json) · [Source displacement table](../results/pilot/bace1_residue_displacement.csv)

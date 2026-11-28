@@ -14,8 +14,13 @@ structural comparison of two deposited human BACE1 structures.
   30% identity threshold. Three cross the development–test boundary.
   The chosen human subset has zero overlap among the sequence-family components
   used in the study. It contains 156 training, 59 validation and 47 test
-  structures. Structural homology and ESM-2 pretraining overlap remain untested.
-  [Official family audit](results/study/family_audit.json)
+  structures. [Official family audit](results/study/family_audit.json)
+- **Retrospective overlap audit.** 26 of 47 held-out chains had strong
+  whole-chain similarity, a shared CATH homologous superfamily, or both in
+  development. 46 of 47 constructs closely aligned to historical UniProtKB
+  canonical sequences in the documented ESM-2 source-release period.
+  Checkpoint-specific training membership remains unresolved.
+  [Overlap audit](results/overlap/README.md)
 - **Held-out evaluation.** Full fusion reached **0.329** macro average
   precision versus **0.232** for the validation-selected static model.
   The paired gain was **0.097 AP** (95% family-bootstrap interval
@@ -29,6 +34,12 @@ structural comparison of two deposited human BACE1 structures.
   [Structural output](results/pilot/bace1_summary.json)
 
 ![Held-out macro average precision for the eight models](results/study/heldout_average_precision.png)
+
+## Manuscript draft
+
+Read the [draft manuscript](manuscript/manuscript.md), use the
+[LaTeX source](manuscript/manuscript.tex), or browse the
+[data-derived figures](manuscript/figures/).
 
 ## Reproduce the study
 

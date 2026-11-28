@@ -34,8 +34,11 @@ the official test/development boundary. The human model cohort retains the
 eligible original test records. Development uses 156 training and
 59 validation structures after enforcing the family-component filters.
 The study has zero shared groups under the stated definition. Distinct
-30% sequence clusters can still share remote homology, and structural
-homology and ESM-2 pretraining overlap were not audited.
+30% sequence clusters can still share remote homology. The subsequent
+audit found 26 of 47 held-out chains related to development by global
+structural similarity or CATH homologous superfamily. Historical sequence
+exposure was plausible, and checkpoint-specific membership remains
+unresolved. [Retrospective audit](../overlap/README.md)
 
 The held-out evaluation counted 13,398 observed residues, including 945
 mapped positive annotations. Five annotated positive identifiers were
