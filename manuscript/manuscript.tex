@@ -118,7 +118,9 @@ training samples that allowed structural relatives of test with nested
 structurally screened training pool of 67 chains. We evaluated the
 frozen 67-chain fit on new human apo structures from two external source
 strata after direct chain and domain screening against all 67 training
-and 21 validation chains. UniSave was used to audit historical sequence
+and 21 validation chains. A second external evaluation added human
+structural components from CryptoBank and D3PM and kept their distinct
+residue outcomes separate. UniSave was used to audit historical sequence
 availability.
 
 \textbf{Results.} Across 47 test structures in the original
@@ -137,6 +139,9 @@ original filtered 55-chain fit both rounded to 0.245 AP. On seven
 external Set A chains, frozen full fusion achieved 0.183 AP versus 0.226
 for static geometry, a difference of −0.044 (95\% component interval
 −0.068 to 0.083). The two external cryo-EM chains formed one component.
+Twenty additional external components yielded a paired gain of 0.016 AP
+in CryptoBank (12 chains, 95\% interval −0.059 to 0.085) and −0.002 AP
+in D3PM (eight chains, −0.055 to 0.054).
 
 \textbf{Conclusions.} The fusion advantage seen in the original split
 was small and uncertain after structural screening and refitting.
@@ -465,6 +470,40 @@ published computational labels. We report macro per-protein AP by
 stratum and a paired component-bootstrap interval for strata with more
 than one eligible structural component. {[}22--24{]}
 
+\subsection{Expanded external human
+cohort}\label{expanded-external-human-cohort}
+
+Candidates came from the CryptoBank experimental pair release and the
+D3PM ligand-free/ligand-bound table. We required distinct experimental
+apo and holo deposits, resolved human chain identities with the same
+single UniProt accession, eligible constructs, and a pinned RCSB 30\%
+sequence cluster. CryptoBank pairs required a positive source
+classification, selected score of at least 0.50, identical constructs
+and no source-reported nonpolymer entity in the apo deposit. D3PM pairs
+required a source pocket RMSD of at least 1.0 Å and a holo pocket volume
+at least 20\% larger than the apo volume. Before alignment, we chose at
+most one candidate per accession and apo deposit, giving CryptoBank
+priority for cross-source duplicates. {[}25--27{]}
+
+We reused the earlier sequence, CATH, shorter-chain and
+development-domain screens. The graph included the 67 training chains,
+21 validation chains, nine earlier external chains, and all eligible new
+candidates. Candidate components connected to any reference chain were
+excluded, and one representative per surviving component was locked
+before prediction. We verified the archived parameter and original-test
+prediction hashes again and froze new apo-only scores before evaluating
+either residue endpoint. {[}22, 24, 27{]}
+
+CryptoBank positives were released apo pocket residues with exact author
+identifiers and residue identity in the observed apo chain. D3PM
+positives were residues with a heavy atom within 5 Å of the specified
+holo ligand, projected onto corresponding observed apo residues. D3PM
+required an unambiguous sequence alignment, adequate contact mapping,
+and no contact by the same ligand at the apo site. Each evaluable chain
+had at least three mapped positives and a comparison residue. We
+calculated macro AP and paired 95\% component-bootstrap intervals
+separately for the two endpoints. {[}25--27{]}
+
 \subsection{Alzheimer-associated structures and
 implementation}\label{alzheimer-associated-structures-and-implementation}
 
@@ -772,6 +811,37 @@ for Set A. D, highest TM-score to a development domain for each retained
 chain, normalized by the development domain length. The dashed line
 marks the 0.50 exclusion threshold.
 
+\subsection{Expanded external human
+evaluation}\label{expanded-external-human-evaluation}
+
+From 89 metadata-eligible chains, 26 passed structural screening. One
+representative per component gave 25 chains with members spanning 25
+structural components. We detected zero links to development across
+2,200 whole-chain and 3,225 mapped domain comparisons, and zero links in
+225 whole-chain comparisons with the first external cohort. Twenty
+representatives had evaluable outcomes, increasing the external evidence
+from nine chains in four components to 29 chains in 24 components across
+sources. One CryptoBank and four D3PM representatives failed outcome
+mapping. {[}27{]}
+
+CryptoBank included 12 chains with 128 positives among 2,710 evaluated
+residues. Full fusion achieved \textbf{0.165 AP} versus \textbf{0.149}
+for static geometry, a difference of \textbf{+0.016 AP} (95\%
+component-bootstrap interval −0.059 to 0.085). D3PM included eight
+chains with 124 positives among 1,529 evaluated residues. Full fusion
+achieved \textbf{0.275 AP} versus \textbf{0.277}, a difference of
+\textbf{−0.002 AP} (95\% interval −0.055 to 0.054). {[}27{]}
+
+\pandocbounded{\includegraphics[keepaspectratio,alt={Expanded external
+human cohort and frozen model
+comparisons}]{figures/expanded_external_human.png}}
+
+\textbf{Figure 8.} A, candidate attrition by external source. B, macro
+per-chain AP by frozen fit. C, chain-level paired differences and means
+with 95\% component-bootstrap intervals. D, the closest mapped
+development domain for each locked representative, measured by the
+domain-normalized TM-score.
+
 \subsection{Exploratory human BACE1
 comparison}\label{exploratory-human-bace1-comparison}
 
@@ -787,7 +857,7 @@ structure-catalog cases. {[}5, 15, 19{]}
 \pandocbounded{\includegraphics[keepaspectratio,alt={BACE1 coordinate
 comparison}]{figures/bace1_coordinates.png}}
 
-\textbf{Figure 8.} Deposited BACE1 structures 3TPJ and 3TPP. A, matched
+\textbf{Figure 9.} Deposited BACE1 structures 3TPJ and 3TPP. A, matched
 C\(\alpha\) traces projected onto the first two apo principal axes after
 superposition. B, matched-residue displacement. Gaps indicate missing
 correspondences.
@@ -857,6 +927,14 @@ development chains and mapped development domains, with residual
 uncertainty for unannotated development regions and similarities below
 the adopted threshold. {[}23, 24{]}
 
+The two added datasets increased the number of independent structural
+components, with paired intervals spanning zero for both endpoints.
+CryptoBank ascertainment depends on a structural classifier, while D3PM
+outcomes identify ligand contacts in expanding apo--holo pockets. Those
+differences motivate source-specific reporting. The samples remain
+conditional on deposited structure pairs, outcome mapping, and
+still-detectable relatedness. {[}25--27{]}
+
 The UniSave audit distinguishes historical sequence availability from
 confirmed model exposure. Coverage of the historical human sequences was
 high, making pretraining novelty an unsupported interpretation of the
@@ -894,8 +972,9 @@ the expanded screened pool, adding nine chains increased mean AP by
 similarly to the original 55-chain reference. The training-size
 estimates remain conditional on the training composition and
 retrospectively reused internal test chains. The frozen external
-evaluation found no clear fusion advantage across the screened human
-strata.
+evaluations included 24 screened structural components across four
+source strata. The expanded cohorts left the relative transfer
+performance uncertain.
 
 \section{Declarations}\label{declarations}
 
@@ -905,8 +984,7 @@ PocketShift AI provides executed notebooks, input manifests, frozen
 predictions, per-protein AP, the retrospective audit, the stricter
 holdout artifacts, per-chain AP for all training-size controls, and
 external screening and frozen evaluation artifacts. External source
-manifests and data are available through the ACF study repository. {[}1,
-16--24{]}
+records are available through ACF, CryptoBank and D3PM. {[}1, 16--27{]}
 
 \textbf{Ethics and scope.} The project used public molecular structures,
 protein sequences, and annotations. It involved no participant
@@ -1051,6 +1129,22 @@ the verified artifacts and the draft before submission.
   PocketShift AI. Frozen-model external human evaluation.
   \href{../protocols/new_human_cohort.md}{Screening and evaluation
   protocol} · \href{../results/new_cohort/README.md}{Results}
+\item
+  Febrer Martinez P, Fröhlking T, Borsatto A, Gervasio FL. CryptoBank: A
+  resource for the identification and prediction of cryptic sites in
+  proteins. \emph{Sci Adv}. 2026;12:eady6364.
+  \href{https://doi.org/10.1126/sciadv.ady6364}{Article} ·
+  \href{https://zenodo.org/records/19099155}{Pinned release}
+\item
+  Peng C, Zhang X, Xu Z, et al.~D3PM: a comprehensive database for
+  protein motions ranging from residue to domain. \emph{BMC
+  Bioinformatics}. 2022;23:70.
+  \href{https://doi.org/10.1186/s12859-022-04595-0}{Article} ·
+  \href{https://www.d3pharma.com/D3PM/pocket_apo_com.php}{Source table}
+\item
+  PocketShift AI. Expanded external human evaluation.
+  \href{../protocols/expanded_external_human.md}{Protocol} ·
+  \href{../results/expanded_external_human/README.md}{Results and audit}
 \end{enumerate}
 
 \end{document}

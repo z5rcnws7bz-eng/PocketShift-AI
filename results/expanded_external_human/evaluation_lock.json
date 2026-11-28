@@ -1,0 +1,8 @@
+{
+  "candidate_manifest_sha256": "708ac74590460e8dc3393c091b8088504afc482382dd50fd518cf3c7f658d02b",
+  "cohort_sha256": "416796bd2efcc7c3b4ae04ebff1383b788898ae7007c34fe8ee8e3111f074858",
+  "frozen_models_sha256": "e2521a6554ee0315dd3e2941c4e528537ea2ff8c627d170a0188704be9fc98cb",
+  "matches_archived_reference_parameters_and_scores": true,
+  "predictions_sha256": "c4933c1c01207d4c5b97d487f73c8bef87834b34876be46db5289eb305c3873a",
+  "screen_sha256": "82798e24f922a8472aa177d340416f751a38d0264025df78249de0025ec5d01a"
+}

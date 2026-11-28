@@ -33,15 +33,22 @@ is bounded by the reference domains and the chosen thresholds.
 Use two external source strata. From CryptoBank, require the released
 positive classification and a selected pair score at least 0.50, two
 distinct experimental PDB entries with the same construct sequence,
-and zero nonpolymer entities in the apo source record. Map its released
-apo pocket residue identifiers onto the deposited apo chain with exact
-author identifiers and residue identity.
+and zero nonpolymer entities in the apo source record. Map its released apo pocket residue identifiers onto the deposited apo
+chain with exact author identifiers and residue identity. Use all observed
+apo Cα positions as the candidate residue universe.
 
 From the D3PM ligand-free/ligand-bound release, require distinct PDB
 entries, source pocket RMSD at least 1.0 Å and a pocket volume increase
 of at least 20%. Both deposited chains must match the source human
 accession. Define the positive residues by 5 Å holo ligand heavy-atom
 contacts, projected onto the apo chain by matched sequence positions.
+Require a unique global construct alignment covering at least 80% of
+each construct with at least 95% identity among aligned positions.
+Evaluate identical, observed positions across both structures. Use the
+holo ligand copy with the most observed contact residues, excluding ties
+with different contact sets. Require at least 80% of its observed contact
+residues to map and exclude a chain if the same ligand contacts the
+projected site in the apo structure.
 This is an external ligand-site localization endpoint for expanding
 pockets. Keep it separate from the CryptoBank source-classified
 cryptic sites and the earlier ACF evaluations.
