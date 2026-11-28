@@ -1,0 +1,13 @@
+{
+  "seed": 20261128,
+  "validation_source_fold": "train-0",
+  "minimum_sequence_length": 40,
+  "maximum_sequence_length": 700,
+  "excluded_accessions": ["P56817"],
+  "esm_model": "facebook/esm2_t6_8M_UR50D",
+  "esm_revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "static_radius_angstrom": [6, 8, 10, 12, 16],
+  "network_cutoffs_angstrom": [8, 12],
+  "bootstrap_replicates": 2000,
+  "regularization_c": 0.1
+}

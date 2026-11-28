@@ -1,0 +1,408 @@
+{
+  "constant_score_macro_ap": 0.08825932959131343,
+  "evaluation_lock": {
+    "cohort_sha256": "ff12db8ad02a692a6b6b0aae266cba31cd5b473bcdbace978e44c37b5382caf4",
+    "development_labels_sha256": "2737539564a29502122312466d45696988e984eb7d1cd120074a93277c3f1445",
+    "held_out_labels_loaded_in_fit": false,
+    "model_sha256": "8744b8783f25d7c0c5a77a9eaf031a7e0e020789e6e8098bd9cd43888510e59f",
+    "scores_sha256": "2b62634846a6595bd6553f22a196d76e9eab1b0a9207688683549ed672534729"
+  },
+  "holdout_ap_evaluable_structures": 47,
+  "holdout_observed_positive_residues": 945,
+  "holdout_residues": 13398,
+  "holdout_scored_structures": 47,
+  "models": {
+    "esm": {
+      "brier_calibrated": 0.05985691792581766,
+      "brier_raw": 0.06005626035944621,
+      "macro_ap": 0.2933799057865408,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.0463441254569654,
+          "positive_fraction": 0.048535936113575866,
+          "residues": 11270
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.13082944075471697,
+          "positive_fraction": 0.11823899371069183,
+          "residues": 1590
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.24365120294117645,
+          "positive_fraction": 0.2768166089965398,
+          "residues": 289
+        },
+        {
+          "bin": 3,
+          "mean_prediction": 0.3422201456296296,
+          "positive_fraction": 0.4740740740740741,
+          "residues": 135
+        },
+        {
+          "bin": 4,
+          "mean_prediction": 0.4418092881538462,
+          "positive_fraction": 0.5384615384615384,
+          "residues": 65
+        },
+        {
+          "bin": 5,
+          "mean_prediction": 0.5481086980769232,
+          "positive_fraction": 0.6153846153846154,
+          "residues": 26
+        },
+        {
+          "bin": 6,
+          "mean_prediction": 0.6409831936842105,
+          "positive_fraction": 0.5789473684210527,
+          "residues": 19
+        },
+        {
+          "bin": 7,
+          "mean_prediction": 0.74075515,
+          "positive_fraction": 1.0,
+          "residues": 3
+        },
+        {
+          "bin": 9,
+          "mean_prediction": 0.9111413,
+          "positive_fraction": 1.0,
+          "residues": 1
+        }
+      ],
+      "validation_macro_ap": 0.23607007860242832
+    },
+    "esm_static": {
+      "brier_calibrated": 0.057346265713313825,
+      "brier_raw": 0.05710530168140936,
+      "macro_ap": 0.32225298801235586,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.03910052763606528,
+          "positive_fraction": 0.0389278876834716,
+          "residues": 10969
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.13570611629755822,
+          "positive_fraction": 0.1368540601930721,
+          "residues": 1761
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.23987210250704225,
+          "positive_fraction": 0.3295774647887324,
+          "residues": 355
+        },
+        {
+          "bin": 3,
+          "mean_prediction": 0.34199413890510955,
+          "positive_fraction": 0.36496350364963503,
+          "residues": 137
+        },
+        {
+          "bin": 4,
+          "mean_prediction": 0.44413065901960774,
+          "positive_fraction": 0.5882352941176471,
+          "residues": 102
+        },
+        {
+          "bin": 5,
+          "mean_prediction": 0.5360192280555556,
+          "positive_fraction": 0.7222222222222222,
+          "residues": 36
+        },
+        {
+          "bin": 6,
+          "mean_prediction": 0.6390368413636366,
+          "positive_fraction": 0.6363636363636364,
+          "residues": 22
+        },
+        {
+          "bin": 7,
+          "mean_prediction": 0.7389108028571428,
+          "positive_fraction": 0.6428571428571429,
+          "residues": 14
+        },
+        {
+          "bin": 8,
+          "mean_prediction": 0.81456076,
+          "positive_fraction": 0.0,
+          "residues": 1
+        },
+        {
+          "bin": 9,
+          "mean_prediction": 0.94116923,
+          "positive_fraction": 1.0,
+          "residues": 1
+        }
+      ],
+      "validation_macro_ap": 0.27139546902669875
+    },
+    "full": {
+      "brier_calibrated": 0.05724242845402631,
+      "brier_raw": 0.05691557760000748,
+      "macro_ap": 0.3285156145692309,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.03888802964024835,
+          "positive_fraction": 0.03807523739956172,
+          "residues": 10952
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.13571139976203966,
+          "positive_fraction": 0.141643059490085,
+          "residues": 1765
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.24106007343163538,
+          "positive_fraction": 0.3109919571045576,
+          "residues": 373
+        },
+        {
+          "bin": 3,
+          "mean_prediction": 0.3462113799275362,
+          "positive_fraction": 0.427536231884058,
+          "residues": 138
+        },
+        {
+          "bin": 4,
+          "mean_prediction": 0.44355394530000014,
+          "positive_fraction": 0.58,
+          "residues": 100
+        },
+        {
+          "bin": 5,
+          "mean_prediction": 0.5464457409756098,
+          "positive_fraction": 0.6829268292682927,
+          "residues": 41
+        },
+        {
+          "bin": 6,
+          "mean_prediction": 0.6523388780000001,
+          "positive_fraction": 0.5333333333333333,
+          "residues": 15
+        },
+        {
+          "bin": 7,
+          "mean_prediction": 0.74226478,
+          "positive_fraction": 0.7272727272727273,
+          "residues": 11
+        },
+        {
+          "bin": 8,
+          "mean_prediction": 0.83180823,
+          "positive_fraction": 0.0,
+          "residues": 1
+        },
+        {
+          "bin": 9,
+          "mean_prediction": 0.916367825,
+          "positive_fraction": 0.5,
+          "residues": 2
+        }
+      ],
+      "validation_macro_ap": 0.27010678024684004
+    },
+    "gnm": {
+      "brier_calibrated": 0.06527863098820118,
+      "brier_raw": 0.06528784359031012,
+      "macro_ap": 0.13636665954867497,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.07020277846067331,
+          "positive_fraction": 0.07003074154607483,
+          "residues": 13337
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.10317808627118644,
+          "positive_fraction": 0.1864406779661017,
+          "residues": 59
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.26808997,
+          "positive_fraction": 0.0,
+          "residues": 2
+        }
+      ],
+      "validation_macro_ap": 0.11642318448509065
+    },
+    "onehot": {
+      "brier_calibrated": 0.06520321449815507,
+      "brier_raw": 0.06521398558438041,
+      "macro_ap": 0.13709391591207964,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.06388771885103484,
+          "positive_fraction": 0.06421940209522187,
+          "residues": 11741
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.11091897812914907,
+          "positive_fraction": 0.11526855763427882,
+          "residues": 1657
+        }
+      ],
+      "validation_macro_ap": 0.11031112116812704
+    },
+    "static_contacts": {
+      "brier_calibrated": 0.06483625645109395,
+      "brier_raw": 0.0648680986411351,
+      "macro_ap": 0.18449440099773656,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.06259539515265543,
+          "positive_fraction": 0.06174634396647567,
+          "residues": 11693
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.12487990285027059,
+          "positive_fraction": 0.12928442573662058,
+          "residues": 1663
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.2259909657142857,
+          "positive_fraction": 0.19047619047619047,
+          "residues": 42
+        }
+      ],
+      "validation_macro_ap": 0.146938741986925
+    },
+    "static_geometry": {
+      "brier_calibrated": 0.06211500324002271,
+      "brier_raw": 0.06196739385419058,
+      "macro_ap": 0.2319379391944766,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.04943158079108431,
+          "positive_fraction": 0.04750159861149173,
+          "residues": 10947
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.1307945668979231,
+          "positive_fraction": 0.16394167034909413,
+          "residues": 2263
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.22661780923529412,
+          "positive_fraction": 0.27058823529411763,
+          "residues": 170
+        },
+        {
+          "bin": 3,
+          "mean_prediction": 0.3227698144444444,
+          "positive_fraction": 0.4444444444444444,
+          "residues": 18
+        }
+      ],
+      "validation_macro_ap": 0.1824779056548937
+    },
+    "static_gnm": {
+      "brier_calibrated": 0.06198687297778632,
+      "brier_raw": 0.06172860650761377,
+      "macro_ap": 0.23617022974486496,
+      "reliability_calibrated": [
+        {
+          "bin": 0,
+          "mean_prediction": 0.049436305299292584,
+          "positive_fraction": 0.04571013966987121,
+          "residues": 11026
+        },
+        {
+          "bin": 1,
+          "mean_prediction": 0.13072097773120728,
+          "positive_fraction": 0.17539863325740318,
+          "residues": 2195
+        },
+        {
+          "bin": 2,
+          "mean_prediction": 0.22784028551282048,
+          "positive_fraction": 0.30128205128205127,
+          "residues": 156
+        },
+        {
+          "bin": 3,
+          "mean_prediction": 0.3362378389473684,
+          "positive_fraction": 0.47368421052631576,
+          "residues": 19
+        },
+        {
+          "bin": 4,
+          "mean_prediction": 0.43489819,
+          "positive_fraction": 0.0,
+          "residues": 1
+        },
+        {
+          "bin": 6,
+          "mean_prediction": 0.61782934,
+          "positive_fraction": 0.0,
+          "residues": 1
+        }
+      ],
+      "validation_macro_ap": 0.18966560595968807
+    }
+  },
+  "partition": "Human subset of official test, disjoint from development by defined sequence-family components",
+  "primary_full_minus_static": {
+    "ci_95": [
+      0.044123838275852124,
+      0.15256521686313695
+    ],
+    "difference": 0.09657767537475431,
+    "groups": 46,
+    "proteins": 47
+  },
+  "secondary_ablation_contrasts": {
+    "adding_esm_to_static_gnm": {
+      "ci_95": [
+        0.040290425850261144,
+        0.14790219981445973
+      ],
+      "difference": 0.09234538482436594,
+      "groups": 46,
+      "holm_adjusted_p": 0.004497751124437781,
+      "proteins": 47,
+      "sign_flip_p": 0.0014992503748125937
+    },
+    "adding_geometry_to_esm": {
+      "ci_95": [
+        0.01142363687472624,
+        0.04875174178657976
+      ],
+      "difference": 0.028873082225815118,
+      "groups": 46,
+      "holm_adjusted_p": 0.010994502748625687,
+      "proteins": 47,
+      "sign_flip_p": 0.005497251374312844
+    },
+    "adding_gnm_to_esm_static": {
+      "ci_95": [
+        -0.002330255673430901,
+        0.015332034282159469
+      ],
+      "difference": 0.006262626556875057,
+      "groups": 46,
+      "holm_adjusted_p": 0.18790604697651175,
+      "proteins": 47,
+      "sign_flip_p": 0.18790604697651175
+    }
+  },
+  "selected_static_baseline": "static_geometry"
+}

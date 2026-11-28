@@ -1,0 +1,33 @@
+{
+  "artifact_sha256": {
+    "cohort_summary.json": "9383b6667d5e09df1b85322631bd966c9c68ea5830c3445562ebc38f8b12428d",
+    "development_eda.json": "85e0050e71eeca2e07955b59cfce6b97ea38133dd1f786bdb34e3a4a24f70e3c",
+    "development_label_mapping.json": "646bfa499d43d5482772ef7a572b8ca7649e75074ae96c9beb59c76cb2d480dd",
+    "family_audit.json": "dfb7c4a0f76a741ae0010c2a8d292c36549a16d0b77671582ce3ccf1567fee98",
+    "heldout_average_precision.png": "caf9828d282fa0cc1c66c9c1b7a0618dd4ba447862f576165b21b9035a7313ca",
+    "heldout_calibration.png": "92876e3e2e50ba8573506fc9aa59672dc596be444d928e988b5d3a3d62fe6ad1",
+    "heldout_metrics.json": "54000740db8d746aef29c7e1c46d6cc3f186432215241de422881db56953908b",
+    "per_protein_ap.json": "64a4284eaf30495975c339348b63d09239c12f1be10c0573ef5b57d399671704",
+    "structure_status.json": "c6d98e9c7f4d5eda1871824445774605126010074e4e4b567e498da8f65cb91e",
+    "target_context.json": "330ad865d56689953f3e3838874f7ddc9670f7a620c63db05fa2b941623032b1",
+    "test_label_mapping.json": "098e34e2ac0d00a69ff0a7ed6c4664b800f6157beb6fe8d44dab72c1eccaf8d5",
+    "validation_baselines.json": "457e21a4937971656cf2c09bbac5db7abf23f01db4a3294b2d66010790c7dc6e"
+  },
+  "environment": {
+    "gemmi": "0.7.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.2",
+    "torch": "2.8.0",
+    "transformers": "4.56.2"
+  },
+  "family_components_crossing_study_partitions": 0,
+  "heldout_lock": {
+    "cohort_sha256": "ff12db8ad02a692a6b6b0aae266cba31cd5b473bcdbace978e44c37b5382caf4",
+    "development_labels_sha256": "2737539564a29502122312466d45696988e984eb7d1cd120074a93277c3f1445",
+    "held_out_labels_loaded_in_fit": false,
+    "model_sha256": "8744b8783f25d7c0c5a77a9eaf031a7e0e020789e6e8098bd9cd43888510e59f",
+    "scores_sha256": "2b62634846a6595bd6553f22a196d76e9eab1b0a9207688683549ed672534729"
+  },
+  "official_family_clusters_crossing_folds": 14
+}

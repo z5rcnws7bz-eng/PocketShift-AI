@@ -1,0 +1,14 @@
+{
+  "machine": "arm64",
+  "packages": {
+    "gemmi": "0.7.3",
+    "numpy": "2.2.6",
+    "pocketshift-ai": "0.2.0",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.2",
+    "torch": "2.8.0",
+    "transformers": "4.56.2"
+  },
+  "platform": "Darwin",
+  "python": "3.11.17"
+}

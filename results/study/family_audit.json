@@ -1,0 +1,36 @@
+{
+  "ambiguous_or_missing_chain_maps": 0,
+  "annotated_apo_chains": 1281,
+  "benchmark_apo_structures": 1107,
+  "chains_without_30pct_cluster": 2,
+  "cluster_snapshot": {
+    "last_modified_date": "2026-11-21",
+    "sha256": "4ab36a4fecbcc93f52e65f14d0683cd9b8c0a47aec96f51f9ff6852576209d93",
+    "url": "https://cdn.rcsb.org/resources/sequence/clusters/clusters-by-entity-30.txt"
+  },
+  "clusters_crossing_official_folds": 14,
+  "clusters_crossing_official_test_and_development": 3,
+  "distinct_rcsb_30pct_clusters": 1069,
+  "entity_metadata": {
+    "sha256": "4f19e52fbc844242deb178eee1fba5e68f654cf494d7d37c848c62c579b2a86b",
+    "url": "https://data.rcsb.org/graphql"
+  },
+  "exact_sequences_crossing_official_folds": 0,
+  "human_single_uniprot_clustered_chains_per_official_fold": {
+    "test": 62,
+    "train-0": 70,
+    "train-1": 74,
+    "train-2": 66,
+    "train-3": 72
+  },
+  "mapped_apo_chains": 1281,
+  "mapped_chains_per_official_fold": {
+    "test": 263,
+    "train-0": 258,
+    "train-1": 253,
+    "train-2": 253,
+    "train-3": 252
+  },
+  "sequence_family_definition": "RCSB entity-level 30% sequence identity cluster snapshot",
+  "structural_homology_audited": false
+}

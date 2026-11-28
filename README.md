@@ -2,60 +2,58 @@
 
 **Qevora Research · qevora.neuro**
 
-PocketShift AI investigates whether sequence embeddings and apo-derived
-conformational descriptors improve cryptic binding-site predictions over
-static structure baselines. The first release is a reproducible computational
-pilot using the official [CryptoBench dataset](https://doi.org/10.17605/OSF.IO/PZ4A9)
-and two deposited human BACE1 crystal structures.
+PocketShift AI tests whether pretrained sequence embeddings and apo-derived
+structural descriptors improve residue-level cryptic binding-site prediction.
+The study uses a human subset of the official
+[CryptoBench dataset](https://doi.org/10.17605/OSF.IO/PZ4A9) and a separate
+structural comparison of two deposited human BACE1 structures.
 
-## Pilot findings
+## Results
 
-- **CryptoBench.** All 1,107 apo PDB IDs appeared exactly once across the
-  published partitions, including 222 test entries. The audit found no
-  UniProt accession crossing partitions. Six holo PDB IDs were shared across
-  partitions, and one PDB ID was used as a development apo structure and a
-  test holo structure. None of these shared PDB IDs reused the same
-  deposited author chain across partitions. Sequence and structural family
-  independence remain unverified.
-  [Audit output](results/pilot/cryptobench_audit.json)
+- **Family audit.** The official folds share 14 RCSB sequence clusters at the
+  30% identity threshold. Three cross the development–test boundary.
+  The chosen human subset has zero overlap among the sequence-family components
+  used in the study. It contains 156 training, 59 validation and 47 test
+  structures. Structural homology and ESM-2 pretraining overlap remain untested.
+  [Official family audit](results/study/family_audit.json)
+- **Held-out evaluation.** Full fusion reached **0.329** macro average
+  precision versus **0.232** for the validation-selected static model.
+  The paired gain was **0.097 AP** (95% family-bootstrap interval
+  **0.044–0.153**). The incremental effect of the harmonic network
+  beyond ESM-2 and static geometry was uncertain. Validation-based
+  calibration did not improve full-model Brier error on this holdout.
+  [Results and limitations](results/study/README.md)
 - **Human BACE1.** Superposition of [3TPJ](https://www.rcsb.org/structure/3TPJ)
-  and [3TPP](https://www.rcsb.org/structure/3TPP) aligned 375 matched
-  chain-A Cα atoms with a global RMSD of 0.421 Å. Both structures carry
-  reported construct mutations. The result describes the two coordinate
-  sets. Pocket crypticity was not assessed.
-  [Structure summary](results/pilot/bace1_summary.json) · [Source table](results/pilot/bace1_residue_displacement.csv)
+  and [3TPP](https://www.rcsb.org/structure/3TPP) aligned 375 matched chain-A
+  Cα atoms with a 0.421 Å global RMSD. Pocket crypticity was not assessed.
+  [Structural output](results/pilot/bace1_summary.json)
 
-![Per-residue displacement of matched human BACE1 Cα atoms after superposition](results/pilot/bace1_displacement.png)
+![Held-out macro average precision for the eight models](results/study/heldout_average_precision.png)
 
-## Reproduce the pilot
+## Reproduce the study
 
 From the repository root, use Python 3.11 and GNU Make.
 
 ```sh
-make setup
-make pilot
-make test
+make setup-study
 make notebooks
+make test
 ```
 
-The first run downloads five pinned inputs from OSF and RCSB into
-`data/raw/`. Subsequent runs verify local checksums. The commands write
-analysis artifacts to `build/results/` and executed notebooks to
-`build/notebooks/`. This pilot was run on Apple Silicon using Python 3.11.
-Its direct dependencies are pinned. Transitive dependencies are resolved by
-pip. The [input manifest](results/pilot/input_manifest.json) records hashes,
-source URLs and license information for the data used.
+Run the notebooks in numerical order. The executed results are included in
+[the 21 notebooks](notebooks/). A new run writes notebooks to
+`build/notebooks/` and regenerates artifacts under `build/study/`.
+The first run uses about 82 MB of archived coordinate and ESM model inputs,
+in addition to the 8 MB benchmark archive and the Python environment.
+Raw data and pretrained weights are downloaded on demand.
+On Apple Silicon, `make setup-study` selects NumPy's OpenBLAS wheel to avoid
+floating-point flags observed with the Accelerate build on the study machine.
 
-## Research status
+The [experiment specification](protocols/human_benchmark_v0.2.md) defines
+the cohort, label mapping, model selection, calibration and inference.
+The [input manifests](data/manifests/) preserve file hashes and the dated
+family snapshot. The [pilot](results/pilot/) and
+[initial literature review](literature/related_work.md) remain available.
 
-The [research protocol](protocols/research_protocol.md) and
-[statistical analysis plan](protocols/statistical_analysis_plan.md) are
-drafts. [Related work](literature/related_work.md) records the initial
-literature review. Benchmark-wide residue mapping, protein-family
-leakage checks, baseline reproduction, model training, uncertainty
-calibration and held-out evaluation remain pending. The six executed
-notebooks cover the work in this pilot. The planned 21-notebook study and
-publication deliverables require results from the remaining phases.
-
-Code is MIT-licensed. Cite CryptoBench and the original PDB depositions when
-reusing the pilot. [Software citation](CITATION.cff)
+Code is MIT-licensed. Cite CryptoBench, RCSB PDB and ESM-2 when reusing the
+study. [Software citation](CITATION.cff)

@@ -1,0 +1,20 @@
+{
+  "test": {
+    "development_matched_positives": null,
+    "mean_structure_coverage": 0.9269541675426537,
+    "observed_residues": 13398,
+    "structures": 47
+  },
+  "train": {
+    "development_matched_positives": 2877,
+    "mean_structure_coverage": 0.9330693862451002,
+    "observed_residues": 39008,
+    "structures": 156
+  },
+  "validation": {
+    "development_matched_positives": 1068,
+    "mean_structure_coverage": 0.935126008946663,
+    "observed_residues": 15324,
+    "structures": 59
+  }
+}

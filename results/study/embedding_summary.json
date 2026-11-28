@@ -1,0 +1,6 @@
+{
+  "chains": 262,
+  "device": "cpu",
+  "dimensions": 320,
+  "dtype": "float32"
+}

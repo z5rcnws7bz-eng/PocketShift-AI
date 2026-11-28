@@ -1,0 +1,93 @@
+{
+  "APOE": {
+    "accession": "P02649",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [],
+    "role": "Separate isoform and lipidation review",
+    "structures": []
+  },
+  "BACE1": {
+    "accession": "P56817",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [
+      "train-0"
+    ],
+    "role": "Apo\u2013holo structural comparison",
+    "structures": [
+      {
+        "entry": "3TPJ",
+        "matching_entities": [
+          "3TPJ_1"
+        ],
+        "metadata_url": "https://data.rcsb.org/rest/v1/core/entry/3TPJ",
+        "resolution_angstrom": [
+          1.61
+        ],
+        "title": "APO structure of BACE1"
+      },
+      {
+        "entry": "3TPP",
+        "matching_entities": [
+          "3TPP_1"
+        ],
+        "metadata_url": "https://data.rcsb.org/rest/v1/core/entry/3TPP",
+        "resolution_angstrom": [
+          1.6
+        ],
+        "title": "Crystal structure of BACE1 complexed with an inhibitor"
+      }
+    ]
+  },
+  "CDK5": {
+    "accession": "Q00535",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [],
+    "role": "Secondary structural catalog",
+    "structures": [
+      {
+        "entry": "1H4L",
+        "matching_entities": [
+          "1H4L_1"
+        ],
+        "metadata_url": "https://data.rcsb.org/rest/v1/core/entry/1H4L",
+        "resolution_angstrom": [
+          2.65
+        ],
+        "title": "Structure and regulation of the CDK5-p25(nck5a) complex"
+      }
+    ]
+  },
+  "GSK3B": {
+    "accession": "P49841",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [],
+    "role": "Secondary structural catalog",
+    "structures": [
+      {
+        "entry": "1Q5K",
+        "matching_entities": [
+          "1Q5K_1"
+        ],
+        "metadata_url": "https://data.rcsb.org/rest/v1/core/entry/1Q5K",
+        "resolution_angstrom": [
+          1.94
+        ],
+        "title": "crystal structure of Glycogen synthase kinase 3 in complexed with inhibitor"
+      }
+    ]
+  },
+  "MAPT": {
+    "accession": "P10636",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [],
+    "role": "Separate disorder and fibril protocol",
+    "structures": []
+  },
+  "TREM2": {
+    "accession": "Q9NZC2",
+    "independent_pocket_validation": false,
+    "official_benchmark_folds": [],
+    "role": "Separate construct review",
+    "structures": []
+  }
+}

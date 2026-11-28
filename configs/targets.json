@@ -1,0 +1,8 @@
+{
+  "BACE1": {"accession": "P56817", "entries": ["3TPJ", "3TPP"], "role": "Apo–holo structural comparison"},
+  "GSK3B": {"accession": "P49841", "entries": ["1Q5K"], "role": "Secondary structural catalog"},
+  "CDK5": {"accession": "Q00535", "entries": ["1H4L"], "role": "Secondary structural catalog"},
+  "APOE": {"accession": "P02649", "entries": [], "role": "Separate isoform and lipidation review"},
+  "TREM2": {"accession": "Q9NZC2", "entries": [], "role": "Separate construct review"},
+  "MAPT": {"accession": "P10636", "entries": [], "role": "Separate disorder and fibril protocol"}
+}

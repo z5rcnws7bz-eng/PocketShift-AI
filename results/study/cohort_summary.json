@@ -1,0 +1,23 @@
+{
+  "attrition_chains": {
+    "construct_length_out_of_range": 3,
+    "multiple_annotated_chains": 336,
+    "nonstandard_sequence": 2,
+    "not_unambiguous_human_clustered_entity": 675,
+    "reserved_disease_case": 1,
+    "test_family_removed_from_development": 1,
+    "validation_family_removed_from_training": 1
+  },
+  "candidate_chains": {
+    "test": 47,
+    "train": 156,
+    "validation": 59
+  },
+  "cross_partition_family_components": 0,
+  "definition": "Connected components of RCSB 30% clusters, exact sequences, UniProt accessions and co-occurring annotated apo chains",
+  "family_components": {
+    "test": 46,
+    "train": 153,
+    "validation": 58
+  }
+}

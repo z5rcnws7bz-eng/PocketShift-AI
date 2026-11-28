@@ -3,7 +3,9 @@ channels:
   - conda-forge
 dependencies:
   - python=3.11
+  - numpy=2.2.6
+  - libblas=*=*openblas
   - make
   - pip
   - pip:
-      - -e .[dev]
+      - -e .[dev,study]
