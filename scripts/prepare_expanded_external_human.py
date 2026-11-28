@@ -29,12 +29,15 @@ class OmittedMolecule:
         pass
 
 
+_OMITTED_MOLECULE = OmittedMolecule()
+
+
 class ReleaseReader(pickle.Unpickler):
     """Ignore RDKit fingerprint and molecule objects in the hash-pinned release."""
 
     def find_class(self, module, name):
         if module.startswith("rdkit."):
-            return OmittedMolecule
+            return lambda *args: _OMITTED_MOLECULE
         return super().find_class(module, name)
 
 

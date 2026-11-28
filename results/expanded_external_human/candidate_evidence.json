@@ -1,0 +1,1304 @@
+{
+  "coordinate_manifest": {
+    "1A3S": {
+      "sha256": "b586c48b259f6cc48ed6c46306bbd585df086e8c49eb2ff501c03f22eb9a8c47",
+      "url": "https://files.rcsb.org/download/1A3S.cif.gz"
+    },
+    "1A7X": {
+      "sha256": "b91224718a535666b35d10814b41ed5da92309e68c1cdac252a43f7a4cbd4b44",
+      "url": "https://files.rcsb.org/download/1A7X.cif.gz"
+    },
+    "1AUC": {
+      "sha256": "9cec9f4ad5a326738df1d56d81e156e994e40715dd250ec19ce9ac0556ba4a5a",
+      "url": "https://files.rcsb.org/download/1AUC.cif.gz"
+    },
+    "1CZV": {
+      "sha256": "d6ab656fc3a6e75bcc7bd022db88385d3893bb203d8506ef23256b9649543671",
+      "url": "https://files.rcsb.org/download/1CZV.cif.gz"
+    },
+    "1EMH": {
+      "sha256": "53ae77bfc15e9025ab5238cca97c9d46066495163b94da4c85901661e93a505a",
+      "url": "https://files.rcsb.org/download/1EMH.cif.gz"
+    },
+    "1FGK": {
+      "sha256": "d2a3ba41219ea6bd4e9f4bd567fb42f4d8fdac03138079fc3f77977b9a46b0cf",
+      "url": "https://files.rcsb.org/download/1FGK.cif.gz"
+    },
+    "1GAG": {
+      "sha256": "697b6e3a4a2aabba1d246882c9031fe36d952042d9dbec6511b5c47a518dc7b3",
+      "url": "https://files.rcsb.org/download/1GAG.cif.gz"
+    },
+    "1GSD": {
+      "sha256": "d13bae07b5bdaeaa54c1a19100ddc575369ea34a59e5345ba0bfd47167b1fca6",
+      "url": "https://files.rcsb.org/download/1GSD.cif.gz"
+    },
+    "1GZK": {
+      "sha256": "23f60cc48d318024fc80fc6520c3a1f32377a6985affe9f1b69b34222d39dcb9",
+      "url": "https://files.rcsb.org/download/1GZK.cif.gz"
+    },
+    "1HCL": {
+      "sha256": "d269330fd0e84ae32abf4f06fa4965c07b016a6707fc3d0102765b794a54cb46",
+      "url": "https://files.rcsb.org/download/1HCL.cif.gz"
+    },
+    "1JUO": {
+      "sha256": "730c7851ad38e0e0195b43af2d2c0389e5db9064eef8d6b58da236037ef8bfe5",
+      "url": "https://files.rcsb.org/download/1JUO.cif.gz"
+    },
+    "1KTZ": {
+      "sha256": "04ca8364d0ea1fe2148135e6a8ed05f386ea9ca1af62e4e05f0249d9099f196a",
+      "url": "https://files.rcsb.org/download/1KTZ.cif.gz"
+    },
+    "1LZ4": {
+      "sha256": "5ec6f8f1d2dfbb46084a6155b496b2849546e96bcf636c2eec828a0b9510a721",
+      "url": "https://files.rcsb.org/download/1LZ4.cif.gz"
+    },
+    "1POD": {
+      "sha256": "6bfc799c4adab02a8af1b713f2b93c2bcc49bcdee9f58b2b80b94234666b960f",
+      "url": "https://files.rcsb.org/download/1POD.cif.gz"
+    },
+    "1T8P": {
+      "sha256": "cfca3b75f7420a7be2fe4229d3a85b112e8d0a63124d60f01da83488d238242e",
+      "url": "https://files.rcsb.org/download/1T8P.cif.gz"
+    },
+    "1TAZ": {
+      "sha256": "b6d858583ecbdbdcdc073145f3091aeb5a43e9a00d702a1ad152ebc43bf2a1ee",
+      "url": "https://files.rcsb.org/download/1TAZ.cif.gz"
+    },
+    "1TFC": {
+      "sha256": "7260cc4435d610a6b6dc42bcdc03fa06d49cb581b365a96c59e9fa862140eb75",
+      "url": "https://files.rcsb.org/download/1TFC.cif.gz"
+    },
+    "1UCF": {
+      "sha256": "e0bb74c2f09a019f63613a862f44ccebb7d2578d144abcde728d90adb5857434",
+      "url": "https://files.rcsb.org/download/1UCF.cif.gz"
+    },
+    "1V1R": {
+      "sha256": "27c19bba807dea1897fd72061fb92365c67cf996835959f4441dec66090fd427",
+      "url": "https://files.rcsb.org/download/1V1R.cif.gz"
+    },
+    "2AR7": {
+      "sha256": "a46ee55373dd9fa82b8a1318aefe572c96e2ebacc20f94f643b1ec033b95d598",
+      "url": "https://files.rcsb.org/download/2AR7.cif.gz"
+    },
+    "2GER": {
+      "sha256": "17bd8ccc93e232923a727c40baae39f4156b3eadb44d31ba7787aa3c3dafaeeb",
+      "url": "https://files.rcsb.org/download/2GER.cif.gz"
+    },
+    "2IHC": {
+      "sha256": "f26e8fb5023c2c9d71b7744c95c13cb6ba013662356218b759c4759224f6d022",
+      "url": "https://files.rcsb.org/download/2IHC.cif.gz"
+    },
+    "2II0": {
+      "sha256": "bc5188f5488d91c0815f9e0fb8aca4269c6310db22dcb312097fbcab478be947",
+      "url": "https://files.rcsb.org/download/2II0.cif.gz"
+    },
+    "2NS2": {
+      "sha256": "c3d94bd926aeb2694edefece6c31df744d25439c34e6d3cbf226869ceee3dcd4",
+      "url": "https://files.rcsb.org/download/2NS2.cif.gz"
+    },
+    "2OB4": {
+      "sha256": "432e8fdce2eb4ccd185838e80def4e4d7077e44331aef099d1dd876e6bb390f2",
+      "url": "https://files.rcsb.org/download/2OB4.cif.gz"
+    },
+    "2OCK": {
+      "sha256": "474f74538b22caeb1ef8b585e0a6ce3f44f1028868540cf15899ae56fee5e59b",
+      "url": "https://files.rcsb.org/download/2OCK.cif.gz"
+    },
+    "2OVE": {
+      "sha256": "677d52dfc2793e920e06340ecad093069b948112e69e2baf8a71cae00709e903",
+      "url": "https://files.rcsb.org/download/2OVE.cif.gz"
+    },
+    "2R5G": {
+      "sha256": "cf5f3594eb803062ae035f4f5e716526905054d3d3281a4b5d46336ce85346e6",
+      "url": "https://files.rcsb.org/download/2R5G.cif.gz"
+    },
+    "2V2X": {
+      "sha256": "cdbc915409aa7607b5609d16dadd76cb4b03566e5b1be40c287b7748c91d7abf",
+      "url": "https://files.rcsb.org/download/2V2X.cif.gz"
+    },
+    "3CAL": {
+      "sha256": "25cf1aa0c8f3504eccd528700fd62e020b011c6773421096ff01b82caf9a38ef",
+      "url": "https://files.rcsb.org/download/3CAL.cif.gz"
+    },
+    "3ECV": {
+      "sha256": "5970b8b58a3a9f3b3ebbe6848285e64899af9c2855c20d7da72b51713b1ba28c",
+      "url": "https://files.rcsb.org/download/3ECV.cif.gz"
+    },
+    "3ENM": {
+      "sha256": "7c3aac18938fae5799d8e7f81215a39c9d5665db04b8e984f20f585123bbdf55",
+      "url": "https://files.rcsb.org/download/3ENM.cif.gz"
+    },
+    "3EVS": {
+      "sha256": "9813055c3901b51c55f08c9380545ba16b8aaaa255a78961bfc93f50777040cf",
+      "url": "https://files.rcsb.org/download/3EVS.cif.gz"
+    },
+    "3GLK": {
+      "sha256": "7ba6a6f926f0942b6d5affbbd579d816a3e264101caa4e5c139827afe68d557d",
+      "url": "https://files.rcsb.org/download/3GLK.cif.gz"
+    },
+    "3LDN": {
+      "sha256": "3107bf7e0a0979f278f4894428dcb6cee17b2ed589429e79e9b6957bf8a1d875",
+      "url": "https://files.rcsb.org/download/3LDN.cif.gz"
+    },
+    "3QCN": {
+      "sha256": "8331b23097c46a9d8c5319e6642a82e852087c118ceb2f7823d0231c7dab5bac",
+      "url": "https://files.rcsb.org/download/3QCN.cif.gz"
+    },
+    "3RCW": {
+      "sha256": "ff730d5caf4faaab3ea7afea1df8ceafb9e167c79e4d65548013658e82d2a524",
+      "url": "https://files.rcsb.org/download/3RCW.cif.gz"
+    },
+    "3U84": {
+      "sha256": "fbd9981e6aac89722f3c9b83513af68bca43d12362520c7bb69dfb1c295e623a",
+      "url": "https://files.rcsb.org/download/3U84.cif.gz"
+    },
+    "3UYS": {
+      "sha256": "161eddc095aa5fef91625706b972a14524c505c45347b6d5de374d9caec7a3de",
+      "url": "https://files.rcsb.org/download/3UYS.cif.gz"
+    },
+    "3VCM": {
+      "sha256": "7a356bec03c82facae839890cb8101df047b164cc2abfc19137e7c2e779f037e",
+      "url": "https://files.rcsb.org/download/3VCM.cif.gz"
+    },
+    "4ASZ": {
+      "sha256": "c9560869fa535ae66711f1bbe5a848106cdea6043ceff1f9e66eb6c7400b7a24",
+      "url": "https://files.rcsb.org/download/4ASZ.cif.gz"
+    },
+    "4C41": {
+      "sha256": "eaa167b7bb37e37a15cfd106bd2d84ca6bcdca8a4b9ccedb8ac9197b587a0ad8",
+      "url": "https://files.rcsb.org/download/4C41.cif.gz"
+    },
+    "4F11": {
+      "sha256": "f86f4375787551d7040b49fc02a23b96e1faa2556a1f19a9404a2384be0dde74",
+      "url": "https://files.rcsb.org/download/4F11.cif.gz"
+    },
+    "4F80": {
+      "sha256": "f117feac7e5ae8fdd8363a7c3bba16c59ce45afd7d75ea7035314878c8fb1b93",
+      "url": "https://files.rcsb.org/download/4F80.cif.gz"
+    },
+    "4F95": {
+      "sha256": "e433fd0d36969f029b2a65a0e6c66dee33920c9a27f6521111138ee2b14fec3c",
+      "url": "https://files.rcsb.org/download/4F95.cif.gz"
+    },
+    "4HW4": {
+      "sha256": "56e0f8d5c25bdb105feb41936efe8de966f22dafc4832c36d832c3ee469ccd3f",
+      "url": "https://files.rcsb.org/download/4HW4.cif.gz"
+    },
+    "4IEA": {
+      "sha256": "aa53d94cf0052d0b8c677e36fbdcce253d44e74c96ca43952566647b814d9367",
+      "url": "https://files.rcsb.org/download/4IEA.cif.gz"
+    },
+    "4PW8": {
+      "sha256": "d49b6333a827b5411d7e59f847f737dcba7ad24664adc776317e5079d853fa81",
+      "url": "https://files.rcsb.org/download/4PW8.cif.gz"
+    },
+    "4PYJ": {
+      "sha256": "0c81d3cb7d741dde5d3123f1a65c7e79750de034e79e0cd6d404cc35fcfa0de5",
+      "url": "https://files.rcsb.org/download/4PYJ.cif.gz"
+    },
+    "4TRL": {
+      "sha256": "85dbd9d92dc50dd686e3ea6d3f53037664fd5dec59db413e13165ed6f92633d2",
+      "url": "https://files.rcsb.org/download/4TRL.cif.gz"
+    },
+    "4YNO": {
+      "sha256": "8c1622b81f065546afa61abdcf605078888d13282bb01dbf87a4b548e281fd5b",
+      "url": "https://files.rcsb.org/download/4YNO.cif.gz"
+    },
+    "5A7H": {
+      "sha256": "338ee4d66773d165695df63e775a30bea714458263823c483ccd51a6d0a344e0",
+      "url": "https://files.rcsb.org/download/5A7H.cif.gz"
+    },
+    "5AWX": {
+      "sha256": "a2a3e0f1557f04c52c82c6b666eb2d413da474cb900486b33c9978c1a7479e04",
+      "url": "https://files.rcsb.org/download/5AWX.cif.gz"
+    },
+    "5GNU": {
+      "sha256": "6138ef6b3cd0fa4364a9ee118ac9d555da409f9b6ec527ac644bf53a3a971a64",
+      "url": "https://files.rcsb.org/download/5GNU.cif.gz"
+    },
+    "5M2I": {
+      "sha256": "6e2360d328652e7665df8c74547f6b1ae53a7211a2325b0a5c01fa8f799605ce",
+      "url": "https://files.rcsb.org/download/5M2I.cif.gz"
+    },
+    "5NNF": {
+      "sha256": "c9552c9be03331d1a1ff6cc2d23718dcbfeb9c72694c9db7fde2490fc14a96a3",
+      "url": "https://files.rcsb.org/download/5NNF.cif.gz"
+    },
+    "5PZR": {
+      "sha256": "bf9115caa15f38c92a745745efbb4cedd460ab595bba2ea44a6997c3b40d9fbe",
+      "url": "https://files.rcsb.org/download/5PZR.cif.gz"
+    },
+    "5T44": {
+      "sha256": "ec44262f23f9d9e48c31e1477028cdd02d00fac9883164d6418e629a81d4b6fc",
+      "url": "https://files.rcsb.org/download/5T44.cif.gz"
+    },
+    "6CCT": {
+      "sha256": "8dbf27ce84560012ff12c34347b01109da7fc64d8cf0dfa4a1ca38a8d826eafc",
+      "url": "https://files.rcsb.org/download/6CCT.cif.gz"
+    },
+    "6D0C": {
+      "sha256": "7c5b58c66091e93a899e298fd7acb88eb4d63f06dc28c8239158220325752936",
+      "url": "https://files.rcsb.org/download/6D0C.cif.gz"
+    },
+    "6DUP": {
+      "sha256": "5df9655c82c82221460475f7334538ddbb7e5747bc902728dd732beee510637e",
+      "url": "https://files.rcsb.org/download/6DUP.cif.gz"
+    },
+    "6IBD": {
+      "sha256": "103c374c572a9477de49005f9a739879ff5385ad98420aee9998562012065531",
+      "url": "https://files.rcsb.org/download/6IBD.cif.gz"
+    },
+    "6K9Y": {
+      "sha256": "cb9749b6a462dce9cfa169f2972fb7151fc05fddddd72ae51002a8583dab657d",
+      "url": "https://files.rcsb.org/download/6K9Y.cif.gz"
+    },
+    "6L8B": {
+      "sha256": "3449e4e59aef9e04cede7397499ea22a95d598cd722d6dcb78e2e8a02d6bcce3",
+      "url": "https://files.rcsb.org/download/6L8B.cif.gz"
+    },
+    "6PW9": {
+      "sha256": "8f6caa320ec173895a77bc8e4951b7fe26900bd72d7d6fd3e30c30c25445b9a8",
+      "url": "https://files.rcsb.org/download/6PW9.cif.gz"
+    },
+    "6QG8": {
+      "sha256": "4f81cb8aa941c9925755697aeebc8408310130a38f755a23222662457143d745",
+      "url": "https://files.rcsb.org/download/6QG8.cif.gz"
+    },
+    "6QGS": {
+      "sha256": "9a9a1c1c144f3b2c7708b9d959c7a0e00fe515c9cd2852e1fa338fd20e092d54",
+      "url": "https://files.rcsb.org/download/6QGS.cif.gz"
+    },
+    "6QNV": {
+      "sha256": "bb693d305d05590f60627a78735ebca90235029ca88c14289e8183507744d2c1",
+      "url": "https://files.rcsb.org/download/6QNV.cif.gz"
+    },
+    "6TLC": {
+      "sha256": "892717d7581dcac909d49ce1cfc3c1a61f8e7c64650124de3a1ae50d8df38eca",
+      "url": "https://files.rcsb.org/download/6TLC.cif.gz"
+    },
+    "6U8Z": {
+      "sha256": "6dcfdadb6aeafca86c06c5199e27e21e4e345c399595a69bd3292ecbf8f26a09",
+      "url": "https://files.rcsb.org/download/6U8Z.cif.gz"
+    },
+    "6UGH": {
+      "sha256": "6e7e64a6de5f2d8856681089d1f0fe910ca15b17b2dcb2a6c2bd1a3f0fd40bf4",
+      "url": "https://files.rcsb.org/download/6UGH.cif.gz"
+    },
+    "6UUS": {
+      "sha256": "f673e96f8d45c016aad1fd6b40381b0c40830c8d91b04a155932714bdab02d7c",
+      "url": "https://files.rcsb.org/download/6UUS.cif.gz"
+    },
+    "6VO7": {
+      "sha256": "8805c02356dbe0c7af1cd7c4536791a0e1c9745f504bc31ce92eed51c20a0568",
+      "url": "https://files.rcsb.org/download/6VO7.cif.gz"
+    },
+    "6X3E": {
+      "sha256": "10d64f42ddf47c173787e8eb904144adbd7773a7e033914945ba77f95af997f8",
+      "url": "https://files.rcsb.org/download/6X3E.cif.gz"
+    },
+    "6XXR": {
+      "sha256": "24c82d533503cc6e4bcc7d4fdb7df430ec2e0316603d32755c2003041b2866be",
+      "url": "https://files.rcsb.org/download/6XXR.cif.gz"
+    },
+    "6Y23": {
+      "sha256": "d5293b19c9630b2e66485e813b1caa08cc14544d1a7805a8c640ab1e525b99b0",
+      "url": "https://files.rcsb.org/download/6Y23.cif.gz"
+    },
+    "7CR0": {
+      "sha256": "0732bc89185a6da7ac23838e9c8bb2c6cfffb10d9acbbe235af3bbb5f89960bf",
+      "url": "https://files.rcsb.org/download/7CR0.cif.gz"
+    },
+    "7FYA": {
+      "sha256": "689c573642c42f23748435f5c26f106a61a12ab416d70bdf5e30cf7b23b4cc94",
+      "url": "https://files.rcsb.org/download/7FYA.cif.gz"
+    },
+    "7QFT": {
+      "sha256": "1d3c8e79053b6413bfc77537e0277b6d8a97dcd1aa4ef425f29378bfb09f71f8",
+      "url": "https://files.rcsb.org/download/7QFT.cif.gz"
+    },
+    "8HMX": {
+      "sha256": "73d0c0cdfa9233d5c082f2c042c040032131c3b0aefefe501f4656a3909d5cb1",
+      "url": "https://files.rcsb.org/download/8HMX.cif.gz"
+    },
+    "8PI4": {
+      "sha256": "801a2c782655d6ee117c48dbb4e4fa1b44dcdeee888b16997f9f517cece8e80a",
+      "url": "https://files.rcsb.org/download/8PI4.cif.gz"
+    },
+    "8PQK": {
+      "sha256": "0fc6081ad1d1db0b40407f79f6f271beb3674b6f0a8248684c411aff6e3b02fd",
+      "url": "https://files.rcsb.org/download/8PQK.cif.gz"
+    },
+    "8QR1": {
+      "sha256": "b3bf4b2910f507749f4af63d572bc858b480c3e34452cbbd2dc15381f608facd",
+      "url": "https://files.rcsb.org/download/8QR1.cif.gz"
+    },
+    "8RO8": {
+      "sha256": "da9e1ffd0f4d8ea192d84c85ad8b7a09bf405f8eb300d8c14e47088462ac5391",
+      "url": "https://files.rcsb.org/download/8RO8.cif.gz"
+    },
+    "9B05": {
+      "sha256": "f6a81e74f10191f55b7daca5b87b0ae92eed6b12b92868de948b065e3ca20c9f",
+      "url": "https://files.rcsb.org/download/9B05.cif.gz"
+    },
+    "9C54": {
+      "sha256": "e6f49fa8c1dba93e075c3251d9312c01b33034558d3cc9e33efb99b4df3ca309",
+      "url": "https://files.rcsb.org/download/9C54.cif.gz"
+    },
+    "9EUU": {
+      "sha256": "ad4615f6234a708e2b186aaf676064f96711358372fd49ce67fc83023629c7cb",
+      "url": "https://files.rcsb.org/download/9EUU.cif.gz"
+    },
+    "9IMW": {
+      "sha256": "5218c696139d07f553af2ebf154c6efe2b31ea2c1a29f0a4195fd86005e217cf",
+      "url": "https://files.rcsb.org/download/9IMW.cif.gz"
+    },
+    "9IWJ": {
+      "sha256": "8a4d48ba66e85d824a80e6b98528851821e730725ab66d2ee6e68451134646cb",
+      "url": "https://files.rcsb.org/download/9IWJ.cif.gz"
+    }
+  },
+  "domain_rows": {
+    "1A3S:A": {
+      "classified_observed_residues": 153,
+      "entry_response": true,
+      "key": "1A3S:A",
+      "observed_residues": 153,
+      "response_sha256": "25dce64885e52a83f1eb9aa5a7a6efc5807d161de00538fa69ac48ec26b26277",
+      "split": "test",
+      "superfamilies": {
+        "3.10.110.10": 153
+      }
+    },
+    "1A7X:A": {
+      "classified_observed_residues": 107,
+      "entry_response": true,
+      "key": "1A7X:A",
+      "observed_residues": 107,
+      "response_sha256": "6d356c6ea2f197b24ea429810b5930c5215ea8204f10c8a2948ba9b4e6410702",
+      "split": "test",
+      "superfamilies": {
+        "3.10.50.40": 107
+      }
+    },
+    "1AUC:A": {
+      "classified_observed_residues": 105,
+      "entry_response": true,
+      "key": "1AUC:A",
+      "observed_residues": 105,
+      "response_sha256": "89103b372dbbba0da4548614a54a48659a815fcc9c0be498edcdf5c04c80fc52",
+      "split": "test",
+      "superfamilies": {
+        "3.40.30.10": 105
+      }
+    },
+    "1CZV:A": {
+      "classified_observed_residues": 159,
+      "entry_response": true,
+      "key": "1CZV:A",
+      "observed_residues": 159,
+      "response_sha256": "0e8c5a3c8d65d7127c0dd62488c8a8f273966b6b82a057cc547d33768ca4a83b",
+      "split": "test",
+      "superfamilies": {
+        "2.60.120.260": 159
+      }
+    },
+    "1EMH:A": {
+      "classified_observed_residues": 223,
+      "entry_response": true,
+      "key": "1EMH:A",
+      "observed_residues": 223,
+      "response_sha256": "a92e3ad537291e9755c94d9339729c9a05e789a1ac65e842ca6315702012dc93",
+      "split": "test",
+      "superfamilies": {
+        "3.40.470.10": 223
+      }
+    },
+    "1FGK:A": {
+      "classified_observed_residues": 274,
+      "entry_response": true,
+      "key": "1FGK:A",
+      "observed_residues": 278,
+      "response_sha256": "6d1040225f4526d6c176f442762c756b398b65efdb5c35e5c9338c18c5392b81",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 184,
+        "3.30.200.20": 90
+      }
+    },
+    "1GAG:A": {
+      "classified_observed_residues": 298,
+      "entry_response": true,
+      "key": "1GAG:A",
+      "observed_residues": 303,
+      "response_sha256": "24c6e42ce8b25155f42ab59996cbc2bf5d0ad8d5c983f4c782209466c3700803",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 203,
+        "3.30.200.20": 95
+      }
+    },
+    "1GSD:A": {
+      "classified_observed_residues": 208,
+      "entry_response": true,
+      "key": "1GSD:A",
+      "observed_residues": 208,
+      "response_sha256": "b81bc5bdb9b0f8d3f4fe3d15386735051372e961f92e76eaa04938150f39d1eb",
+      "split": "test",
+      "superfamilies": {
+        "1.20.1050.10": 109,
+        "3.40.30.10": 99
+      }
+    },
+    "1GZK:A": {
+      "classified_observed_residues": 269,
+      "entry_response": true,
+      "key": "1GZK:A",
+      "observed_residues": 271,
+      "response_sha256": "5815cd47b6d4f29110720bab3fc597b0161d66d173649d56d02a9af27ca48cbd",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 178,
+        "3.30.200.20": 91
+      }
+    },
+    "1HCL:A": {
+      "classified_observed_residues": 293,
+      "entry_response": true,
+      "key": "1HCL:A",
+      "observed_residues": 294,
+      "response_sha256": "ae45d60be56c81bb33df3b780a86faa8f44e280ac9f68cc155ae763831506f11",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 213,
+        "3.30.200.20": 80
+      }
+    },
+    "1JUO:B": {
+      "classified_observed_residues": 172,
+      "entry_response": true,
+      "key": "1JUO:B",
+      "observed_residues": 172,
+      "response_sha256": "7451abf95ee8ee1cdbe1512bd5fc75776390fd07a39977ff2f49aaf3c47eabea",
+      "split": "test",
+      "superfamilies": {
+        "1.10.238.10": 172
+      }
+    },
+    "1KTZ:A": {
+      "classified_observed_residues": 82,
+      "entry_response": true,
+      "key": "1KTZ:A",
+      "observed_residues": 82,
+      "response_sha256": "a8b3a2b56d4d2cb8ffbfab3cd00eb1c7b3a7bcbacf7801317a712720e893a8c3",
+      "split": "test",
+      "superfamilies": {
+        "2.10.90.10": 82
+      }
+    },
+    "1LZ4:A": {
+      "classified_observed_residues": 130,
+      "entry_response": true,
+      "key": "1LZ4:A",
+      "observed_residues": 130,
+      "response_sha256": "a16d33fe0fd9cf8b459b83417994705149480e06f6e19d1c15d9835e98776d47",
+      "split": "test",
+      "superfamilies": {
+        "1.10.530.10": 130
+      }
+    },
+    "1POD:A": {
+      "classified_observed_residues": 124,
+      "entry_response": true,
+      "key": "1POD:A",
+      "observed_residues": 124,
+      "response_sha256": "de059e9022d8e89c421e3037668c9d6eb1659a158b030ef60b5a308b53388bf5",
+      "split": "test",
+      "superfamilies": {
+        "1.20.90.10": 124
+      }
+    },
+    "1T8P:B": {
+      "classified_observed_residues": 249,
+      "entry_response": true,
+      "key": "1T8P:B",
+      "observed_residues": 249,
+      "response_sha256": "6e7c704965c8c5d9f591221479e176b2263e3d03545acddfb3fdd4de9dc6224e",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.1240": 249
+      }
+    },
+    "1TAZ:A": {
+      "classified_observed_residues": 322,
+      "entry_response": true,
+      "key": "1TAZ:A",
+      "observed_residues": 322,
+      "response_sha256": "2399c1deb7a6825061215fa051cc9f0d26237feb61cb2fb45f403091e5443a81",
+      "split": "test",
+      "superfamilies": {
+        "1.10.1300.10": 322
+      }
+    },
+    "1TFC:A": {
+      "classified_observed_residues": 226,
+      "entry_response": true,
+      "key": "1TFC:A",
+      "observed_residues": 226,
+      "response_sha256": "744e92a5348404d7aeb6ff89bbaff1916a632a4ec3bd68656f0b2167ab71e982",
+      "split": "test",
+      "superfamilies": {
+        "1.10.565.10": 226
+      }
+    },
+    "1UCF:A": {
+      "classified_observed_residues": 188,
+      "entry_response": true,
+      "key": "1UCF:A",
+      "observed_residues": 188,
+      "response_sha256": "6d880a030e7230a9f56b3caf2929257b91f65b532ad72e08988fbc6c9c0982fe",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.880": 188
+      }
+    },
+    "1V1R:A": {
+      "classified_observed_residues": 352,
+      "entry_response": true,
+      "key": "1V1R:A",
+      "observed_residues": 352,
+      "response_sha256": "5d6090e5a86eebd395ffe4fa57fc2548a1f7633e6948b4245026cf963b29cf33",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.970": 352
+      }
+    },
+    "2AR7:B": {
+      "classified_observed_residues": 221,
+      "entry_response": true,
+      "key": "2AR7:B",
+      "observed_residues": 221,
+      "response_sha256": "7fed9367ac6be1402e1412da2cab2d1b4b1a81ba5ff44e067ae15d7d79bfc14c",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.300": 221
+      }
+    },
+    "2GER:A": {
+      "classified_observed_residues": 277,
+      "entry_response": true,
+      "key": "2GER:A",
+      "observed_residues": 277,
+      "response_sha256": "c7f87a96814d781624d767d7c1cea1d2d33eb934b3f7e978db902fcc7b2a8635",
+      "split": "test",
+      "superfamilies": {
+        "1.10.3730.10": 105,
+        "3.40.50.720": 172
+      }
+    },
+    "2IHC:A": {
+      "classified_observed_residues": 109,
+      "entry_response": true,
+      "key": "2IHC:A",
+      "observed_residues": 117,
+      "response_sha256": "7c80a470b1e03472aca0550f0af312f49c10d0e59adc333b7b88212811670200",
+      "split": "test",
+      "superfamilies": {
+        "3.30.710.10": 109
+      }
+    },
+    "2II0:A": {
+      "classified_observed_residues": 452,
+      "entry_response": true,
+      "key": "2II0:A",
+      "observed_residues": 463,
+      "response_sha256": "26c8802c2174e02332f48d434b13f3abebf3e0867fd4f048b3cab07519eac560",
+      "split": "test",
+      "superfamilies": {
+        "1.10.840.10": 242,
+        "1.20.870.10": 210
+      }
+    },
+    "2NS2:B": {
+      "classified_observed_residues": 172,
+      "entry_response": true,
+      "key": "2NS2:B",
+      "observed_residues": 172,
+      "response_sha256": "aadb04de9ca7f54ea83a2cafc086d047e4c006121eafe4fc42fd28c7152df226",
+      "split": "test",
+      "superfamilies": {
+        "2.80.10.70": 172
+      }
+    },
+    "2OB4:A": {
+      "classified_observed_residues": 157,
+      "entry_response": true,
+      "key": "2OB4:A",
+      "observed_residues": 157,
+      "response_sha256": "79302e2cb37c6d91ef4afa3f85154d2ac7a5419d3d3ea77e88812ab0dd6a169e",
+      "split": "test",
+      "superfamilies": {
+        "3.10.110.10": 157
+      }
+    },
+    "2OCK:A": {
+      "classified_observed_residues": 254,
+      "entry_response": true,
+      "key": "2OCK:A",
+      "observed_residues": 254,
+      "response_sha256": "1a21996f40a88d5bef7fcb6bb2357efc8bcdc3e316d5210500c17309a24c020f",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.1820": 254
+      }
+    },
+    "2OVE:A": {
+      "classified_observed_residues": 162,
+      "entry_response": true,
+      "key": "2OVE:A",
+      "observed_residues": 162,
+      "response_sha256": "af2d2a50cc0f081628a8d3f5e632312061122133714ce1da38f1b250ca5d79ed",
+      "split": "test",
+      "superfamilies": {
+        "2.40.128.20": 162
+      }
+    },
+    "2R5G:A": {
+      "classified_observed_residues": 237,
+      "entry_response": true,
+      "key": "2R5G:A",
+      "observed_residues": 237,
+      "response_sha256": "c62bb042158f3dda889135f968ae6de369f3a36addbc071fb7f3b67132ab9b65",
+      "split": "test",
+      "superfamilies": {
+        "1.20.1050.10": 144,
+        "3.40.30.10": 93
+      }
+    },
+    "2V2X:D": {
+      "classified_observed_residues": 270,
+      "entry_response": true,
+      "key": "2V2X:D",
+      "observed_residues": 275,
+      "response_sha256": "6293b45e5ab35ff7a10f6348e697d4c73414b3b4297faee66d2728b36410e26d",
+      "split": "test",
+      "superfamilies": {
+        "2.60.40.10": 89,
+        "3.30.500.10": 181
+      }
+    },
+    "3CAL:C": {
+      "classified_observed_residues": 87,
+      "entry_response": true,
+      "key": "3CAL:C",
+      "observed_residues": 87,
+      "response_sha256": "ad8bd29f8247f4c7dac914eaf58e799f84d49898a6274293de5fcef3251a29b4",
+      "split": "test",
+      "superfamilies": {
+        "2.10.70.10": 87
+      }
+    },
+    "3ECV:D": {
+      "classified_observed_residues": 125,
+      "entry_response": true,
+      "key": "3ECV:D",
+      "observed_residues": 125,
+      "response_sha256": "14e8fe91c1cb5e20a9faa38c032e6e028ba0a70cb7538cea1fc75cd56f857bb7",
+      "split": "test",
+      "superfamilies": {
+        "2.60.40.200": 125
+      }
+    },
+    "3ENM:C": {
+      "classified_observed_residues": 274,
+      "entry_response": true,
+      "key": "3ENM:C",
+      "observed_residues": 275,
+      "response_sha256": "533ced041470827b17ad42a42f717d24888f9b6767d590670e7f0837195b6506",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 190,
+        "3.30.200.20": 84
+      }
+    },
+    "3EVS:B": {
+      "classified_observed_residues": 104,
+      "entry_response": true,
+      "key": "3EVS:B",
+      "observed_residues": 104,
+      "response_sha256": "eed634c76e60f48529d1efc708a769af4612c509ed897e6164ebd6c41d1cfe5c",
+      "split": "test",
+      "superfamilies": {
+        "2.10.90.10": 104
+      }
+    },
+    "3GLK:A": {
+      "classified_observed_residues": 465,
+      "entry_response": true,
+      "key": "3GLK:A",
+      "observed_residues": 465,
+      "response_sha256": "5b11766415c5f6204c7109777c80ac59e765edb2871332761e54d71d59987110",
+      "split": "test",
+      "superfamilies": {
+        "3.30.1490.20": 59,
+        "3.30.470.20": 221,
+        "3.40.50.20": 141,
+        "3.90.1770.10": 44
+      }
+    },
+    "3LDN:A": {
+      "classified_observed_residues": 382,
+      "entry_response": true,
+      "key": "3LDN:A",
+      "observed_residues": 382,
+      "response_sha256": "2ad68df11f94b6ca1ad686fe8fb12bb7d0d27d93c8e72fe9b3d01233deb7d5c5",
+      "split": "test",
+      "superfamilies": {
+        "3.30.30.30": 56,
+        "3.30.420.40": 242,
+        "3.90.640.10": 84
+      }
+    },
+    "3QCN:A": {
+      "classified_observed_residues": 286,
+      "entry_response": true,
+      "key": "3QCN:A",
+      "observed_residues": 286,
+      "response_sha256": "a419819bce3a3446a38a9c8f43890ccc66b022356459cf1891f7a21316de7464",
+      "split": "test",
+      "superfamilies": {
+        "3.90.190.10": 286
+      }
+    },
+    "3RCW:B": {
+      "classified_observed_residues": 118,
+      "entry_response": true,
+      "key": "3RCW:B",
+      "observed_residues": 118,
+      "response_sha256": "9693011c14991322eb04a0e3ca657eeefc729141f10f5a1e5162e6c5373b9196",
+      "split": "test",
+      "superfamilies": {
+        "1.20.920.10": 118
+      }
+    },
+    "3U84:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "3U84:B",
+      "observed_residues": 472,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "3UYS:A": {
+      "classified_observed_residues": 261,
+      "entry_response": true,
+      "key": "3UYS:A",
+      "observed_residues": 281,
+      "response_sha256": "849abc63248d0ab2bdcb99c4c807948613072257ea8d8ba3c3b5b709fc9fdfd8",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 207,
+        "3.30.200.20": 54
+      }
+    },
+    "3VCM:B": {
+      "classified_observed_residues": 324,
+      "entry_response": true,
+      "key": "3VCM:B",
+      "observed_residues": 325,
+      "response_sha256": "4322e11203e58e4c20fc80932959ec3a99960f790b7742f20e3099a801545299",
+      "split": "test",
+      "superfamilies": {
+        "2.40.70.10": 324
+      }
+    },
+    "4ASZ:A": {
+      "classified_observed_residues": 277,
+      "entry_response": true,
+      "key": "4ASZ:A",
+      "observed_residues": 289,
+      "response_sha256": "14f48debbbdde34490cc1a2067654444986fb483037bc79148055f2acb438ae6",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 187,
+        "3.30.200.20": 90
+      }
+    },
+    "4C41:A": {
+      "classified_observed_residues": 361,
+      "entry_response": true,
+      "key": "4C41:A",
+      "observed_residues": 367,
+      "response_sha256": "254f1d6e95c5e0430896eb1b482f564fb46f86fe0fbec5cbef6534bb07bc371c",
+      "split": "test",
+      "superfamilies": {
+        "2.30.39.10": 137,
+        "3.30.497.10": 224
+      }
+    },
+    "4F11:A": {
+      "classified_observed_residues": 417,
+      "entry_response": true,
+      "key": "4F11:A",
+      "observed_residues": 417,
+      "response_sha256": "16eaacbdfb4c7ab6c4be46f0f23ee6082932444243feb97e0d971db7ff8c4ca6",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.2300": 417
+      }
+    },
+    "4F80:A": {
+      "classified_observed_residues": 209,
+      "entry_response": true,
+      "key": "4F80:A",
+      "observed_residues": 209,
+      "response_sha256": "9c58bfe2e4c4be571cc0cc869e63bcf0e5b6b6b2d1673555d51a4015accd9278",
+      "split": "test",
+      "superfamilies": {
+        "2.60.40.10": 209
+      }
+    },
+    "4F95:A": {
+      "classified_observed_residues": 189,
+      "entry_response": true,
+      "key": "4F95:A",
+      "observed_residues": 189,
+      "response_sha256": "db991d7c8c6dcd59efafc0f7f0beffad0125c3ddc9bbc72f4a8892406769d739",
+      "split": "test",
+      "superfamilies": {
+        "3.90.950.10": 189
+      }
+    },
+    "4HW4:A": {
+      "classified_observed_residues": 149,
+      "entry_response": true,
+      "key": "4HW4:A",
+      "observed_residues": 154,
+      "response_sha256": "ab495a021eead375815ee6cb0e32af6ece309c15fa8117e14b3c2395bd4e2fbc",
+      "split": "test",
+      "superfamilies": {
+        "1.10.437.10": 149
+      }
+    },
+    "4IEA:A": {
+      "classified_observed_residues": 230,
+      "entry_response": true,
+      "key": "4IEA:A",
+      "observed_residues": 230,
+      "response_sha256": "c630d26a4046bf288c0951647cffa051756d3b9a6faeb753fe4fbbe108c0689e",
+      "split": "test",
+      "superfamilies": {
+        "1.20.190.20": 230
+      }
+    },
+    "4PW8:C": {
+      "classified_observed_residues": 313,
+      "entry_response": true,
+      "key": "4PW8:C",
+      "observed_residues": 313,
+      "response_sha256": "ff6183b2b6a0945e3db54cd66c0f53b4346899ae7120ed6a4f847e7b45ff3f75",
+      "split": "test",
+      "superfamilies": {
+        "1.10.287.3810": 51,
+        "1.20.58.480": 262
+      }
+    },
+    "4PYJ:A": {
+      "classified_observed_residues": 195,
+      "entry_response": true,
+      "key": "4PYJ:A",
+      "observed_residues": 208,
+      "response_sha256": "40c307ffaf28143a4d25cdaa7fd026407f817e780b42316d0fc1ed8041452bae",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.150": 195
+      }
+    },
+    "4TRL:A": {
+      "classified_observed_residues": 269,
+      "entry_response": true,
+      "key": "4TRL:A",
+      "observed_residues": 269,
+      "response_sha256": "409c378c40a473f59e37cf66e81392facf80daf8e9610615414de3c26b463a9c",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 180,
+        "3.30.200.20": 89
+      }
+    },
+    "4YNO:A": {
+      "classified_observed_residues": 293,
+      "entry_response": true,
+      "key": "4YNO:A",
+      "observed_residues": 342,
+      "response_sha256": "7ce1744e5321878179ecfef14a814d8d559cdab5babc719d640c6982b7ab5156",
+      "split": "test",
+      "superfamilies": {
+        "1.10.510.10": 200,
+        "3.30.200.20": 93
+      }
+    },
+    "5A7H:A": {
+      "classified_observed_residues": 531,
+      "entry_response": true,
+      "key": "5A7H:A",
+      "observed_residues": 531,
+      "response_sha256": "a286775dac5a62c6117a51a19900f0d6e9733574b2d84ec002fdc427a9a2a188",
+      "split": "test",
+      "superfamilies": {
+        "3.40.50.1820": 531
+      }
+    },
+    "5AWX:A": {
+      "classified_observed_residues": 283,
+      "entry_response": true,
+      "key": "5AWX:A",
+      "observed_residues": 283,
+      "response_sha256": "be4ddafa19369652dd870e08c3d3b6193dbbf9d1386ba9e459fd625f353c9bf6",
+      "split": "test",
+      "superfamilies": {
+        "3.90.190.10": 283
+      }
+    },
+    "5GNU:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "5GNU:A",
+      "observed_residues": 378,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "5M2I:C": {
+      "classified_observed_residues": 148,
+      "entry_response": true,
+      "key": "5M2I:C",
+      "observed_residues": 148,
+      "response_sha256": "5653c8c1bd16614ee999bd5a92b1c14b14b3b6b4823a3e426a6b81d476737f5a",
+      "split": "test",
+      "superfamilies": {
+        "2.60.120.40": 148
+      }
+    },
+    "5NNF:A": {
+      "classified_observed_residues": 105,
+      "entry_response": true,
+      "key": "5NNF:A",
+      "observed_residues": 126,
+      "response_sha256": "0ff57531974c6fe6f375fbb57fd7df967acb68fdc6463f799933b57606c8a1a4",
+      "split": "test",
+      "superfamilies": {
+        "1.20.920.10": 105
+      }
+    },
+    "5PZR:C": {
+      "classified_observed_residues": 317,
+      "entry_response": true,
+      "key": "5PZR:C",
+      "observed_residues": 318,
+      "response_sha256": "6b2d9e926307728a243250333c0fa141bcfa3a2dd63c04a1d304eb40034dd019",
+      "split": "test",
+      "superfamilies": {
+        "3.30.540.10": 182,
+        "3.40.190.80": 135
+      }
+    },
+    "5T44:A": {
+      "classified_observed_residues": 117,
+      "entry_response": true,
+      "key": "5T44:A",
+      "observed_residues": 117,
+      "response_sha256": "727c62d75b659e0b78025e11550c1d9cbad0e33dd519c3047ae8908e5e9e5141",
+      "split": "test",
+      "superfamilies": {
+        "1.10.2000.10": 117
+      }
+    },
+    "6CCT:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6CCT:A",
+      "observed_residues": 163,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6D0C:A": {
+      "classified_observed_residues": 109,
+      "entry_response": true,
+      "key": "6D0C:A",
+      "observed_residues": 109,
+      "response_sha256": "24f932ff4f6d4e48ee2032b475407710b690b26ae86997dffd2dd0312f89c871",
+      "split": "test",
+      "superfamilies": {
+        "3.30.450.20": 109
+      }
+    },
+    "6DUP:B": {
+      "classified_observed_residues": 280,
+      "entry_response": true,
+      "key": "6DUP:B",
+      "observed_residues": 280,
+      "response_sha256": "3b1bdd249338f940f2dbc3c19735c96004e6804c3bff5981d5129f6b5c7c95d7",
+      "split": "test",
+      "superfamilies": {
+        "1.10.565.10": 280
+      }
+    },
+    "6IBD:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6IBD:A",
+      "observed_residues": 448,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6K9Y:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6K9Y:A",
+      "observed_residues": 342,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6L8B:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6L8B:B",
+      "observed_residues": 261,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6PW9:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6PW9:A",
+      "observed_residues": 155,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6QG8:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6QG8:A",
+      "observed_residues": 137,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6QGS:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6QGS:B",
+      "observed_residues": 225,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6QNV:A": {
+      "classified_observed_residues": 211,
+      "entry_response": true,
+      "key": "6QNV:A",
+      "observed_residues": 211,
+      "response_sha256": "737810d4efe9fd7fbbdbe0593ca964eb0dcd590245fc5fae6203eaa26f0b3992",
+      "split": "test",
+      "superfamilies": {
+        "3.90.215.10": 148,
+        "4.10.530.10": 63
+      }
+    },
+    "6TLC:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6TLC:A",
+      "observed_residues": 533,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6U8Z:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6U8Z:A",
+      "observed_residues": 568,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6UGH:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6UGH:A",
+      "observed_residues": 594,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6UUS:E": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6UUS:E",
+      "observed_residues": 111,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6VO7:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6VO7:A",
+      "observed_residues": 140,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6X3E:C": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6X3E:C",
+      "observed_residues": 411,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6XXR:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6XXR:A",
+      "observed_residues": 112,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "6Y23:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "6Y23:B",
+      "observed_residues": 301,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "7CR0:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "7CR0:A",
+      "observed_residues": 251,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "7FYA:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "7FYA:A",
+      "observed_residues": 129,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "7QFT:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "7QFT:A",
+      "observed_residues": 222,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8HMX:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8HMX:A",
+      "observed_residues": 304,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8PI4:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8PI4:A",
+      "observed_residues": 53,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8PQK:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8PQK:A",
+      "observed_residues": 322,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8QR1:I": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8QR1:I",
+      "observed_residues": 434,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8RO8:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8RO8:A",
+      "observed_residues": 350,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9B05:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9B05:A",
+      "observed_residues": 340,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9C54:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9C54:A",
+      "observed_residues": 287,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9EUU:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9EUU:A",
+      "observed_residues": 61,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9IMW:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9IMW:A",
+      "observed_residues": 209,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9IWJ:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9IWJ:A",
+      "observed_residues": 221,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    }
+  }
+}

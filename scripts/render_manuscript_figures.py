@@ -34,7 +34,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def workflow(study, benchmark, strict, external):
+def workflow(study, benchmark, strict, external_chains):
     counts = study["candidate_chains"]
     fig, ax = plt.subplots(figsize=(8.7, 5.3), layout="constrained")
     ax.set(xlim=(0, 12), ylim=(0, 7.4))
@@ -72,7 +72,7 @@ def workflow(study, benchmark, strict, external):
     box(0.8, 0.14, 4.6, "Sequence-screened experiment",
         f"{counts['test']} original test chains · frozen scores")
     box(6.6, 0.14, 4.6, "Structural holdout and controls",
-        f"{retained['test']} internal test chains · {len(external['retained_keys'])} external test chains")
+        f"{retained['test']} internal test chains · {external_chains} external test chains")
     arrow(5.97, 1.91, 3.1, 1.17)
     arrow(6.03, 1.91, 8.9, 1.17)
     save(fig, "study_design")
@@ -488,6 +488,87 @@ def external_figure(path):
     save(fig, "external_human_cohort")
 
 
+def expanded_external_figure(path):
+    manifest = read_json(path / "candidate_manifest.json")
+    cohort = {row["key"]: row["source"] for row in read_json(path / "cohort.json")}
+    metrics = read_json(path / "heldout_metrics.json")["sources"]
+    per_chain = read_json(path / "per_protein_metrics.json")
+    groups = [("cryptobank", "CryptoBank", BLUE), ("d3pm", "D3PM", ORANGE)]
+    labels = [label for _, label, _ in groups]
+    fig, panels = plt.subplots(2, 2, figsize=(10, 6.6), layout="constrained")
+
+    def style(ax, title):
+        ax.set_title(title, loc="left", fontsize=11, weight="bold", color=INK)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(color="#E5EBED", linewidth=.55)
+        ax.set_axisbelow(True)
+
+    ax = panels[0, 0]
+    style(ax, "A   Candidate attrition")
+    stage = np.arange(3)
+    for i, (source, label, color) in enumerate(groups):
+        counts = [manifest["scope_pairs"][source]["selected"],
+                  sum(value == source for value in cohort.values()), metrics[source]["evaluable_chains"]]
+        ypos = stage + (i - .5) * .32
+        ax.barh(ypos, counts, height=.28, label=label, color=color)
+        for y, count in zip(ypos, counts, strict=True):
+            ax.text(count + .75, y, str(count), va="center", fontsize=8)
+    ax.set_yticks(stage, ["Metadata eligible", "Structural representatives", "Outcome mapped"])
+    ax.invert_yaxis()
+    ax.set_xlabel("Apo chains")
+    ax.margins(x=.16)
+    ax.legend(frameon=False, fontsize=8, loc="lower right")
+
+    ax = panels[0, 1]
+    style(ax, "B   Frozen model comparison")
+    names = {"onehot": "Residue identity", "esm": "ESM-2", "static_contacts": "Contact counts",
+             "static_geometry": "Static geometry", "gnm": "Harmonic network", "esm_static": "ESM-2 + static",
+             "static_gnm": "Static + network", "full": "Full fusion"}
+    y = np.arange(len(names))
+    for i, (source, label, color) in enumerate(groups):
+        if metrics[source]["evaluable_chains"]:
+            ap = [metrics[source]["models"][model]["average_precision"] for model in names]
+            ax.scatter(ap, y + (i - .5) * .27, color=color, s=26, label=label)
+    ax.set_yticks(y, names.values(), fontsize=8.5)
+    ax.invert_yaxis()
+    ax.set(xlabel="Macro per-chain average precision", xlim=(0, None))
+
+    ax = panels[1, 0]
+    style(ax, "C   Full fusion minus static geometry")
+    ax.axvline(0, color="#728994", linestyle="--", lw=1)
+    rng = np.random.default_rng(67)
+    for i, (source, _, color) in enumerate(groups):
+        effect = metrics[source].get("full_minus_static")
+        if effect is None:
+            continue
+        delta = [row["full"]["average_precision"] - row["static_geometry"]["average_precision"]
+                 for key, row in per_chain.items() if cohort[key] == source]
+        ax.scatter(delta, i + rng.uniform(-.14, .14, len(delta)), color=color, alpha=.36, s=22)
+        if effect["ci_95"]:
+            ax.hlines(i, *effect["ci_95"], color=color, lw=1.8)
+            ax.plot(effect["ci_95"], [i, i], color=color, marker="|", linestyle="none")
+        ax.scatter(effect["difference"], i, marker="D", color=color, s=40, zorder=4)
+    ax.set_yticks([0, 1], labels)
+    ax.set(ylim=(1.55, -.55), xlabel="Paired average precision difference")
+
+    ax = panels[1, 1]
+    style(ax, "D   Closest development domains")
+    maxima = {key: 0.0 for key in cohort}
+    with gzip.open(path / "domain_alignments.csv.gz", "rt", encoding="ascii") as handle:
+        for row in csv.DictReader(handle):
+            key = row["candidate"]
+            if key in maxima:
+                maxima[key] = max(maxima[key], float(row["domain_tm"]))
+    ax.axvline(.5, color="#728994", linestyle="--", lw=1, label="Exclusion threshold")
+    for i, (source, _, color) in enumerate(groups):
+        values = [tm for key, tm in maxima.items() if cohort[key] == source]
+        ax.scatter(values, i + rng.uniform(-.15, .15, len(values)), color=color, s=24, alpha=.74)
+    ax.set_yticks([0, 1], labels)
+    ax.set(ylim=(1.55, -.55), xlim=(.10, .55), xlabel="Maximum domain-normalized TM-score")
+    ax.legend(frameon=False, fontsize=8, loc="lower left")
+    save(fig, "expanded_external_human")
+
+
 def bace1():
     path = ROOT / "results/pilot/bace1_residue_displacement.csv"
     summary = read_json(ROOT / "results/pilot/bace1_summary.json")
@@ -534,8 +615,13 @@ def main():
     expanded = ROOT / "results/expanded_controls"
     expanded_screen = read_json(expanded / "screening_summary.json")
     external = ROOT / "results/new_cohort"
-    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split,
-             read_json(external / "screening_summary.json"))
+    new_external = ROOT / "results/expanded_external_human"
+    metrics = read_json(new_external / "heldout_metrics.json")["sources"]
+    external_chains = len(read_json(external / "cohort.json")) + sum(
+        row["evaluable_chains"] for row in metrics.values()
+    )
+    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split, external_chains)
+    expanded_external_figure(new_external)
     external_figure(external)
     expanded_pool_figure(expanded_screen, read_json(expanded / "summary.json"),
                          read_json(expanded / "per_fit_macro_ap.json"))

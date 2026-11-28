@@ -1,0 +1,536 @@
+{
+  "1A3S:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1A3S:A",
+    "shorter_chain_flags": 0
+  },
+  "1A7X:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1A7X:A",
+    "shorter_chain_flags": 0
+  },
+  "1AUC:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "1CZV:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "1EMH:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1EMH:A",
+    "shorter_chain_flags": 0
+  },
+  "1FGK:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "1GAG:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "1GSD:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "1GZK:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "1HCL:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "1JUO:B": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1JUO:B",
+    "shorter_chain_flags": 0
+  },
+  "1KTZ:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "1LZ4:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1LZ4:A",
+    "shorter_chain_flags": 0
+  },
+  "1POD:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1POD:A",
+    "shorter_chain_flags": 0
+  },
+  "1T8P:B": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "1T8P:B",
+    "shorter_chain_flags": 0
+  },
+  "1TAZ:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "1TFC:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "1UCF:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 4,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "1V1R:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "2AR7:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "2GER:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "2IHC:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "2IHC:A",
+    "shorter_chain_flags": 0
+  },
+  "2II0:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "2II0:A",
+    "shorter_chain_flags": 0
+  },
+  "2NS2:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "2OB4:A": {
+    "disposition": "other_chain_in_retained_component",
+    "domain_flags": 0,
+    "family": "1A3S:A",
+    "shorter_chain_flags": 0
+  },
+  "2OCK:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "2OVE:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 3,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "2R5G:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "2V2X:D": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "3CAL:C": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "3ECV:D": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "3ENM:C": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "3EVS:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "3GLK:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 4,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "3LDN:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "3LDN:A",
+    "shorter_chain_flags": 0
+  },
+  "3QCN:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "3RCW:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "3U84:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 3,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "3UYS:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "3VCM:B": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "3VCM:B",
+    "shorter_chain_flags": 0
+  },
+  "4ASZ:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "4C41:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 4,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "4F11:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 7,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "4F80:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "4F95:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "4HW4:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "4IEA:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "4PW8:C": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "4PW8:C",
+    "shorter_chain_flags": 0
+  },
+  "4PYJ:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 3,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "4TRL:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "4YNO:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "5A7H:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 10,
+    "family": null,
+    "shorter_chain_flags": 4
+  },
+  "5AWX:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "5GNU:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 6,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "5M2I:C": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "5M2I:C",
+    "shorter_chain_flags": 0
+  },
+  "5NNF:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "5PZR:C": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "5T44:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "5T44:A",
+    "shorter_chain_flags": 0
+  },
+  "6CCT:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "6D0C:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6D0C:A",
+    "shorter_chain_flags": 0
+  },
+  "6DUP:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "6IBD:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 4,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "6K9Y:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "6L8B:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "6PW9:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "6QG8:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 1,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "6QGS:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 4,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "6QNV:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6QNV:A",
+    "shorter_chain_flags": 0
+  },
+  "6TLC:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "6U8Z:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6U8Z:A",
+    "shorter_chain_flags": 0
+  },
+  "6UGH:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 6,
+    "family": null,
+    "shorter_chain_flags": 2
+  },
+  "6UUS:E": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6UUS:E",
+    "shorter_chain_flags": 0
+  },
+  "6VO7:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6VO7:A",
+    "shorter_chain_flags": 0
+  },
+  "6X3E:C": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 3,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "6XXR:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "6XXR:A",
+    "shorter_chain_flags": 0
+  },
+  "6Y23:B": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "7CR0:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "7CR0:A",
+    "shorter_chain_flags": 0
+  },
+  "7FYA:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "7QFT:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 8,
+    "family": null,
+    "shorter_chain_flags": 4
+  },
+  "8HMX:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "8HMX:A",
+    "shorter_chain_flags": 0
+  },
+  "8PI4:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 3
+  },
+  "8PQK:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 0,
+    "family": null,
+    "shorter_chain_flags": 5
+  },
+  "8QR1:I": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "8QR1:I",
+    "shorter_chain_flags": 0
+  },
+  "8RO8:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "8RO8:A",
+    "shorter_chain_flags": 0
+  },
+  "9B05:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 3,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "9C54:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 0
+  },
+  "9EUU:A": {
+    "disposition": "retained_representative",
+    "domain_flags": 0,
+    "family": "9EUU:A",
+    "shorter_chain_flags": 0
+  },
+  "9IMW:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 2,
+    "family": null,
+    "shorter_chain_flags": 1
+  },
+  "9IWJ:A": {
+    "disposition": "linked_to_reference",
+    "domain_flags": 5,
+    "family": null,
+    "shorter_chain_flags": 5
+  }
+}
