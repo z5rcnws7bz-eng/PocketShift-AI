@@ -21,7 +21,12 @@ structural comparison of two deposited human BACE1 structures.
   canonical sequences in the documented ESM-2 source-release period.
   Checkpoint-specific training membership remains unresolved.
   [Overlap audit](results/overlap/README.md)
-- **Held-out evaluation.** Full fusion reached **0.329** macro average
+- **Stricter structural holdout.** Refitting on the CATH- and
+  US-align-screened cohort gave **0.245** macro AP for full fusion and
+  **0.239** for static geometry. The paired gain was **0.006 AP** (95%
+  component-bootstrap interval **−0.044 to 0.064**). This retrospective
+  rerun retained 34 original test chains. [Stricter holdout](results/strict_holdout/README.md)
+- **Original held-out evaluation.** Full fusion reached **0.329** macro average
   precision versus **0.232** for the validation-selected static model.
   The paired gain was **0.097 AP** (95% family-bootstrap interval
   **0.044–0.153**). The incremental effect of the harmonic network

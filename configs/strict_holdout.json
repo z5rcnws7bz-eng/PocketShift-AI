@@ -1,0 +1,6 @@
+{
+  "minimum_cath_coverage_percent": 70,
+  "minimum_bidirectional_tm_score": 0.5,
+  "priority": ["test", "validation", "train"],
+  "usalign_commit": "23f14ffcf8647f2dc1c0e01043db3a7f3a661c28"
+}

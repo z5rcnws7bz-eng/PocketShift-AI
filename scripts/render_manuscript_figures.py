@@ -34,9 +34,9 @@ def save(fig, name):
     plt.close(fig)
 
 
-def workflow(study, overlap, benchmark):
+def workflow(study, benchmark, strict):
     counts = study["candidate_chains"]
-    fig, ax = plt.subplots(figsize=(8.7, 4.95), layout="constrained")
+    fig, ax = plt.subplots(figsize=(8.7, 5.3), layout="constrained")
     ax.set(xlim=(0, 12), ylim=(0, 7.4))
     ax.axis("off")
 
@@ -68,9 +68,13 @@ def workflow(study, overlap, benchmark):
         arrow(x + 1.675, 3.65, 6, 2.95)
     ax.text(6, 5.08, "Residue features from the apo chain", ha="center", va="center", color=INK, fontsize=10)
     box(3.65, 1.94, 4.7, "Eight logistic models", "Training fit · validation selection and calibration")
-    arrow(6, 1.90, 6, 1.16)
-    box(3.65, 0.14, 4.7, "Frozen holdout scores",
-        f"{counts['test']} apo structures · {overlap['cath']['heldout_with_either_flag']} flagged in retrospective audit")
+    retained = strict["retained_chains"]
+    box(0.8, 0.14, 4.6, "Sequence-screened experiment",
+        f"{counts['test']} original test chains · frozen scores")
+    box(6.6, 0.14, 4.6, "Structural-holdout rerun",
+        f"{retained['train']} train · {retained['validation']} validation · {retained['test']} test")
+    arrow(5.97, 1.91, 3.1, 1.17)
+    arrow(6.03, 1.91, 8.9, 1.17)
     save(fig, "study_design")
 
 
@@ -207,6 +211,75 @@ def overlap_figure(audit):
     save(fig, "overlap_audit")
 
 
+def strict_holdout(original, result, split, comparison):
+    fig, panels = plt.subplots(2, 2, figsize=(10.3, 7.5), layout="constrained")
+
+    def style(ax, letter, title):
+        ax.set_title(f"{letter}   {title}", loc="left", weight="bold", color=INK, fontsize=11)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="x", color="#E5EBED", linewidth=0.6)
+        ax.set_axisbelow(True)
+
+    prior = "#9BAEB9"
+    ax = panels[0, 0]
+    style(ax, "A", "Chains after structural pruning")
+    names = ("train", "validation", "test")
+    y = np.arange(len(names))
+    ax.barh(y, [split["original_chains"][k] for k in names], color=prior, height=0.52, label="Original")
+    ax.barh(y, [split["retained_chains"][k] for k in names], color=BLUE, height=0.52, label="Stricter")
+    for i, key in enumerate(names):
+        ax.text(split["retained_chains"][key] + 2, i, str(split["retained_chains"][key]), va="center", fontsize=8)
+        ax.text(split["original_chains"][key] + 2, i, str(split["original_chains"][key]), va="center", fontsize=8)
+    ax.set(yticks=y, yticklabels=["Training", "Validation", "Test"], xlim=(0, 172), xlabel="Apo chains")
+    ax.invert_yaxis()
+    ax.legend(frameon=False, fontsize=8, loc="lower right")
+
+    ax = panels[0, 1]
+    style(ax, "B", f"AP on the same {comparison['retained_test_structures']} test chains")
+    labels = {
+        "onehot": "Residue identity", "esm": "ESM-2", "static_contacts": "Contact counts",
+        "static_geometry": "Static geometry", "gnm": "Harmonic network",
+        "esm_static": "ESM-2 + static", "static_gnm": "Static + network", "full": "Full fusion",
+    }
+    y = np.arange(len(labels))
+    before = comparison["original_frozen_models_subset_macro_ap"]
+    after = comparison["refit_models_subset_macro_ap"]
+    ax.barh(y - .19, [before[name] for name in labels], height=.35, color=prior, label="Original fit")
+    ax.barh(y + .19, [after[name] for name in labels], height=.35, color=BLUE, label="Stricter refit")
+    ax.set_yticks(y, list(labels.values()), fontsize=8)
+    ax.set(xlabel="Macro per-protein AP", xlim=(0, 0.4))
+    ax.invert_yaxis()
+    ax.legend(frameon=False, fontsize=8, loc="upper right")
+
+    ax = panels[1, 0]
+    style(ax, "C", "Full-fusion gain over static geometry")
+    ax.axvline(0, color="#738C98", linestyle="--", linewidth=1)
+    for i, (item, color) in enumerate(((original, "#657985"), (result, BLUE))):
+        effect = item["primary_full_minus_static"]
+        value = effect["difference"]
+        if effect["ci_95"]:
+            low, high = effect["ci_95"]
+            ax.hlines(i, low, high, color=color, linewidth=2)
+            ax.plot([low, high], [i, i], linestyle="none", marker="|", color=color, markersize=9)
+        ax.scatter(value, i, color=color, zorder=3)
+    ax.set_yticks([0, 1], [f"Original · {original['holdout_scored_structures']} chains",
+                              f"Stricter · {result['holdout_scored_structures']} chains"], fontsize=9)
+    ax.set(ylim=(1.55, -.55), xlabel="AP difference (95% component bootstrap interval)")
+    ax.set_xlim(-0.06, 0.17)
+
+    ax = panels[1, 1]
+    style(ax, "D", "Brier error on stricter holdout")
+    for index, name in enumerate(("static_geometry", "full")):
+        row = result["models"][name]
+        ax.plot([row["brier_raw"], row["brier_calibrated"]], [index, index], color="#B6C5C9", linewidth=2)
+        ax.scatter(row["brier_raw"], index, color=ORANGE, label="Raw" if index == 0 else None)
+        ax.scatter(row["brier_calibrated"], index, color=BLUE, label="Validation-calibrated" if index == 0 else None)
+    ax.set_yticks([0, 1], ["Static geometry", "Full fusion"], fontsize=9)
+    ax.set(ylim=(1.55, -.55), xlabel=f"Brier error on {result['holdout_residues']:,} held-out residues", xlim=(0.069, 0.082))
+    ax.legend(frameon=False, fontsize=8, loc="upper right")
+    save(fig, "strict_holdout")
+
+
 def bace1():
     path = ROOT / "results/pilot/bace1_residue_displacement.csv"
     summary = read_json(ROOT / "results/pilot/bace1_summary.json")
@@ -245,9 +318,14 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     study = ROOT / "results/study"
     overlap = read_json(ROOT / "results/overlap/overlap_summary.json")
-    workflow(read_json(study / "cohort_summary.json"), overlap, read_json(study / "family_audit.json"))
+    strict = ROOT / "results/strict_holdout"
+    split = read_json(strict / "split_summary.json")
+    original = read_json(study / "heldout_metrics.json")
+    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split)
+    strict_holdout(original, read_json(strict / "heldout_metrics.json"), split,
+                   read_json(strict / "matched_test_comparison.json"))
     overlap_figure(overlap)
-    performance(read_json(study / "heldout_metrics.json"), read_json(study / "evaluation_lock.json"))
+    performance(original, read_json(study / "evaluation_lock.json"))
     bace1()
 
 

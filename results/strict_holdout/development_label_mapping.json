@@ -1,0 +1,610 @@
+{
+  "1BHS:A": {
+    "annotated_positives": 51,
+    "comparison_residues": 233,
+    "evaluable_for_ap": true,
+    "matched_positives": 51,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1E3G:A": {
+    "annotated_positives": 6,
+    "comparison_residues": 244,
+    "evaluable_for_ap": true,
+    "matched_positives": 6,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1EFH:B": {
+    "annotated_positives": 19,
+    "comparison_residues": 263,
+    "evaluable_for_ap": true,
+    "matched_positives": 19,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1FDP:A": {
+    "annotated_positives": 24,
+    "comparison_residues": 196,
+    "evaluable_for_ap": true,
+    "matched_positives": 24,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1J8F:C": {
+    "annotated_positives": 59,
+    "comparison_residues": 244,
+    "evaluable_for_ap": true,
+    "matched_positives": 59,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1LUG:A": {
+    "annotated_positives": 15,
+    "comparison_residues": 244,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1MUF:A": {
+    "annotated_positives": 15,
+    "comparison_residues": 242,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1NKO:A": {
+    "annotated_positives": 7,
+    "comparison_residues": 114,
+    "evaluable_for_ap": true,
+    "matched_positives": 7,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1NN6:A": {
+    "annotated_positives": 20,
+    "comparison_residues": 202,
+    "evaluable_for_ap": true,
+    "matched_positives": 20,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1OS2:B": {
+    "annotated_positives": 11,
+    "comparison_residues": 154,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1S8C:C": {
+    "annotated_positives": 28,
+    "comparison_residues": 186,
+    "evaluable_for_ap": true,
+    "matched_positives": 28,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1T9R:A": {
+    "annotated_positives": 18,
+    "comparison_residues": 283,
+    "evaluable_for_ap": true,
+    "matched_positives": 18,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "1TQN:A": {
+    "annotated_positives": 7,
+    "comparison_residues": 461,
+    "evaluable_for_ap": true,
+    "matched_positives": 7,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1U4P:A": {
+    "annotated_positives": 6,
+    "comparison_residues": 61,
+    "evaluable_for_ap": true,
+    "matched_positives": 6,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1YS0:A": {
+    "annotated_positives": 7,
+    "comparison_residues": 164,
+    "evaluable_for_ap": true,
+    "matched_positives": 7,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "1Z7G:D": {
+    "annotated_positives": 33,
+    "comparison_residues": 169,
+    "evaluable_for_ap": true,
+    "matched_positives": 33,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2B23:B": {
+    "annotated_positives": 64,
+    "comparison_residues": 169,
+    "evaluable_for_ap": true,
+    "matched_positives": 64,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2CL3:A": {
+    "annotated_positives": 12,
+    "comparison_residues": 190,
+    "evaluable_for_ap": true,
+    "matched_positives": 12,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "2E3M:A": {
+    "annotated_positives": 25,
+    "comparison_residues": 212,
+    "evaluable_for_ap": true,
+    "matched_positives": 25,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2EXX:B": {
+    "annotated_positives": 39,
+    "comparison_residues": 240,
+    "evaluable_for_ap": true,
+    "matched_positives": 39,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2FIM:A": {
+    "annotated_positives": 10,
+    "comparison_residues": 214,
+    "evaluable_for_ap": true,
+    "matched_positives": 10,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2FRS:B": {
+    "annotated_positives": 11,
+    "comparison_residues": 122,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2JDW:A": {
+    "annotated_positives": 10,
+    "comparison_residues": 350,
+    "evaluable_for_ap": true,
+    "matched_positives": 10,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2X36:D": {
+    "annotated_positives": 17,
+    "comparison_residues": 161,
+    "evaluable_for_ap": true,
+    "matched_positives": 17,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2XE6:A": {
+    "annotated_positives": 25,
+    "comparison_residues": 388,
+    "evaluable_for_ap": true,
+    "matched_positives": 25,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2Z15:B": {
+    "annotated_positives": 7,
+    "comparison_residues": 113,
+    "evaluable_for_ap": true,
+    "matched_positives": 7,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "2Z6W:B": {
+    "annotated_positives": 26,
+    "comparison_residues": 138,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3B7W:A": {
+    "annotated_positives": 24,
+    "comparison_residues": 513,
+    "evaluable_for_ap": true,
+    "matched_positives": 24,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3BL7:B": {
+    "annotated_positives": 21,
+    "comparison_residues": 268,
+    "evaluable_for_ap": true,
+    "matched_positives": 21,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3BLJ:B": {
+    "annotated_positives": 20,
+    "comparison_residues": 178,
+    "evaluable_for_ap": true,
+    "matched_positives": 20,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3BV9:B": {
+    "annotated_positives": 29,
+    "comparison_residues": 230,
+    "evaluable_for_ap": true,
+    "matched_positives": 29,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "3CJJ:A": {
+    "annotated_positives": 4,
+    "comparison_residues": 215,
+    "evaluable_for_ap": true,
+    "matched_positives": 4,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "3CVM:B": {
+    "annotated_positives": 21,
+    "comparison_residues": 351,
+    "evaluable_for_ap": true,
+    "matched_positives": 21,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3DFJ:A": {
+    "annotated_positives": 26,
+    "comparison_residues": 222,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "3HI6:A": {
+    "annotated_positives": 27,
+    "comparison_residues": 153,
+    "evaluable_for_ap": true,
+    "matched_positives": 27,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3P6E:A": {
+    "annotated_positives": 11,
+    "comparison_residues": 128,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3RJ3:F": {
+    "annotated_positives": 14,
+    "comparison_residues": 93,
+    "evaluable_for_ap": true,
+    "matched_positives": 14,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3UMI:A": {
+    "annotated_positives": 5,
+    "comparison_residues": 178,
+    "evaluable_for_ap": true,
+    "matched_positives": 5,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "3VJB:D": {
+    "annotated_positives": 26,
+    "comparison_residues": 304,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "3VZC:A": {
+    "annotated_positives": 22,
+    "comparison_residues": 325,
+    "evaluable_for_ap": true,
+    "matched_positives": 22,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "3W59:D": {
+    "annotated_positives": 17,
+    "comparison_residues": 116,
+    "evaluable_for_ap": true,
+    "matched_positives": 17,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "4D1N:A": {
+    "annotated_positives": 4,
+    "comparison_residues": 416,
+    "evaluable_for_ap": true,
+    "matched_positives": 4,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4GOY:A": {
+    "annotated_positives": 26,
+    "comparison_residues": 449,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "4HC4:A": {
+    "annotated_positives": 28,
+    "comparison_residues": 298,
+    "evaluable_for_ap": true,
+    "matched_positives": 28,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4HON:B": {
+    "annotated_positives": 23,
+    "comparison_residues": 307,
+    "evaluable_for_ap": true,
+    "matched_positives": 23,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4JMI:A": {
+    "annotated_positives": 11,
+    "comparison_residues": 181,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4K76:C": {
+    "annotated_positives": 5,
+    "comparison_residues": 82,
+    "evaluable_for_ap": true,
+    "matched_positives": 5,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4K86:A": {
+    "annotated_positives": 39,
+    "comparison_residues": 449,
+    "evaluable_for_ap": true,
+    "matched_positives": 39,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "4KU8:A": {
+    "annotated_positives": 21,
+    "comparison_residues": 129,
+    "evaluable_for_ap": true,
+    "matched_positives": 21,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4MQE:A": {
+    "annotated_positives": 16,
+    "comparison_residues": 393,
+    "evaluable_for_ap": true,
+    "matched_positives": 16,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4MZI:A": {
+    "annotated_positives": 24,
+    "comparison_residues": 169,
+    "evaluable_for_ap": true,
+    "matched_positives": 24,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4N4A:A": {
+    "annotated_positives": 37,
+    "comparison_residues": 361,
+    "evaluable_for_ap": true,
+    "matched_positives": 37,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4N5G:B": {
+    "annotated_positives": 33,
+    "comparison_residues": 176,
+    "evaluable_for_ap": true,
+    "matched_positives": 33,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4NB3:B": {
+    "annotated_positives": 14,
+    "comparison_residues": 108,
+    "evaluable_for_ap": true,
+    "matched_positives": 14,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4O7D:A": {
+    "annotated_positives": 9,
+    "comparison_residues": 304,
+    "evaluable_for_ap": true,
+    "matched_positives": 9,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4OS8:B": {
+    "annotated_positives": 18,
+    "comparison_residues": 144,
+    "evaluable_for_ap": true,
+    "matched_positives": 18,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4PNT:D": {
+    "annotated_positives": 32,
+    "comparison_residues": 159,
+    "evaluable_for_ap": true,
+    "matched_positives": 32,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "4Z49:A": {
+    "annotated_positives": 25,
+    "comparison_residues": 237,
+    "evaluable_for_ap": true,
+    "matched_positives": 25,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5CXY:B": {
+    "annotated_positives": 5,
+    "comparison_residues": 287,
+    "evaluable_for_ap": true,
+    "matched_positives": 5,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5F3K:B": {
+    "annotated_positives": 15,
+    "comparison_residues": 188,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "5HI5:B": {
+    "annotated_positives": 9,
+    "comparison_residues": 78,
+    "evaluable_for_ap": true,
+    "matched_positives": 9,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5ICS:C": {
+    "annotated_positives": 8,
+    "comparison_residues": 251,
+    "evaluable_for_ap": true,
+    "matched_positives": 8,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5IHB:A": {
+    "annotated_positives": 15,
+    "comparison_residues": 198,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "5K7K:A": {
+    "annotated_positives": 8,
+    "comparison_residues": 447,
+    "evaluable_for_ap": true,
+    "matched_positives": 8,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5LSO:A": {
+    "annotated_positives": 8,
+    "comparison_residues": 95,
+    "evaluable_for_ap": true,
+    "matched_positives": 8,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5NIA:A": {
+    "annotated_positives": 24,
+    "comparison_residues": 585,
+    "evaluable_for_ap": true,
+    "matched_positives": 24,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5NZX:A": {
+    "annotated_positives": 12,
+    "comparison_residues": 324,
+    "evaluable_for_ap": true,
+    "matched_positives": 12,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "5UZV:Z": {
+    "annotated_positives": 7,
+    "comparison_residues": 341,
+    "evaluable_for_ap": true,
+    "matched_positives": 7,
+    "split": "validation",
+    "unmatched_positives": 0
+  },
+  "6CFS:A": {
+    "annotated_positives": 14,
+    "comparison_residues": 231,
+    "evaluable_for_ap": true,
+    "matched_positives": 14,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6ESN:A": {
+    "annotated_positives": 30,
+    "comparison_residues": 222,
+    "evaluable_for_ap": true,
+    "matched_positives": 30,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6F4M:A": {
+    "annotated_positives": 28,
+    "comparison_residues": 207,
+    "evaluable_for_ap": true,
+    "matched_positives": 28,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6F56:B": {
+    "annotated_positives": 9,
+    "comparison_residues": 367,
+    "evaluable_for_ap": true,
+    "matched_positives": 6,
+    "split": "validation",
+    "unmatched_positives": 3
+  },
+  "6G9Z:A": {
+    "annotated_positives": 6,
+    "comparison_residues": 115,
+    "evaluable_for_ap": true,
+    "matched_positives": 6,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6HL0:A": {
+    "annotated_positives": 62,
+    "comparison_residues": 169,
+    "evaluable_for_ap": true,
+    "matched_positives": 62,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6I5G:B": {
+    "annotated_positives": 16,
+    "comparison_residues": 300,
+    "evaluable_for_ap": true,
+    "matched_positives": 16,
+    "split": "train",
+    "unmatched_positives": 0
+  },
+  "6Q8Z:D": {
+    "annotated_positives": 16,
+    "comparison_residues": 360,
+    "evaluable_for_ap": true,
+    "matched_positives": 16,
+    "split": "train",
+    "unmatched_positives": 0
+  }
+}

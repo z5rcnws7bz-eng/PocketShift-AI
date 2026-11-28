@@ -1,0 +1,59 @@
+{
+  "attrition": {
+    "test": {
+      "cath_coverage_below_threshold": 13,
+      "retained": 34
+    },
+    "train": {
+      "cath_coverage_below_threshold": 52,
+      "component_reserved_for_test": 33,
+      "component_reserved_for_validation": 16,
+      "retained": 55
+    },
+    "validation": {
+      "cath_coverage_below_threshold": 19,
+      "component_reserved_for_test": 19,
+      "retained": 21
+    }
+  },
+  "cath_sha256": "4ff9a649aa8914a901aafa6cca273d670f759a1a19a3be12b557a5fa76f54cb2",
+  "cross_partition_checks": {
+    "high_tm": 0,
+    "pairs_checked": 3739,
+    "shared_cath": 0,
+    "shared_sequence": 0
+  },
+  "eligible_chains": 178,
+  "eligible_components": 85,
+  "eligible_pairs": 15753,
+  "high_similarity_pairs": 479,
+  "original_chains": {
+    "test": 47,
+    "train": 156,
+    "validation": 59
+  },
+  "original_cohort_sha256": "ff12db8ad02a692a6b6b0aae266cba31cd5b473bcdbace978e44c37b5382caf4",
+  "retained_chains": {
+    "test": 34,
+    "train": 55,
+    "validation": 21
+  },
+  "retained_components": {
+    "test": 28,
+    "train": 41,
+    "validation": 16
+  },
+  "retrospective": true,
+  "rules": {
+    "minimum_bidirectional_tm_score": 0.5,
+    "minimum_cath_coverage_percent": 70,
+    "priority": [
+      "test",
+      "validation",
+      "train"
+    ],
+    "usalign_commit": "23f14ffcf8647f2dc1c0e01043db3a7f3a661c28"
+  },
+  "split_rule_sha256": "f7b8fbb86c937403594e7acca53458aeedc29b832a375ebf3eeaccf46beb2768",
+  "structural_pairs_sha256": "5319beb5fb03ded2a367fa4a3a50ee6c6d88133e47cdf2b7f821f4b5ab0d1071"
+}

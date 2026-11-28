@@ -1,0 +1,26 @@
+{
+  "original_frozen_models_subset_macro_ap": {
+    "esm": 0.299119594314575,
+    "esm_static": 0.32422872122659446,
+    "full": 0.3343804100542156,
+    "gnm": 0.1494278303442537,
+    "onehot": 0.14865294684200253,
+    "static_contacts": 0.18200912508875217,
+    "static_geometry": 0.23192731672800593,
+    "static_gnm": 0.24134705177264995
+  },
+  "original_predictions_sha256": "2b62634846a6595bd6553f22a196d76e9eab1b0a9207688683549ed672534729",
+  "original_selected_static": "static_geometry",
+  "refit_models_subset_macro_ap": {
+    "esm": 0.2062392058451566,
+    "esm_static": 0.23680684128762425,
+    "full": 0.2449858670646457,
+    "gnm": 0.1422058001333946,
+    "onehot": 0.1482000538314817,
+    "static_contacts": 0.18489013666403564,
+    "static_geometry": 0.23927244635223013,
+    "static_gnm": 0.24942531531626108
+  },
+  "refit_selected_static": "static_geometry",
+  "retained_test_structures": 34
+}

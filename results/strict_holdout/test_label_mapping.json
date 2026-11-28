@@ -1,0 +1,274 @@
+{
+  "1BZJ:A": {
+    "annotated_positives": 56,
+    "comparison_residues": 241,
+    "evaluable_for_ap": true,
+    "matched_positives": 56,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1KSG:B": {
+    "annotated_positives": 31,
+    "comparison_residues": 97,
+    "evaluable_for_ap": true,
+    "matched_positives": 31,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1ND7:A": {
+    "annotated_positives": 4,
+    "comparison_residues": 370,
+    "evaluable_for_ap": true,
+    "matched_positives": 4,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1P4O:B": {
+    "annotated_positives": 28,
+    "comparison_residues": 286,
+    "evaluable_for_ap": true,
+    "matched_positives": 28,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1P9O:A": {
+    "annotated_positives": 16,
+    "comparison_residues": 253,
+    "evaluable_for_ap": true,
+    "matched_positives": 16,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1PU5:C": {
+    "annotated_positives": 11,
+    "comparison_residues": 149,
+    "evaluable_for_ap": true,
+    "matched_positives": 9,
+    "split": "test",
+    "unmatched_positives": 2
+  },
+  "1Q4K:A": {
+    "annotated_positives": 13,
+    "comparison_residues": 209,
+    "evaluable_for_ap": true,
+    "matched_positives": 13,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1RJB:A": {
+    "annotated_positives": 16,
+    "comparison_residues": 282,
+    "evaluable_for_ap": true,
+    "matched_positives": 16,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1VSN:A": {
+    "annotated_positives": 5,
+    "comparison_residues": 210,
+    "evaluable_for_ap": true,
+    "matched_positives": 5,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1XGD:A": {
+    "annotated_positives": 51,
+    "comparison_residues": 264,
+    "evaluable_for_ap": true,
+    "matched_positives": 51,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "1ZM0:A": {
+    "annotated_positives": 11,
+    "comparison_residues": 85,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2I3R:A": {
+    "annotated_positives": 22,
+    "comparison_residues": 264,
+    "evaluable_for_ap": true,
+    "matched_positives": 22,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2RFJ:B": {
+    "annotated_positives": 18,
+    "comparison_residues": 88,
+    "evaluable_for_ap": true,
+    "matched_positives": 18,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2VL2:C": {
+    "annotated_positives": 10,
+    "comparison_residues": 151,
+    "evaluable_for_ap": true,
+    "matched_positives": 10,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2VYR:A": {
+    "annotated_positives": 21,
+    "comparison_residues": 64,
+    "evaluable_for_ap": true,
+    "matched_positives": 21,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2W8N:A": {
+    "annotated_positives": 11,
+    "comparison_residues": 469,
+    "evaluable_for_ap": true,
+    "matched_positives": 11,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "2X47:A": {
+    "annotated_positives": 26,
+    "comparison_residues": 203,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "3FLG:A": {
+    "annotated_positives": 9,
+    "comparison_residues": 126,
+    "evaluable_for_ap": true,
+    "matched_positives": 9,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "3FZO:A": {
+    "annotated_positives": 34,
+    "comparison_residues": 228,
+    "evaluable_for_ap": true,
+    "matched_positives": 34,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "3IDH:A": {
+    "annotated_positives": 22,
+    "comparison_residues": 428,
+    "evaluable_for_ap": true,
+    "matched_positives": 19,
+    "split": "test",
+    "unmatched_positives": 3
+  },
+  "3JZG:A": {
+    "annotated_positives": 12,
+    "comparison_residues": 347,
+    "evaluable_for_ap": true,
+    "matched_positives": 12,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "3RWV:A": {
+    "annotated_positives": 18,
+    "comparison_residues": 187,
+    "evaluable_for_ap": true,
+    "matched_positives": 18,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "3V55:A": {
+    "annotated_positives": 29,
+    "comparison_residues": 339,
+    "evaluable_for_ap": true,
+    "matched_positives": 29,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "4DNC:B": {
+    "annotated_positives": 26,
+    "comparison_residues": 242,
+    "evaluable_for_ap": true,
+    "matched_positives": 26,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "4GPI:C": {
+    "annotated_positives": 24,
+    "comparison_residues": 211,
+    "evaluable_for_ap": true,
+    "matched_positives": 24,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "4MWI:A": {
+    "annotated_positives": 29,
+    "comparison_residues": 237,
+    "evaluable_for_ap": true,
+    "matched_positives": 29,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "4R0X:A": {
+    "annotated_positives": 29,
+    "comparison_residues": 93,
+    "evaluable_for_ap": true,
+    "matched_positives": 29,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "4RVT:B": {
+    "annotated_positives": 31,
+    "comparison_residues": 266,
+    "evaluable_for_ap": true,
+    "matched_positives": 31,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "5E0V:A": {
+    "annotated_positives": 15,
+    "comparison_residues": 234,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "5WBM:B": {
+    "annotated_positives": 13,
+    "comparison_residues": 289,
+    "evaluable_for_ap": true,
+    "matched_positives": 13,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "6BTY:B": {
+    "annotated_positives": 9,
+    "comparison_residues": 119,
+    "evaluable_for_ap": true,
+    "matched_positives": 9,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "6EQJ:A": {
+    "annotated_positives": 15,
+    "comparison_residues": 230,
+    "evaluable_for_ap": true,
+    "matched_positives": 15,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "6G6Y:A": {
+    "annotated_positives": 22,
+    "comparison_residues": 297,
+    "evaluable_for_ap": true,
+    "matched_positives": 22,
+    "split": "test",
+    "unmatched_positives": 0
+  },
+  "6ISU:A": {
+    "annotated_positives": 20,
+    "comparison_residues": 207,
+    "evaluable_for_ap": true,
+    "matched_positives": 20,
+    "split": "test",
+    "unmatched_positives": 0
+  }
+}

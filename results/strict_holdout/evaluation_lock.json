@@ -1,0 +1,7 @@
+{
+  "cohort_sha256": "37f75f80e7fbef257c79c1b646b787186359bc9827a0336db3824a9c1f3ebdca",
+  "development_labels_sha256": "8711d6006f103bc2b5e7366a71e71836611d1c9df4f9aab3e0c0a8ff5a62a3db",
+  "held_out_labels_loaded_in_fit": false,
+  "model_sha256": "f8fafc591151d65ced8275fb6e7121e47cb51d0b03f80cb780f5b005987890a0",
+  "scores_sha256": "c25bd162b9b68c6abeaa52c372f58096b4cd9d79ccc51bd19ca22f4f92a02a92"
+}

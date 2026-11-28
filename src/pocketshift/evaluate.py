@@ -20,6 +20,11 @@ def paired_effect(deltas, groups, seed, replicates):
     membership = defaultdict(list)
     for score, family in zip(deltas, groups, strict=True):
         membership[family].append(score)
+    if len(membership) < 2:
+        return {
+            "difference": float(np.mean(deltas)), "ci_95": None,
+            "groups": len(membership), "proteins": len(deltas), "sign_flip_p": None,
+        }
     sums = np.array([sum(values) for values in membership.values()])
     counts = np.array([len(values) for values in membership.values()])
     rng = np.random.default_rng(seed)
@@ -50,7 +55,7 @@ def reliability(prob, labels):
     return rows
 
 
-def evaluate(root):
+def evaluate(root, *, partition="Human subset of official test, disjoint from development by defined sequence-family components"):
     output = root / "build/study"
     config = read_json(root / "configs/study.json")
     lock = read_json(output / "evaluation_lock.json")
@@ -109,11 +114,12 @@ def evaluate(root):
     primary.pop("sign_flip_p")
     secondary = {key: contrast(a, b) for key, (a, b) in SECONDARY.items()}
     previous = 0
-    for i, key in enumerate(sorted(secondary, key=lambda key: secondary[key]["sign_flip_p"])):
-        previous = max(previous, min(1, (len(secondary) - i) * secondary[key]["sign_flip_p"]))
+    testable = [key for key, values in secondary.items() if values["sign_flip_p"] is not None]
+    for i, key in enumerate(sorted(testable, key=lambda key: secondary[key]["sign_flip_p"])):
+        previous = max(previous, min(1, (len(testable) - i) * secondary[key]["sign_flip_p"]))
         secondary[key]["holm_adjusted_p"] = previous
     report = {
-        "partition": "Human subset of official test, disjoint from development by defined sequence-family components",
+        "partition": partition,
         "holdout_scored_structures": len(labels),
         "holdout_ap_evaluable_structures": len(eligible),
         "holdout_residues": len(concatenated_labels),

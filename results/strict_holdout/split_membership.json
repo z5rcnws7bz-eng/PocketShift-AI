@@ -1,0 +1,1574 @@
+[
+  {
+    "component": "1BHS:A",
+    "disposition": "retained",
+    "key": "1BHS:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1BZJ:A",
+    "disposition": "retained",
+    "key": "1BZJ:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1E3G:A",
+    "disposition": "retained",
+    "key": "1E3G:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1EFH:B",
+    "disposition": "retained",
+    "key": "1EFH:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1F8A:B",
+    "disposition": "component_reserved_for_test",
+    "key": "1F8A:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "retained",
+    "key": "1FDP:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1FVR:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1J8F:C",
+    "disposition": "retained",
+    "key": "1J8F:C",
+    "source_split": "train"
+  },
+  {
+    "component": "1K0N:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1K0N:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1KSG:B",
+    "disposition": "retained",
+    "key": "1KSG:B",
+    "source_split": "test"
+  },
+  {
+    "component": "1LUG:A",
+    "disposition": "retained",
+    "key": "1LUG:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1MUF:A",
+    "disposition": "retained",
+    "key": "1MUF:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "1NBF:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1ND7:A",
+    "disposition": "retained",
+    "key": "1ND7:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "retained",
+    "key": "1NKO:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "retained",
+    "key": "1NN6:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1OS2:B",
+    "disposition": "retained",
+    "key": "1OS2:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "retained",
+    "key": "1P4O:B",
+    "source_split": "test"
+  },
+  {
+    "component": "1P9O:A",
+    "disposition": "retained",
+    "key": "1P9O:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1PU5:C",
+    "disposition": "retained",
+    "key": "1PU5:C",
+    "source_split": "test"
+  },
+  {
+    "component": "1Q4K:A",
+    "disposition": "retained",
+    "key": "1Q4K:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "1QRZ:C",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "retained",
+    "key": "1RJB:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1BZJ:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1RXD:C",
+    "source_split": "validation"
+  },
+  {
+    "component": "1S8C:C",
+    "disposition": "retained",
+    "key": "1S8C:C",
+    "source_split": "validation"
+  },
+  {
+    "component": "1EFH:B",
+    "disposition": "component_reserved_for_validation",
+    "key": "1T8T:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1T9R:A",
+    "disposition": "retained",
+    "key": "1T9R:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1TQN:A",
+    "disposition": "retained",
+    "key": "1TQN:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1U4P:A",
+    "disposition": "retained",
+    "key": "1U4P:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1VR2:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1VSN:A",
+    "disposition": "retained",
+    "key": "1VSN:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1XGD:A",
+    "disposition": "retained",
+    "key": "1XGD:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1XQZ:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "1YHV:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1YS0:A",
+    "disposition": "retained",
+    "key": "1YS0:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1Z7G:D",
+    "disposition": "retained",
+    "key": "1Z7G:D",
+    "source_split": "train"
+  },
+  {
+    "component": "1ZM0:A",
+    "disposition": "retained",
+    "key": "1ZM0:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1E3G:A",
+    "disposition": "retained",
+    "key": "2B23:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2BEI:B",
+    "disposition": "component_reserved_for_test",
+    "key": "2BEI:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2BIV:B",
+    "disposition": "component_reserved_for_test",
+    "key": "2BIV:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2BVA:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2CKQ:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2CL3:A",
+    "disposition": "retained",
+    "key": "2CL3:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "2D0T:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2E3K:B",
+    "disposition": "component_reserved_for_test",
+    "key": "2E3K:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "2E3M:A",
+    "disposition": "retained",
+    "key": "2E3M:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1BHS:A",
+    "disposition": "retained",
+    "key": "2EXX:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2FIM:A",
+    "disposition": "retained",
+    "key": "2FIM:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2FRS:B",
+    "disposition": "retained",
+    "key": "2FRS:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2H6D:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1ZM0:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2HE7:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2HYY:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1BZJ:A",
+    "disposition": "retained",
+    "key": "2I3R:A",
+    "source_split": "test"
+  },
+  {
+    "component": "2I6A:B",
+    "disposition": "component_reserved_for_test",
+    "key": "2I6A:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2JDW:A",
+    "disposition": "retained",
+    "key": "2JDW:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2O8Y:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2E3K:B",
+    "disposition": "retained",
+    "key": "2RFJ:B",
+    "source_split": "test"
+  },
+  {
+    "component": "1K0N:A",
+    "disposition": "retained",
+    "key": "2VL2:C",
+    "source_split": "test"
+  },
+  {
+    "component": "2VYR:A",
+    "disposition": "retained",
+    "key": "2VYR:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2W5H:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2W8N:A",
+    "disposition": "retained",
+    "key": "2W8N:A",
+    "source_split": "test"
+  },
+  {
+    "component": "2X36:D",
+    "disposition": "retained",
+    "key": "2X36:D",
+    "source_split": "train"
+  },
+  {
+    "component": "2X47:A",
+    "disposition": "retained",
+    "key": "2X47:A",
+    "source_split": "test"
+  },
+  {
+    "component": "2XE6:A",
+    "disposition": "retained",
+    "key": "2XE6:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "2XTP:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2Y7A:B",
+    "disposition": "component_reserved_for_test",
+    "key": "2Y7A:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "2YD5:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "2YJR:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "2Z15:B",
+    "disposition": "retained",
+    "key": "2Z15:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2Z6W:B",
+    "disposition": "retained",
+    "key": "2Z6W:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3A7G:A",
+    "source_split": "train"
+  },
+  {
+    "component": "3B7W:A",
+    "disposition": "retained",
+    "key": "3B7W:A",
+    "source_split": "train"
+  },
+  {
+    "component": "3BL7:B",
+    "disposition": "retained",
+    "key": "3BL7:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3BLJ:B",
+    "disposition": "retained",
+    "key": "3BLJ:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "3BN9:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "retained",
+    "key": "3BV9:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1VSN:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3CBJ:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "retained",
+    "key": "3CJJ:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "3CVM:B",
+    "disposition": "retained",
+    "key": "3CVM:B",
+    "source_split": "train"
+  },
+  {
+    "component": "2BIV:B",
+    "disposition": "component_reserved_for_test",
+    "key": "3DB3:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "retained",
+    "key": "3DFJ:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "3DLM:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2BIV:B",
+    "disposition": "retained",
+    "key": "3FLG:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "retained",
+    "key": "3FZO:A",
+    "source_split": "test"
+  },
+  {
+    "component": "3H11:B",
+    "disposition": "component_reserved_for_test",
+    "key": "3H11:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3HI6:A",
+    "disposition": "retained",
+    "key": "3HI6:A",
+    "source_split": "train"
+  },
+  {
+    "component": "3IDH:A",
+    "disposition": "retained",
+    "key": "3IDH:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3IEC:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3JZG:A",
+    "disposition": "retained",
+    "key": "3JZG:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1KSG:B",
+    "disposition": "component_reserved_for_test",
+    "key": "3L15:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3LCK:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1XGD:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3MO7:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1XGD:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3MP4:D",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3NAX:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "3OGU:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "3OGU:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "3OY6:U",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3P08:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "2FRS:B",
+    "disposition": "retained",
+    "key": "3P6E:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3Q6U:A",
+    "source_split": "train"
+  },
+  {
+    "component": "3RJ3:F",
+    "disposition": "retained",
+    "key": "3RJ3:F",
+    "source_split": "train"
+  },
+  {
+    "component": "3RWV:A",
+    "disposition": "retained",
+    "key": "3RWV:A",
+    "source_split": "test"
+  },
+  {
+    "component": "2BIV:B",
+    "disposition": "component_reserved_for_test",
+    "key": "3S6W:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "3UMI:A",
+    "disposition": "retained",
+    "key": "3UMI:A",
+    "source_split": "train"
+  },
+  {
+    "component": "3H11:B",
+    "disposition": "retained",
+    "key": "3V55:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1ZM0:A",
+    "disposition": "component_reserved_for_test",
+    "key": "3VIA:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "3VJB:D",
+    "disposition": "retained",
+    "key": "3VJB:D",
+    "source_split": "validation"
+  },
+  {
+    "component": "3VZC:A",
+    "disposition": "retained",
+    "key": "3VZC:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "3W59:D",
+    "disposition": "retained",
+    "key": "3W59:D",
+    "source_split": "validation"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "3X13:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4D1N:A",
+    "disposition": "retained",
+    "key": "4D1N:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2BEI:B",
+    "disposition": "retained",
+    "key": "4DNC:B",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4F0I:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1KSG:B",
+    "disposition": "component_reserved_for_test",
+    "key": "4GOJ:C",
+    "source_split": "train"
+  },
+  {
+    "component": "4GOY:A",
+    "disposition": "retained",
+    "key": "4GOY:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "4GPI:C",
+    "disposition": "retained",
+    "key": "4GPI:C",
+    "source_split": "test"
+  },
+  {
+    "component": "4HC4:A",
+    "disposition": "retained",
+    "key": "4HC4:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4HON:B",
+    "disposition": "retained",
+    "key": "4HON:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4HZR:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4IAN:B",
+    "source_split": "train"
+  },
+  {
+    "component": "4JMI:A",
+    "disposition": "retained",
+    "key": "4JMI:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4K76:C",
+    "disposition": "retained",
+    "key": "4K76:C",
+    "source_split": "train"
+  },
+  {
+    "component": "4K86:A",
+    "disposition": "retained",
+    "key": "4K86:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "4KMY:A",
+    "source_split": "test"
+  },
+  {
+    "component": "4KU8:A",
+    "disposition": "retained",
+    "key": "4KU8:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4LG4:D",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "4LJP:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "4MQE:A",
+    "disposition": "retained",
+    "key": "4MQE:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "retained",
+    "key": "4MWI:A",
+    "source_split": "test"
+  },
+  {
+    "component": "4MZI:A",
+    "disposition": "retained",
+    "key": "4MZI:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4N4A:A",
+    "disposition": "retained",
+    "key": "4N4A:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1E3G:A",
+    "disposition": "retained",
+    "key": "4N5G:B",
+    "source_split": "train"
+  },
+  {
+    "component": "4NB3:B",
+    "disposition": "retained",
+    "key": "4NB3:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "4NFC:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "4NQT:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "4NQV:F",
+    "source_split": "train"
+  },
+  {
+    "component": "4O7D:A",
+    "disposition": "retained",
+    "key": "4O7D:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2FRS:B",
+    "disposition": "retained",
+    "key": "4OS8:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3BLJ:B",
+    "disposition": "retained",
+    "key": "4PNT:D",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "4PVR:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4PWN:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2E3K:B",
+    "disposition": "component_reserved_for_test",
+    "key": "4QC1:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1F8A:B",
+    "disposition": "retained",
+    "key": "4R0X:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "retained",
+    "key": "4RVT:B",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "4WBH:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1XGD:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4WJX:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4XG2:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "4XV1:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3W59:D",
+    "disposition": "component_reserved_for_validation",
+    "key": "4XZP:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2E3K:B",
+    "disposition": "component_reserved_for_test",
+    "key": "4YYN:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4Z49:A",
+    "disposition": "retained",
+    "key": "4Z49:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2Y7A:B",
+    "disposition": "component_reserved_for_test",
+    "key": "5AJO:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FVR:A",
+    "disposition": "component_reserved_for_test",
+    "key": "5AR2:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1FDP:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "5CSQ:A",
+    "source_split": "train"
+  },
+  {
+    "component": "5CXY:B",
+    "disposition": "retained",
+    "key": "5CXY:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1ZM0:A",
+    "disposition": "component_reserved_for_test",
+    "key": "5D27:A",
+    "source_split": "train"
+  },
+  {
+    "component": "5E0V:A",
+    "disposition": "retained",
+    "key": "5E0V:A",
+    "source_split": "test"
+  },
+  {
+    "component": "5F3K:B",
+    "disposition": "retained",
+    "key": "5F3K:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "5GGS:Z",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5GL7:A",
+    "source_split": "train"
+  },
+  {
+    "component": "5HI5:B",
+    "disposition": "retained",
+    "key": "5HI5:B",
+    "source_split": "train"
+  },
+  {
+    "component": "1MUF:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "5HQ8:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1BHS:A",
+    "disposition": "retained",
+    "key": "5ICS:C",
+    "source_split": "train"
+  },
+  {
+    "component": "1NKO:A",
+    "disposition": "retained",
+    "key": "5IHB:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1TQN:A",
+    "disposition": "retained",
+    "key": "5K7K:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5LOR:B",
+    "source_split": "train"
+  },
+  {
+    "component": "5LSO:A",
+    "disposition": "retained",
+    "key": "5LSO:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1ZM0:A",
+    "disposition": "component_reserved_for_test",
+    "key": "5LXH:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "5NIA:A",
+    "disposition": "retained",
+    "key": "5NIA:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5NIN:B",
+    "source_split": "train"
+  },
+  {
+    "component": "5NZX:A",
+    "disposition": "retained",
+    "key": "5NZX:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5RAR:B",
+    "source_split": "train"
+  },
+  {
+    "component": "3W59:D",
+    "disposition": "component_reserved_for_validation",
+    "key": "5T7T:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5TC0:B",
+    "source_split": "test"
+  },
+  {
+    "component": "3OGU:A",
+    "disposition": "retained",
+    "key": "5UZV:Z",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5V1Y:C",
+    "source_split": "train"
+  },
+  {
+    "component": "2I6A:B",
+    "disposition": "retained",
+    "key": "5WBM:B",
+    "source_split": "test"
+  },
+  {
+    "component": "4GOY:A",
+    "disposition": "component_reserved_for_validation",
+    "key": "5X1O:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "5ZIC:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6AA3:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6ACE:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "1BZJ:A",
+    "disposition": "component_reserved_for_test",
+    "key": "6BN5:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "1KSG:B",
+    "disposition": "retained",
+    "key": "6BTY:B",
+    "source_split": "test"
+  },
+  {
+    "component": "6CFS:A",
+    "disposition": "retained",
+    "key": "6CFS:A",
+    "source_split": "train"
+  },
+  {
+    "component": "1XGD:A",
+    "disposition": "component_reserved_for_test",
+    "key": "6CJF:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "2BIV:B",
+    "disposition": "component_reserved_for_test",
+    "key": "6CO1:F",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6CQE:B",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6CSW:C",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6DDL:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6DU4:A",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6EIF:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "2Y7A:B",
+    "disposition": "retained",
+    "key": "6EQJ:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1E3G:A",
+    "disposition": "retained",
+    "key": "6ESN:A",
+    "source_split": "train"
+  },
+  {
+    "component": "4HON:B",
+    "disposition": "retained",
+    "key": "6F4M:A",
+    "source_split": "train"
+  },
+  {
+    "component": "6F56:B",
+    "disposition": "retained",
+    "key": "6F56:B",
+    "source_split": "validation"
+  },
+  {
+    "component": "6G6Y:A",
+    "disposition": "retained",
+    "key": "6G6Y:A",
+    "source_split": "test"
+  },
+  {
+    "component": "3BL7:B",
+    "disposition": "retained",
+    "key": "6G9Z:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6HEI:A",
+    "source_split": "test"
+  },
+  {
+    "component": "1E3G:A",
+    "disposition": "retained",
+    "key": "6HL0:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6I1S:A",
+    "source_split": "validation"
+  },
+  {
+    "component": "4Z49:A",
+    "disposition": "retained",
+    "key": "6I5G:B",
+    "source_split": "train"
+  },
+  {
+    "component": "6ISU:A",
+    "disposition": "retained",
+    "key": "6ISU:A",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6KYQ:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6L1I:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6LIO:B",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6NFL:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6O4F:H",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6OAH:F",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6P5B:C",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6PLF:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6PUV:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6Q6J:A",
+    "source_split": "train"
+  },
+  {
+    "component": "2X36:D",
+    "disposition": "retained",
+    "key": "6Q8Z:D",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6QB5:D",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6QFL:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6QLB:C",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6TBT:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6TX0:B",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6VLE:A",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6W3C:C",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6XL4:C",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6XUE:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6Z6Z:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "6ZDC:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7AQB:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7AV9:AAA",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7BN2:BBB",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7BTC:B",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7DJN:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7EGU:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7F2M:B",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7FT3:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7G8E:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7JHK:D",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7KQL:T",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7L8Q:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7M2G:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7N6Z:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7NDL:B",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7R00:AAA",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7RX7:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7S5G:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7SE6:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7UJR:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7XGF:E",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7YJC:A",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "7YMF:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8B9P:A",
+    "source_split": "test"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8BDI:I",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8C3U:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8CQL:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8ELM:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8FMU:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8G25:H",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8GHC:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8H0N:B",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8I7X:C",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8J1K:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8JIS:R",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8PFP:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8T2L:A",
+    "source_split": "validation"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "8VDY:A",
+    "source_split": "train"
+  },
+  {
+    "component": null,
+    "disposition": "cath_coverage_below_threshold",
+    "key": "9BHR:B",
+    "source_split": "train"
+  }
+]
