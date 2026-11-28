@@ -86,8 +86,8 @@ def frozen_models(plan, lock):
     return models
 
 
-def cohort_features(cohort):
-    replay = WORK / "replay"
+def cohort_features(cohort, work=WORK):
+    replay = work / "replay"
     output = replay / "build/study"
     output.mkdir(parents=True, exist_ok=True)
     for name in ("configs", "data"):
@@ -176,14 +176,18 @@ def map_labels(row, score, feature, source):
     }
 
 
-def evaluate(rows, predictions, lock):
+def evaluate(rows, predictions, lock, *, work=WORK, sources=None, mapper=map_labels,
+             source_groups=("set_a", "sets_bc")):
     name_to_score = {}
     mappings = {}
-    sources = source_rows()
+    if sources is None:
+        sources = source_rows()
     for row, feature in rows:
         key = row["key"]
-        positions, truth, mapping = map_labels(row, predictions[key], feature, sources[key])
+        positions, truth, mapping = mapper(row, predictions[key], feature, sources[key])
         mappings[key] = mapping
+        if positions is None:
+            continue
         name_to_score[key] = {}
         for name, p in predictions[key]["scores"].items():
             raw = np.asarray(p)[positions]
@@ -195,8 +199,8 @@ def evaluate(rows, predictions, lock):
             }
 
     by_source = {}
-    for source in ("set_a", "sets_bc"):
-        members = sorted(key for key, item in mappings.items() if item["source"] == source)
+    for source in source_groups:
+        members = sorted(key for key in name_to_score if mappings[key]["source"] == source)
         if not members:
             by_source[source] = {"evaluable_chains": 0}
             continue
@@ -224,9 +228,9 @@ def evaluate(rows, predictions, lock):
             "models": models, "full_minus_static": effect,
         }
     result = {"sources": by_source, "evaluation_lock": lock}
-    write_json(WORK / "label_mapping.json", mappings)
-    write_json(WORK / "per_protein_metrics.json", name_to_score)
-    write_json(WORK / "heldout_metrics.json", result)
+    write_json(work / "label_mapping.json", mappings)
+    write_json(work / "per_protein_metrics.json", name_to_score)
+    write_json(work / "heldout_metrics.json", result)
     print(json.dumps(result, indent=2), flush=True)
 
 

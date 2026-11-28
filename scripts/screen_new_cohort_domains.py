@@ -51,8 +51,8 @@ def domain_records(anchors, coverage):
     return records
 
 
-def write_domains(anchors, anchors_domains, *, export=False):
-    files = WORK / "chains"
+def write_domains(anchors, anchors_domains, *, export=False, work=WORK):
+    files = work / "chains"
     files.mkdir(parents=True, exist_ok=True)
     by_anchor = {row["key"]: row for row in anchors}
     atoms = {}
@@ -76,17 +76,17 @@ def write_domains(anchors, anchors_domains, *, export=False):
                     f"{x:8.3f}{y:8.3f}{z:8.3f}  1.00  0.00           C\n"
                 )
             handle.write("END\n")
-    write_json(WORK / "development_domains.json", anchors_domains)
+    write_json(work / "development_domains.json", anchors_domains)
     return {r["alignment_name"]: r for r in anchors_domains if r["observed_residues"] >= 20}
 
 
-def domain_alignments(binary, candidates, domains, lengths):
-    path = ARCHIVE / "domain_alignments.csv.gz"
+def domain_alignments(binary, candidates, domains, lengths, *, work=WORK, archive=ARCHIVE, workers=8):
+    path = archive / "domain_alignments.csv.gz"
     if binary is None:
         with gzip.open(path, "rt", encoding="ascii") as handle:
             records = list(csv.DictReader(handle))
     else:
-        target_path = WORK / "domains.txt"
+        target_path = work / "domains.txt"
         target_path.write_text("".join(name + "\n" for name in domains), encoding="ascii")
 
         def run(row):
@@ -94,7 +94,7 @@ def domain_alignments(binary, candidates, domains, lengths):
             result = subprocess.run(
                 [str(binary), f"chains/{apo}.pdb", "-dir2", "chains/", target_path.name,
                  "-suffix", ".pdb", "-outfmt", "2", "-ter", "0"],
-                cwd=WORK, check=True, capture_output=True, text=True, timeout=180,
+                cwd=work, check=True, capture_output=True, text=True, timeout=600,
             )
             if result.stderr:
                 raise ValueError(f"Domain alignment error for {row['key']}: {result.stderr}")
@@ -113,7 +113,7 @@ def domain_alignments(binary, candidates, domains, lengths):
                 })
             return block
 
-        with ThreadPoolExecutor(max_workers=8) as pool:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
             records = [row for block in pool.map(run, candidates.values()) for row in block]
     actual = {(r["candidate"], r["domain"]) for r in records}
     if len(actual) != len(records) or actual != set(itertools.product(candidates, domains)):
@@ -125,8 +125,29 @@ def domain_alignments(binary, candidates, domains, lengths):
     writer = csv.DictWriter(csv_text, fieldnames=list(records[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(records)
-    (WORK / "domain_alignments.csv.gz").write_bytes(gzip.compress(csv_text.getvalue().encode("ascii"), mtime=0))
+    (work / "domain_alignments.csv.gz").write_bytes(gzip.compress(csv_text.getvalue().encode("ascii"), mtime=0))
     return records
+
+
+def relatedness(pairs, domain_pairs, domains, lengths, candidates, cutoff):
+    adjusted = dict(pairs)
+    domain_flags = Counter()
+    for row in domain_pairs:
+        if float(row["domain_tm"]) >= cutoff:
+            candidate, anchor = row["candidate"], domains[row["domain"]]["anchor"]
+            domain_flags[candidate] += 1
+            adjusted[pair_key(candidate, anchor)] = (1, 1)
+    shorter_flags = Counter()
+    for (a, b), (x, y) in pairs.items():
+        shorter_tm = x if lengths[a] < lengths[b] else y if lengths[b] < lengths[a] else max(x, y)
+        if shorter_tm >= cutoff:
+            adjusted[a, b] = (1, 1)
+            if a in candidates and b not in candidates:
+                shorter_flags[a] += 1
+            if b in candidates and a not in candidates:
+                shorter_flags[b] += 1
+
+    return adjusted, domain_flags, shorter_flags
 
 
 def screen(binary):
@@ -146,24 +167,10 @@ def screen(binary):
     all_pairs = align(binary, candidates, anchors, combined)
     anchors_domains = write_domains(anchors, domain_records(anchors, coverage), export=binary is not None)
     domain_pairs = domain_alignments(binary, candidates, anchors_domains, lengths)
-    adjusted = dict(all_pairs)
     cutoff = read_json(ROOT / "configs/strict_holdout.json")["minimum_bidirectional_tm_score"]
-    domain_flags = Counter()
-    for row in domain_pairs:
-        if float(row["domain_tm"]) >= cutoff:
-            candidate, anchor = row["candidate"], anchors_domains[row["domain"]]["anchor"]
-            domain_flags[candidate] += 1
-            adjusted[pair_key(candidate, anchor)] = (1, 1)
-    shorter_flags = Counter()
-    for (a, b), (x, y) in all_pairs.items():
-        shorter_tm = x if lengths[a] < lengths[b] else y if lengths[b] < lengths[a] else max(x, y)
-        if shorter_tm >= cutoff:
-            adjusted[a, b] = (1, 1)
-            if a in candidates and b not in candidates:
-                shorter_flags[a] += 1
-            if b in candidates and a not in candidates:
-                shorter_flags[b] += 1
-
+    adjusted, domain_flags, shorter_flags = relatedness(
+        all_pairs, domain_pairs, anchors_domains, lengths, candidates, cutoff,
+    )
     surviving = screen_graph(candidates, anchors, combined, adjusted, cutoff)
     if any(domain_flags[key] or shorter_flags[key] for key in surviving):
         raise ValueError("A retained chain matched a development chain or domain")

@@ -58,16 +58,17 @@ def source_rows():
     return rows
 
 
-def human_candidates(sources, previous):
-    path = ARCHIVE / "human_metadata.json"
+def human_candidates(sources, previous, *, work=WORK, archive=ARCHIVE, entries=None):
+    path = archive / "human_metadata.json"
     if path.exists():
         metadata = read_json(path)
-        write_json(WORK / "human_metadata.json", metadata)
+        write_json(work / "human_metadata.json", metadata)
         return metadata
-    ids = sorted({row["pdb"].upper() for row in sources.values()})
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        entries = {e["rcsb_id"]: e for batch in pool.map(metadata_batch, (ids[i:i+25] for i in range(0, len(ids), 25)))
-                   for e in batch if e}
+    if entries is None:
+        ids = sorted({row["pdb"].upper() for row in sources.values()})
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            entries = {e["rcsb_id"]: e for batch in pool.map(metadata_batch, (ids[i:i+25] for i in range(0, len(ids), 25)))
+                       for e in batch if e}
     previous_entries = {row["apo"] for row in previous}
     previous_accessions = {u for row in previous for u in row["uniprot"]} | {"P56817"}
     rows = {}
@@ -114,12 +115,12 @@ def human_candidates(sources, previous):
             dispositions[key] = "sequence_cluster_unavailable"
             del rows[key]
     result = {"rows": rows, "pre_structure_dispositions": dispositions}
-    write_json(WORK / "human_metadata.json", result)
+    write_json(work / "human_metadata.json", result)
     return result
 
 
-def coordinate_evidence(candidates):
-    cached = ARCHIVE / "candidate_evidence.json"
+def coordinate_evidence(candidates, *, work=WORK, archive=ARCHIVE):
+    cached = archive / "candidate_evidence.json"
     if cached.exists():
         evidence = read_json(cached)
         expected = evidence["coordinate_manifest"]
@@ -142,24 +143,25 @@ def coordinate_evidence(candidates):
                 positions, _, _ = observed_atoms(path, row)
             except ValueError as exc:
                 return row["key"], {"coordinate_error": str(exc).replace(str(ROOT) + "/", "")}
-            return row["key"], cath_domains(row, {int(position) + 1 for position in positions}, WORK / "cath")
+            return row["key"], cath_domains(row, {int(position) + 1 for position in positions}, work / "cath")
 
         domains = evidence["domain_rows"] if evidence else dict(pool.map(inspect, candidates.values()))
     if set(domains) != set(candidates) or (expected and manifest != expected):
         raise ValueError("Candidate evidence does not match the archived inputs")
     result = {"coordinate_manifest": manifest, "domain_rows": domains}
-    write_json(WORK / "candidate_evidence.json", result)
+    write_json(work / "candidate_evidence.json", result)
     return result
 
 
-def align(binary, retained_metadata, anchors, domains, *, filename="new_structural_pairs.csv.gz"):
+def align(binary, retained_metadata, anchors, domains, *, filename="new_structural_pairs.csv.gz",
+          work=WORK, archive_dir=ARCHIVE, workers=8):
     old = read_pairs(ROOT / "results/strict_holdout/structural_pairs.csv.gz")
     old.update(read_pairs(ROOT / "results/expanded_controls/additional_structural_pairs.csv.gz"))
     rows = {r["key"]: r for r in anchors} | retained_metadata
     required = set(itertools.combinations(sorted(rows), 2))
     previous = {pair: old[pair] for pair in required if pair in old}
     missing = required - previous.keys()
-    archive = ARCHIVE / filename
+    archive = archive_dir / filename
     if not missing:
         result = {}
     elif archive.exists() and binary is None:
@@ -169,7 +171,7 @@ def align(binary, retained_metadata, anchors, domains, *, filename="new_structur
             raise ValueError("Supply the study's pinned --usalign binary")
         if len({r["apo"] for r in rows.values()}) != len(rows):
             raise ValueError("Structural screen expects one author chain per apo entry")
-        chain_inputs(ROOT, rows.values(), WORK)
+        chain_inputs(ROOT, rows.values(), work)
         tasks = defaultdict(list)
         for a, b in sorted(missing):
             tasks[a].append(b)
@@ -178,12 +180,12 @@ def align(binary, retained_metadata, anchors, domains, *, filename="new_structur
             a, targets = task
             apo = rows[a]["apo"]
             by_apo = {rows[key]["apo"]: key for key in targets}
-            target = WORK / f"targets_{apo}.txt"
+            target = work / f"targets_{apo}.txt"
             target.write_text("".join(name + "\n" for name in by_apo), encoding="ascii")
             run = subprocess.run(
                 [str(binary), f"chains/{apo}.pdb", "-dir2", "chains/", target.name,
                  "-suffix", ".pdb", "-outfmt", "2", "-ter", "0"],
-                cwd=WORK, check=True, capture_output=True, text=True, timeout=180,
+                cwd=work, check=True, capture_output=True, text=True, timeout=600,
             )
             if run.stderr:
                 raise ValueError(f"US-align error for {a}: {run.stderr}")
@@ -198,7 +200,7 @@ def align(binary, retained_metadata, anchors, domains, *, filename="new_structur
                 pairs[a, b] = (float(record["TM1"]), float(record["TM2"]))
             return pairs
 
-        with ThreadPoolExecutor(max_workers=8) as pool:
+        with ThreadPoolExecutor(max_workers=workers) as pool:
             result = {pair: values for block in pool.map(search, tasks.items()) for pair, values in block.items()}
     if set(result) != missing or not all(0 <= v <= 1 for scores in result.values() for v in scores):
         raise ValueError("Incomplete or invalid new structural pairs")
@@ -206,7 +208,7 @@ def align(binary, retained_metadata, anchors, domains, *, filename="new_structur
     writer = csv.writer(stream, lineterminator="\n")
     writer.writerow(("chain_a", "chain_b", "tm_a", "tm_b"))
     writer.writerows((a, b, *result[a, b]) for a, b in sorted(result))
-    (WORK / filename).write_bytes(gzip.compress(stream.getvalue().encode("ascii"), mtime=0))
+    (work / filename).write_bytes(gzip.compress(stream.getvalue().encode("ascii"), mtime=0))
     return previous | result
 
 

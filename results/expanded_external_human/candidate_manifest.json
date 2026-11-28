@@ -1,0 +1,4337 @@
+{
+  "candidates": [
+    {
+      "apo": "1A3S",
+      "chain": "A",
+      "cluster": "1A3S_1",
+      "entity": "1A3S_1",
+      "key": "1A3S:A",
+      "label_chain": "A",
+      "sequence": "GSMSGIALSRLAQERKAWRKDHPFGFVAVPTKNPDGTMNLMNWECAIPGKKGTPWEGGLFKLRMLFKDDYPSSPPKCKFEPPLFHPNVYPSGTVCLSILEEDKDWRPAITIKQILLGIQELLNEPNIQDPAQAEAYTIYCQNRVEYEKRVRAQAKKFAPS",
+      "sequence_sha256": "2cc2c90d561cf027755d178689da5615102c3fbf9dae805cf940fdce2c8d1c83",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P63279"
+      ]
+    },
+    {
+      "apo": "1A7X",
+      "chain": "A",
+      "cluster": "1A7X_1",
+      "entity": "1A7X_1",
+      "key": "1A7X:A",
+      "label_chain": "A",
+      "sequence": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+      "sequence_sha256": "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P62942"
+      ]
+    },
+    {
+      "apo": "1AUC",
+      "chain": "A",
+      "cluster": "1AIU_1",
+      "entity": "1AUC_1",
+      "key": "1AUC:A",
+      "label_chain": "A",
+      "sequence": "MVKQIESKTAFQEALDAAGDKLVVVDFSATWCGPCKMIKPFFHSLSEKYSNVIFLEVDVDDCQDVASECEVKCMPTFQFFKKGQKVGEFSGANKEKLEATINELV",
+      "sequence_sha256": "b4e779decb4a567276d8385aefc4b0b7d43c5f6973b9f554511e6ca472f4fbc0",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P10599"
+      ]
+    },
+    {
+      "apo": "1CZV",
+      "chain": "A",
+      "cluster": "1CZS_1",
+      "entity": "1CZV_1",
+      "key": "1CZV:A",
+      "label_chain": "A",
+      "sequence": "GCSTPLGMENGKIENKQITASSFKKSWWGDYWEPFRARLNAQGRVNAWQAKANNNKQWLEIDLLKIKKITAIITQGCKSLSSEMYVKSYTIHYSEQGVEWKPYRLKSSMVDKIFEGNTNTKGHVKNFFNPPIISRFIRVIPKTWNQSITLRLELFGCDIY",
+      "sequence_sha256": "d1d1cea2b8f2f9806757b09463c36da3794f2e2ebb601d40e1efa8d29384c251",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P12259"
+      ]
+    },
+    {
+      "apo": "1EMH",
+      "chain": "A",
+      "cluster": "1AKZ_1",
+      "entity": "1EMH_3",
+      "key": "1EMH:A",
+      "label_chain": "C",
+      "sequence": "MEFFGESWKKHLSGEFGKPYFIKLMGFVAEERKHYTVYPPPHQVFTWTQMCDIKDVKVVILGQDPYHGPNQAHGLCFSVQRPVPPPPSLENIYKELSTDIEDFVHPGHGDLSGWAKQGVLLLNAVLTVRAHQANSHKERGWEQFTDAVVSWLNQNSNGLVFLLWGSYAQKKGSAIDRKRHHVLQTAHPSPLSVYRGFFGCRHFSKTNELLQKSGKKPIDWKEL",
+      "sequence_sha256": "f9841119326fdefbdc84a9466d6e8b84ad4500f708915aec0eb2ec0e64a338be",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P13051"
+      ]
+    },
+    {
+      "apo": "1FGK",
+      "chain": "A",
+      "cluster": "10OO_1",
+      "entity": "1FGK_1",
+      "key": "1FGK:A",
+      "label_chain": "A",
+      "sequence": "MVAGVSEYELPEDPRWELPRDRLVLGKPLGEGAFGQVVLAEAIGLDKDKPNRVTKVAVKMLKSDATEKDLSDLISEMEMMKMIGKHKNIINLLGACTQDGPLYVIVEYASKGNLREYLQARRPPGLEYSYNPSHNPEEQLSSKDLVSCAYQVARGMEYLASKKCIHRDLAARNVLVTEDNVMKIADFGLARDIHHIDYYKKTTNGRLPVKWMAPEALFDRIYTHQSDVWSFGVLLWEIFTLGGSPYPGVPVEELFKLLKEGHRMDKPSNCTNELYMMMRDCWHAVPSQRPTFKQLVEDLDRIVALTSNQE",
+      "sequence_sha256": "78ebfe639b5f191eb3517c2b0cd56f0be32910eedd5941b7b83e1b6766104f37",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P11362"
+      ]
+    },
+    {
+      "apo": "1GAG",
+      "chain": "A",
+      "cluster": "1GAG_1",
+      "entity": "1GAG_1",
+      "key": "1GAG:A",
+      "label_chain": "A",
+      "sequence": "VFPSSVFVPDEWEVSREKITLLRELGQGSFGMVYEGNARDIIKGEAETRVAVKTVNESASLRERIEFLNEASVMKGFTCHHVVRLLGVVSKGQPTLVVMELMAHGDLKSYLRSLRPEAENNPGRPPPTLQEMIQMAAEIADGMAYLNAKKFVHRDLAARNCMVAHDFTVKIGDFGMTRDIYETDYYRKGGKGLLPVRWMAPESLKDGVFTTSSDMWSFGVVLWEITSLAEQPYQGLSNEQVLKFVMDGGYLDQPDNCPERVTDLMRMCWQFNPKMRPTFLEIVNLLKDDLHPSFPEVSFFHSEENK",
+      "sequence_sha256": "6a086b9d9e933a0722477954ff9c00e977140205e27474cc1a049c4b54b9fcca",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P06213"
+      ]
+    },
+    {
+      "apo": "1GSD",
+      "chain": "A",
+      "cluster": "10GS_1",
+      "entity": "1GSD_1",
+      "key": "1GSD:A",
+      "label_chain": "A",
+      "sequence": "AEKPKLHYFNARGRMESTRWLLAAAGVEFEEKFIKSAEDLDKLRNDGYLMFQQVPMVEIDGMKLVQTRAILNYIASKYNLYGKDIKERALIDMYIEGIADLGEMILLLPVCPPEEKDAKLALIKEKIKNRYFPAFEKVLKSHGQDYLVGNKLSRADIHLVELLYYVEELDSSLISSFPLLKALKTRISNLPTVKKFLQPGSPRKPPMDEKSLEEARKIFRF",
+      "sequence_sha256": "ed45f8e00de9ddd50dea9e5300b31d1fb185a23f5e2fc47120a0db01d33c0043",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P08263"
+      ]
+    },
+    {
+      "apo": "1GZK",
+      "chain": "A",
+      "cluster": "1GZK_1",
+      "entity": "1GZK_1",
+      "key": "1GZK:A",
+      "label_chain": "A",
+      "sequence": "KVTMNDFDYLKLLGKGTFGKVILVREKATGRYYAMKILRKEVIIAKDEVAHTVTESRVLQNTRHPFLTALKYAFQTHDRLCFVMEYANGGELFFHLSRERVFTEERARFYGAEIVSALEYLHSRDVVYRDIKLENLMLDKDGHIKITDFGLCKEGISDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHERLFELILMEEIRFPRTLSPEAKSLLAGLLKKDPKQRLGGGPSDAKEVMEHRFFLSINWQDVVQKKLLPPFKPQVTSEVDTRYFDDEFTAQSITITPPDRYDSLG",
+      "sequence_sha256": "9cfc990578d9f891c732d133d4f14e5233ab81b2bfe7a81bf667f6140c5e5435",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P31751"
+      ]
+    },
+    {
+      "apo": "1HCL",
+      "chain": "A",
+      "cluster": "11GV_1",
+      "entity": "1HCL_1",
+      "key": "1HCL:A",
+      "label_chain": "A",
+      "sequence": "MENFQKVEKIGEGTYGVVYKARNKLTGEVVALKKIRLDTETEGVPSTAIREISLLKELNHPNIVKLLDVIHTENKLYLVFEFLHQDLKKFMDASALTGIPLPLIKSYLFQLLQGLAFCHSHRVLHRDLKPQNLLINTEGAIKLADFGLARAFGVPVRTYTHEVVTLWYRAPEILLGCKYYSTAVDIWSLGCIFAEMVTRRALFPGDSEIDQLFRIFRTLGTPDEVVWPGVTSMPDYKPSFPKWARQDFSKVVPPLDEDGRSLLSQMLHYDPNKRISAKAALAHPFFQDVTKPVPHLRL",
+      "sequence_sha256": "fe22d91e18cd544a85d7c768cd864172200252df906b774d890dc103224f7c8d",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P24941"
+      ]
+    },
+    {
+      "apo": "1JUO",
+      "chain": "B",
+      "cluster": "1GJY_1",
+      "entity": "1JUO_1",
+      "key": "1JUO:B",
+      "label_chain": "B",
+      "sequence": "MAYPGHPGAGGGYYPGGYGGAPGGPAFPGQTQDPLYGYFAAVAGQDGQIDADELQRCLTQSGIAGGYKPFNLETCRLMVSMLDRDMSGTMGFNEFKELWAVLNGWRQHFISFDTDRSGTVDPQELQKALTTMGFRLSPQAVNSIAKRYSTNGKITFDDYIACCVKLRALTDSFRRRDTAQQGVVNFPYDDFIQCVMSV",
+      "sequence_sha256": "d76b80b9079dc87b6ce60f39963c47a8cf81fbadd6fd116e4681c7d702fed724",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P30626"
+      ]
+    },
+    {
+      "apo": "1KTZ",
+      "chain": "A",
+      "cluster": "13FJ_1",
+      "entity": "1KTZ_1",
+      "key": "1KTZ:A",
+      "label_chain": "A",
+      "sequence": "ALDTNYCFRNLEENCCVRPLYIDFRQDLGWKWVHEPKGYYANFCSGPCPYLRSADTTHSTVLGLYNTLNPEASASPCCVPQDLEPLTILYYVGRTPKVEQLSNMVVKSCKCS",
+      "sequence_sha256": "db60755ed213663a74cfe742239ef4763fb5669826df82525788688f688b939b",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P10600"
+      ]
+    },
+    {
+      "apo": "1LZ4",
+      "chain": "A",
+      "cluster": "12GC_1",
+      "entity": "1LZ4_1",
+      "key": "1LZ4:A",
+      "label_chain": "A",
+      "sequence": "KVFERCELARTLKRLGMDGYRGISLANWMCLAKWESGYNTRATNYNAGDRSTDYGIFQINSRYWCNDGKTPGAVNAAHLSCSALLQDNIADAVACAKRVVRDPQGIRAWVAWRNRCQNRDVRQYVQGCGV",
+      "sequence_sha256": "0b1f7f2773d6dc1237cb74607886328448248ab5b872be1fb78d21627e3124b6",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P61626"
+      ]
+    },
+    {
+      "apo": "1POD",
+      "chain": "A",
+      "cluster": "1A2A_1",
+      "entity": "1POD_1",
+      "key": "1POD:A",
+      "label_chain": "A",
+      "sequence": "NLVNFHRMIKLTTGKEAALSYGFYGCHCGVGGRGSPKDATDRCCVTHDCCYKRLEKRGCGTKFLSYKFSNSGSRITCAKQDSCRSQLCECDKAAATCFARNKTTYNKKYQYYSNKHCRGSTPRC",
+      "sequence_sha256": "0e2674b0c05c246afdf1a002c337163688b5518f26c58e52151e89cc935522da",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P14555"
+      ]
+    },
+    {
+      "apo": "1T8P",
+      "chain": "B",
+      "cluster": "1BQ3_1",
+      "entity": "1T8P_1",
+      "key": "1T8P:B",
+      "label_chain": "B",
+      "sequence": "MSKYKLIMLRHGEGAWNKENRFCSWVDQKLNSEGMEEARNCGKQLKALNFEFDLVFTSVLNRSIHTAWLILEELGQEWVPVESSWRLNERHYGALIGLNREQMALNHGEEQVRLWRRSYNVTPPPIEESHPYYQEIYNDRRYKVCDVPLDQLPRSESLKDVLERLLPYWNERIAPEVLRGKTILISAHGNSSRALLKHLEGISDEDIINITLPTGVPILLELDENLRAVGPHQFLGDQEAIQAAIKKVEDQGKVKQAKKLEHHHHHH",
+      "sequence_sha256": "7d2c115f65516f7db810d79541e96ef7df2fbe6b5216a3bf5fb380dba41df99e",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P07738"
+      ]
+    },
+    {
+      "apo": "1TAZ",
+      "chain": "A",
+      "cluster": "1TAZ_1",
+      "entity": "1TAZ_1",
+      "key": "1TAZ:A",
+      "label_chain": "A",
+      "sequence": "GSHMVGPTYSTAVLNCLKNLDLWCFDVFSLNQAADDHALRTIVFELLTRHNLISRFKIPTVFLMSFLDALETGYGKYKNPYHNQIHAADVTQTVHCFLLRTGMVHCLSEIELLAIIFAAAIHDYEHTGTTNSFHIQTKSECAIVYNDRSVLENHHISSVFRLMQDDEMNIFINLTKDEFVELRALVIEMVLATDMSCHFQQVKTMKTALQQLERIDKPKALSLLLHAADISHPTKQWLVHSRWTKALMEEFFRQGDKEAELGLPFSPLCDRTSTLVAQSQIGFIDFIVEPTFSVLTDVAEKSVQPLADEDSKSKNQPSFQWRQPSLDVEVGDPNPDVVSFRSTWVKRIQENKQKWKERAASGITN",
+      "sequence_sha256": "9c7be5229496eeda81b9d5b21c3cc4344ce4d2d29bf6139825b60b0e54ed6fe8",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q01064"
+      ]
+    },
+    {
+      "apo": "1TFC",
+      "chain": "A",
+      "cluster": "1KV6_1",
+      "entity": "1TFC_1",
+      "key": "1TFC:A",
+      "label_chain": "A",
+      "sequence": "MGSSHHHHHHSSGLVPRGSHMPAKKPYNKIVSHLLVAEPEKIYAMPDPTVPDSDIKALTTLCDLADRELVVIIGWAKHIPGFSTLSLADQMSLLQSAWMEILILGVVYRSLSFEDELVYADDYIMDEDQSKLAGLLDLNNAILQLVKKYKSMKLEKEEFVTLKAIALANSDSMHIEDVEAVQKLQDVLHEALQDYEAGQHMEDPRRAGKMLMTLPLLRQTSTKAVQHFYNIKLEGKVPMHKLFLEMLEAKV",
+      "sequence_sha256": "d9ad8d2dd7ec60eb3481e48dcaaec6dbfc57014cf4a32f63b18a5e416e8d412d",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P62508"
+      ]
+    },
+    {
+      "apo": "1UCF",
+      "chain": "A",
+      "cluster": "1J42_1",
+      "entity": "1UCF_1",
+      "key": "1UCF:A",
+      "label_chain": "A",
+      "sequence": "MASKRALVILAKGAEEMETVIPVDVMRRAGIKVTVAGLAGKDPVQCSRDVVICPDASLEDAKKEGPYDVVVLPGGNLGAQNLSESAAVKEILKEQENRKGLIAAICAGPTALLAHEIGFGSKVTTHPLAKDKMMNGGHYTYSENRVEKDGLILTSRGPGTSFEFALAIVEALNGKEVAAQVKAPLVLKD",
+      "sequence_sha256": "8c00caffdd00302d00ed1cca33741abae543f9c6a7b61edc3b5a0c286e88e181",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q99497"
+      ]
+    },
+    {
+      "apo": "1V1R",
+      "chain": "A",
+      "cluster": "1DTW_1",
+      "entity": "1V1R_1",
+      "key": "1V1R:A",
+      "label_chain": "A",
+      "sequence": "SSLDDKPQFPGASAEFIDKLEFIQPNVISGIPIYRVMDRQGQIINPSEDPHLPKEKVLKLYKSMTLLNTMDRILYESQRQGRISFYMTNYGEEGTHVGSAAALDNTDLVFGQYREAGVLMYRDYPLELFMAQCYGNISDLGKGRQMPVHYGCKERHFVTISSPLATQIPQAVGAAYAAKRANANRVVICYFGEGAASEGDAHAGFNFAATLECPIIFFCRNNGYAISTPTSEQYRGDGIAARGPGYGIMSIRVDGNDVFAVYNATKEARRRAVAENQPFLIEAMTYRIGHASTSDDSSAYRSVDEVNYWDKQDHPISRLRHYLLSQGWWDEEQEKAWRKQSRRKVMEAFEQAERKPKPNPNLLFSDVYQEMPAQLRKQQESLARHLQTYGEHYPLDHFDK",
+      "sequence_sha256": "857138d83d315c28c2aa61a548e9c37105f42af4cdd9c8b4ce94683de1187794",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P12694"
+      ]
+    },
+    {
+      "apo": "2AR7",
+      "chain": "B",
+      "cluster": "1ZD8_1",
+      "entity": "2AR7_1",
+      "key": "2AR7:B",
+      "label_chain": "B",
+      "sequence": "MHHHHHHSSGVDLGTENLYFQSMASKLLRAVILGPPGSGKGTVCQRIAQNFGLQHLSSGHFLRENIKASTEVGEMAKQYIEKSLLVPDHVITRLMMSELENRRGQHWLLDGFPRTLGQAEALDKICEVDLVISLNIPFETLKDRLSRRWIHPPSGRVYNLDFNPPHVHGIDDVTGEPLVQQEDDKPEAVAARLRQYKDVAKPVIELYKSRGVLHQFSGTETNKIWPYVYTLFSNKITPIQSKEAYL",
+      "sequence_sha256": "072ba165cce6611f98ebe1167448575c8e7ceb1b42312f3b35048e46720c3534",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P27144"
+      ]
+    },
+    {
+      "apo": "2GER",
+      "chain": "A",
+      "cluster": "2GER_1",
+      "entity": "2GER_1",
+      "key": "2GER:A",
+      "label_chain": "A",
+      "sequence": "RAMSVGFIGAGQLAFALAKGFTAAGVLAAHKIMASSPDMDLATVSALRKMGVKLTPHNKETVQHSDVLFLAVKPHIIPFILDEIGADIEDRHIVVSCAAGVTISSIEKKLSAFRPAPRVIRCMTNTPVVVREGATVYATGTHAQVEDGRLMEQLLSSVGFCTEVEEDLIDAVTGLSGSGPAYAFTALDALADGGVKMGLPRRLAVRLGAQALLGAAKMLLHSEQHPGQLKDNVSSPGGATIHALHVLESGGFRSLLINAVEASCIRTRELQSMADQEQVSPAAIKKTILDKVKLDSPAGTALSPSGHTKLLPRSLAPAGKD",
+      "sequence_sha256": "2a2431cf7996e403f383218109dc5008ae91dbf1ecf73c75309faea37b0e1790",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P32322"
+      ]
+    },
+    {
+      "apo": "2IHC",
+      "chain": "A",
+      "cluster": "29HH_6",
+      "entity": "2IHC_1",
+      "key": "2IHC:A",
+      "label_chain": "A",
+      "sequence": "SMSVFAYESSVHSTNVLLSLNDQRKKDVLCDVTIFVEGQRFRAHRSVLAACSSYFHSRIVGQADGELNITLPEEVTVKGFEPLIQFAYTAKLILSKENVDEVCKCVEFLSVHNIEESCFQFLKF",
+      "sequence_sha256": "69bfbecb1605974b157a32cf70501f072aa850b02a790e6451df3c3108e94137",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O14867"
+      ]
+    },
+    {
+      "apo": "2II0",
+      "chain": "A",
+      "cluster": "1BKD_2",
+      "entity": "2II0_1",
+      "key": "2II0:A",
+      "label_chain": "A",
+      "sequence": "GAMAEEQMRLPSADVYRFAEPDSEENIIFEENMQPKAGIPIIKAGTVIKLIERLTYHMYADPNFVRTFLTTYRSFCKPQELLSLIIERFEIPEPEPTEADRIAIENGDQPLSAELKRFRKEYIQPVQLRVLNVCRHWVEHHFYDFERDAYLLQRMEEFIGTVRGKAMKKWVESITKIIQRKKIARDNGPGHNITFQSSPPTVEWHISRPGHIETFDLLTLHPIEIARQLTLLESDLYRAVQPSELVGSVWTKEDKEINSPNLLKMIRHTTNLTLWFEKCIVETENLEERVAVVSRIIEILQVFQELNNFNGVLEVVSAMNSSPVYRLDHTFEQIPSRQKKILEEAHELSEDHYKKYLAKLRSINPPCVPFFGIYLTNILKTEEGNPEVLKRHGKELINFSKRRKVAEITGEIQQYQNQPYCLRVESDIKRFFENLNPMGNSMEKEFTDYLFNKSLEIEPRNPKPLPRFPKKYSYPLKSPGVRPSNPRPGT",
+      "sequence_sha256": "c460e3bd19de807046d50d92177bfebe2dff8ecbc10e0f8bba7416c897bd42a9",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q07889"
+      ]
+    },
+    {
+      "apo": "2NS2",
+      "chain": "B",
+      "cluster": "2NS2_1",
+      "entity": "2NS2_1",
+      "key": "2NS2:B",
+      "label_chain": "B",
+      "sequence": "GPLGSMMKKRTSHKKHRSSVGPSKPVSQPRRNIVGCRIQHGWKEGNGPVTQWKGTVLDQVPVNPSLYLIKYDGFDCVYGLELNKDERVSALEVLPDRVATSRISDAHLADTMIGKAVEHMFETEDGSKDEWRGMVLARAPVMNTWFYITYEKDPVLYMYQLLDDYKEGDLRIMPDSNDSPPAEREPGEVVDSLVGKQVEYAKEDGSKRTGMVIHQVEAKPSVYFIKFDDDFHIYVYDLVKTS",
+      "sequence_sha256": "3df37f32ba4c00d60a31122058b9e76b9dbf1588e3b7f1caf76ac2d7bad114d1",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9Y657"
+      ]
+    },
+    {
+      "apo": "2OB4",
+      "chain": "A",
+      "cluster": "2AWF_1",
+      "entity": "2OB4_1",
+      "key": "2OB4:A",
+      "label_chain": "A",
+      "sequence": "GSPSSQKALLLELKGLQEEPVEGFRVTLVDEGDLYNWEVAIFGPPNTYYEGGYFKARLKFPIDYPYSPPAFRFLTKMWHPNIYETGDVCISILHPPVDDPQSGELPSERWNPTQNVRTILLSVISLLNEPNTFSPANVDASVMYRKWKESKGKDREYTDIIRKQVLGTKVDAERDGVKVP",
+      "sequence_sha256": "693cb40277b589905d4781490b6533cfa5e16861924bd56655aaae15e34b48e8",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P49427"
+      ]
+    },
+    {
+      "apo": "2OCK",
+      "chain": "A",
+      "cluster": "2OCG_1",
+      "entity": "2OCK_1",
+      "key": "2OCK:A",
+      "label_chain": "A",
+      "sequence": "SVTSAKVAVNGVQLHYQQTGEGDHAVLLLPGMLGSGETDFGPQLKNLNKKLFTVVAWDPRGYGHSRPPDRDFPADFFERDAKDAVDLMKALKFKKVSLLGWSNGGITALIAAAKYPSYIHKMVIWGANAYVTDEDSMIYEGIRDVSKWSERTRKPLEALYGYDYFARTCEKWVDGIRQFKHLPDGNICRHLLPRVQCPALIVHGEKDPLVPRFHADFIHKHVKGSRLHLMPEGKHNLHLRFADEFNKLAEDFLQ",
+      "sequence_sha256": "b6527cd114aa18ab21084deca2c0b62944f2b260b7d652252145cc1d3cea6153",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q86WA6"
+      ]
+    },
+    {
+      "apo": "2OVE",
+      "chain": "A",
+      "cluster": "1IW2_1",
+      "entity": "2OVE_1",
+      "key": "2OVE:A",
+      "label_chain": "A",
+      "sequence": "QKPQRPRRPASPISTIQPKANFDAQQFAGTWLLVAVGSAARFLQEQGHRAEATTLHVAPQGTAMAVSTFRKLDGICWQVRQLYGDTGVLGRFLLQARGARGAVHVVVAETDYQSFAVLYLERAGQLSVKLYARSLPVSDSVLSGFEQRVQEAHLTEDQIFYFPKYGFCEAADQFHVLDEVRR",
+      "sequence_sha256": "1c98d2b496aa3bf2d60ad3ea4140c0bdef9d9b958b9269508b7ed2fee04706b8",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P07360"
+      ]
+    },
+    {
+      "apo": "2R5G",
+      "chain": "A",
+      "cluster": "1K0M_1",
+      "entity": "2R5G_1",
+      "key": "2R5G:A",
+      "label_chain": "A",
+      "sequence": "MSGLRPGTQVDPEIELFVKAGSDGESIGNCPFCQRLFMILWLKGVKFNVTTVDMTRKPEELKDLAPGTNPPFLVYNKELKTDFIKIEEFLEQTLAPPRYPHLSPKYKESFDVGCNLFAKFSAYIKNTQKEANKNFEKSLLKEFKRLDDYLNTPLLDEIDPDSAEEPPVSRRLFLDGDQLTLADCSLLPKLNIIKVAAKKYRDFDIPAEFSGVWRYLHNAYAREEFTHTCPEDKEIENTYANVAKQKS",
+      "sequence_sha256": "1c66fc8ed303ff49738aeb5e956669f2f17dc1a112c025bd6cdbcbe15c38b524",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O15247"
+      ]
+    },
+    {
+      "apo": "2V2X",
+      "chain": "D",
+      "cluster": "11OE_1",
+      "entity": "2V2X_1",
+      "key": "2V2X:D",
+      "label_chain": "D",
+      "sequence": "GSHSMRYFFTSVSRPGRGEPRFIAVGYVDDTQFVRFDSDAASQRMEPRAPWIEQEGPEYWDGETRKVKAHSQTHRVDLGTLRGYYNQSEAGSHTVQRMYGCDVGSDWRFLRGYHQYAYDGKDYIALKEDLRSWTAADMAAQTTKHKWEAAHVAEQLRAYLEGTCVEWLRRYLENGKETLQRTDAPKTHMTHHAVSDHEATLRCWALSFYPAEITLTWQRDGEDQTQDTELVETRPAGDGTFQKWAAVVVPSGQEQRYTCHVQHEGLPKPLTLRWEP",
+      "sequence_sha256": "92a5349401aafd21a9b05dfda33931566a467bbca181695a071f4dd52fec89bd",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P04439"
+      ]
+    },
+    {
+      "apo": "3CAL",
+      "chain": "C",
+      "cluster": "1E88_1",
+      "entity": "3CAL_1",
+      "key": "3CAL:C",
+      "label_chain": "C",
+      "sequence": "AEETCFDKYTGNTYRVGDTYERPKDSMIWDCTCIGAGRGRISCTIANRCHEGGQSYKIGDTWRRPHETGGYMLECVCLGNGKGEWTCKPI",
+      "sequence_sha256": "3941c8eaf7bbbffa20e48e5dc664e694a13f3a4ecd47b50dd6d7e9d2de3fa6f0",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P02751"
+      ]
+    },
+    {
+      "apo": "3ECV",
+      "chain": "D",
+      "cluster": "1AZV_1",
+      "entity": "3ECV_1",
+      "key": "3ECV:D",
+      "label_chain": "D",
+      "sequence": "ATKAVCVLKGDGPVQGIINFEQKESNGPVKVWGSIKGLTEGLHGFHVHEFGDNTAGCTSAGPHFNPLSRKHGGPKDEERHVGDLGNVTADKDGVADVSIEDSVISLSGDHCITGRTLVVHEKADDLGKGGNEESTKTGNAGSRLACGVIGIAQ",
+      "sequence_sha256": "de943f1fdd77becd0f8a96880aefafaf6e1ba1b59e6dce444852e078e7b74ad9",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P00441"
+      ]
+    },
+    {
+      "apo": "3ENM",
+      "chain": "C",
+      "cluster": "3ENM_1",
+      "entity": "3ENM_1",
+      "key": "3ENM:C",
+      "label_chain": "C",
+      "sequence": "MSYYHHHHHHDYDIPTTENLYFQGAMENFEVKADDLEPIMELGRGAYGVVEKMRHVPSGQIMAVKRIRATVNSQEQKRLLMDLDISMRTVDCPFTVTFYGALFREGDVWICMELMDTSLDKFYKQVIDKGQTIPEDILGKIAVSIVKALEHLHSKLSVIHRDVKPSNVLINALGQVKMCDFGISGYLVDDVAKDIDAGCKPYMAPERINPELNQKGYSVKSDIWSLGITMIELAILRFPYDSWGTPFQQLKQVVEEPSPQLPADKFSAEFVDFTSQCLKKNSKERPTYPELMQHPFFTLHESKGTDVASFVKLILA",
+      "sequence_sha256": "611a9a02423887fa36ff2840bebb00d4f39461574376e0c96d21e7fa09e7fec8",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P52564"
+      ]
+    },
+    {
+      "apo": "3EVS",
+      "chain": "B",
+      "cluster": "1WAQ_1",
+      "entity": "3EVS_1",
+      "key": "3EVS:B",
+      "label_chain": "A",
+      "sequence": "MKRQGKRPSKNLKARCSRKALHVNFKDMGWDDWIIAPLEYEAFHCEGLCEFPLRSHLEPTNHAVIQTLMNSMDPESTPPTCCVPTRLSPISILFIDSANNVVYKQYEDMVVESCGCR",
+      "sequence_sha256": "d787b69017626c1cec442f0855e0eab2ed7a07aafe560a7fcce0efe30c2482ed",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P43026"
+      ]
+    },
+    {
+      "apo": "3GLK",
+      "chain": "A",
+      "cluster": "1OD2_1",
+      "entity": "3GLK_1",
+      "key": "3GLK:A",
+      "label_chain": "A",
+      "sequence": "MGSSHHHHHHENLYFQGLHRDFTVASPAEFVTRFGGDRVIEKVLIANNGIAAVKCMRSIRRWAYEMFRNERAIRFVVMVTPEDLKANAEYIKMADHYVPVPGGPNNNNYANVELIVDIAKRIPVQAVWAGWGHASENPKLPELLCKNGVAFLGPPSEAMWALGDKIASTVVAQTLQVPTLPWSGSGLTVEWTEDDLQQGKRISVPEDVYDKGCVKDVDEGLEAAERIGFPLMIKASEGGGGKGIRKAESAEDFPILFRQVQSEIPGSPIFLMKLAQHARHLEVQILADQYGNAVSLFGRDCSIQRRHQKIVEEAPATIAPLAIFEFMEQCAIRLAKTVGYVSAGTVEYLYSQDGSFHFLELNPRLQVEHPCTEMIADVNLPAAQLQIAMGVPLHRLKDIRLLYGESPWGVTPISFETPSNPPLARGHVIAARITSENPDEGFKPSSGTVQELNFRSSKNVWGYFSVAATGGLHEFADSQFGHCFSWGENREEAISNMVVALKELSIRGDFRTTVEYLINLLETESFQNNDIDTGWLDYLI",
+      "sequence_sha256": "529e203433798cd03cd64226f142c8a03a1f44df153f3e13b8d25ecd974425dc",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O00763"
+      ]
+    },
+    {
+      "apo": "3LDN",
+      "chain": "A",
+      "cluster": "1ATR_1",
+      "entity": "3LDN_1",
+      "key": "3LDN:A",
+      "label_chain": "A",
+      "sequence": "GSDVGTVVGIDLGTTYSCVGVFKNGRVEIIANDQGNRITPSYVAFTPEGERLIGDAAKNQLTSNPENTVFDAKRLIGRTWNDPSVQQDIKFLPFKVVEKKTKPYIQVDIGGGQTKTFAPEEISAMVLTKMKETAEAYLGKKVTHAVVTVPAYFNDAQRQATKDAGTIAGLNVMRIINEPTAAAIAYGLDKREGEKNILVFDLGGGTFDVSLLTIDNGVFEVVATNGDTHLGGEDFDQRVMEHFIKLYKKKTGKDVRKDNRAVQKLRREVEKAKRALSSQHQARIEIESFYEGEDFSETLTRAKFEELNMDLFRSTMKPVQKVLEDSDLKKSDIDEIVLVGGSTRIPKIQQLVKEFFNGKEPSRGINPDEAVAYGAAVQAGVLSG",
+      "sequence_sha256": "2080c4e2b8330b5dacc9917665df841c85756acdcac5f52d5607bc38e218f07e",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P11021"
+      ]
+    },
+    {
+      "apo": "3QCN",
+      "chain": "A",
+      "cluster": "2H4V_1",
+      "entity": "3QCN_1",
+      "key": "3QCN:A",
+      "label_chain": "A",
+      "sequence": "GSHMGSMEAIPVKQFVKHIGELYSNNQHGFSEDFEEVQRSTADMNITAEHSNHPENKHKNRYINILAYDHSRVKLRPLPGKDSKHSDYINANYVDGYNKAKAYIATQGPLKSTFEDFWRMIWEQNTGIIVMITNLVEKGRRKCDQYWPTENTEEYGNIIVTLKSTKIHACYTVRRFSIRNTKVKKGQKGNPKGRQNERVVIQYHYTQWPDMGVPEYALPVLTFVRRSSAARMPETGPVLVHCSAGVGRTGTYIVIDSMLQQIKDKSTVNVLGFLKHIRTQRNYLVQTEEQYIFIHDALLEAILGKETEVS",
+      "sequence_sha256": "f745f3d8abe47d71dd059aaadc80ab40852591eff99ff5bf24a68c9729ce5399",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P23470"
+      ]
+    },
+    {
+      "apo": "3RCW",
+      "chain": "B",
+      "cluster": "2D9E_1",
+      "entity": "3RCW_1",
+      "key": "3RCW:B",
+      "label_chain": "B",
+      "sequence": "SMEQVAMELRLTPLTVLLRSVLDQLQDKDPARIFAQPVSLKEVPDYLDHIKHPMDFATMRKRLEAQGYKNLHEFEEDFDLIIDNCMKYNARDTVFYRAAVRLRDQGGVVLRQARREVDSIGLEEASGMHLPERPA",
+      "sequence_sha256": "72eda592811123309c57ddbfc253e0be31b05ca0f69976bc7012dbf5e78dfe4f",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O95696"
+      ]
+    },
+    {
+      "apo": "3U84",
+      "chain": "B",
+      "cluster": "3U84_1",
+      "entity": "3U84_1",
+      "key": "3U84:B",
+      "label_chain": "B",
+      "sequence": "SGLKAAQKTLFPLRSIDDVVRLFAAELGREEPDLVLLSLVLGFVEHFLAVNRVIPTNVPELTFQPSPAPDPPGGLTYFPVADLSIIAALYARFTAQIRGAVDLSLYPREGGVSSRELVKKVSDVIWNSLSRSYFKDRAHIQSLFSFITGTKLDSSGVAFAVVGACQALGLRDVHLALSEDHAWVVFGPNGEQTAEVTWHGKGNEDRRGQTVNAGVAERSWLYLKGSYMRCDRKMEVAFMVCAINPSIDLHTDSLELLQLQQKLLWLLYDLGHLERYPMALGNLADLEELEPTPGRPDPLTLYHKGIASAKTYYRDEHIYPYMYLAGYHCRNRNVREALQAWADTATVIQDYNYCREDEEIYKEFFEVANDVIPNLLKEAASLLEAGEERPGEQSQGTQSQGSALQDPECFAHLLRFYDGICKWEEGSPTPVLHVGWATFLVQSLGRFEGQVRQKVRIVSGTVAGTARGPEGGSTAQVPAPTASPPPEGPVLTFQSEKMKGMKELLVATKINSSAIKLQLTAQSQVQMKKQKVSTPSDYTLSFLKRQRKGL",
+      "sequence_sha256": "8c32762b81031f35d2bfbbefa6970f6dd8abe00daa6ba5bc17673bd96171d4e5",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O00255"
+      ]
+    },
+    {
+      "apo": "3UYS",
+      "chain": "A",
+      "cluster": "1CKI_1",
+      "entity": "3UYS_1",
+      "key": "3UYS:A",
+      "label_chain": "A",
+      "sequence": "GSMELRVGNRYRLGRKIGSGSFGDIYLGTDIAAGEEVAIKLECVKTKHPQLHIESKIYKMMQGGVGIPTIRWCGAEGDYNVMVMELLGPSLEDLFNFCSRKFSLKTVLLLADQMISRIEYIHSKNFIHRDVKPDNFLMGLGKKGNLVYIIDFGLAKKYRDARTHQHIPYRENKNLTGTARYASINTHLGIEQSRRDDLESLGYVLMYFNLGSLPWQGLKAATKRQKYERISEKKMSTPIEVLCKGYPSEFATYLNFCRSLRFDDKPDYSYLRQLFRNLFHRQGFSYDYVFDWNMLK",
+      "sequence_sha256": "0e5c46e925d1e89f30ef5bd3b4ecb47264cb0bbfce9dfcd990708845b52c31b0",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P48730"
+      ]
+    },
+    {
+      "apo": "3VCM",
+      "chain": "B",
+      "cluster": "1AM5_1",
+      "entity": "3VCM_1",
+      "key": "3VCM:B",
+      "label_chain": "B",
+      "sequence": "LTLGNTTSSVILTNYMDTQYYGEIGIGTPPQTFKVVFDTGSSNVWVPSSKCSRLYTACVYHKLFDASDSSSYKHNGTELTLRYSTGTVSGFLSQDIITVGGITVTQMFGEVTEMPALPFMLAEFDGVVGMGFIEQAIGRVTPIFDNIISQGVLKEDVFSFYYNRDSLGGQIVLGGSDPQHYEGNFHYINLIKTGVWQIQMKGVSVGSSTLLCEDGCLALVDTGASYISGSTSSIEKLMEALGAKKRLFDYVVKCNEGPTLPDISFHLGGKEYTLTSADYVFQESYSSKKLCTLAIHAMDIPPPTGPTWALGATFIRKFYTEFDRRNNRIGFALAR",
+      "sequence_sha256": "7c6fb5dea6973ce6f431a202973c24dc50a00a2ff080166c119b6db43477a932",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P00797"
+      ]
+    },
+    {
+      "apo": "4ASZ",
+      "chain": "A",
+      "cluster": "1WWC_1",
+      "entity": "4ASZ_1",
+      "key": "4ASZ:A",
+      "label_chain": "A",
+      "sequence": "GAMDTFVQHIKRHNIVLKRELGEGAFGKVFLAECYNLCPEQDKILVAVKTLKDASDNARKDFHREAELLTNLQHEHIVKFYGVCVEGDPLIMVFEYMKHGDLNKFLRAHGPDAVLMAEGNPPTELTQSQMLHIAQQIAAGMVYLASQHFVHRDLATRNCLVGENLLVKIGDFGMSRDVYSTDYYRVGGHTMLPIRWMPPESIMYRKFTTESDVWSLGVVLWEIFTYGKQPWYQLSNNEVIECITQGRVLQRPRTCPQEVYELMLGCWQREPHMRKNIKGIHTLLQNLAKASPVYLDILG",
+      "sequence_sha256": "63209ed03b158dc0cc4f29c379b8c825223b7a1686c70da01e2da8050e666e00",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q16620"
+      ]
+    },
+    {
+      "apo": "4C41",
+      "chain": "A",
+      "cluster": "1AS4_1",
+      "entity": "4C41_1",
+      "key": "4C41:A",
+      "label_chain": "A",
+      "sequence": "SNHHRGLASANVDFAFSLYKHLVALSPKKNIFISPVSISMALAMLSLGTCGHTRAQLLQGLGFNLTERSETEIHQGFQHLHQLFAKSDTCLEMTMGNALFLDGSLELLESFSADIKHYYESEVLAMNFQDWATASRQINSYVKNKTQGKIVDLFSGLDSPAILVLVNYIFFKGTWTQPFDLASTREENFYVDETTVVKVPMMLQSSTISYLHDSELPCQLVQMNYCGNGTVFFILPDKGKMNTVIAALSRDTINRWSAGLTSSQVDLYIPKVTISGVYDLGDVLEEMGIADLFTNQANFSRITQDAQLKSSKVVHKAVLQLNEEGVDTAGSTGVTLNLRSKPIILRFNQPFIIMIFDHFTWSSLFLARVMNPV",
+      "sequence_sha256": "b11341e0a70a15086224201077b4d3be9728eb1466359c68b5c2a4e94b908eb3",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P08185"
+      ]
+    },
+    {
+      "apo": "4F11",
+      "chain": "A",
+      "cluster": "4F11_1",
+      "entity": "4F11_1",
+      "key": "4F11:A",
+      "label_chain": "A",
+      "sequence": "WARGAPRPPPSSPPLSIMGLMPLTKEVAKGSIGRGVLPAVELAIEQIRNESLLRPYFLDLRLYDTECDNAKGLKAFYDAIKYGPNHLMVFGGVCPSVTSIIAESLQGWNLVQLSFAATTPVLADKKKYPYFFRTVPSDNAVNPAILKLLKHYQWKRVGTLTQDVQRFSEVRNDLTGVLYGEDIEISDTESFSNDPCTSVKKLKGNDVRIILGQFDQNMAAKVFCCAYEENMYGSKYQWIIPGWYEPSWWEQVHTEANSSRCLRKNLLAAMEGYIGVDFEPLSSKQIKTISGKTPQQYEREYNNKRSGVGPSKFHGYAYDGIWVIAKTLQRAMETLHASSRHQRIQDFNYTDHTLGRIILNAMNETNFFGVTGQVVFRNGERMGTIKFTQFQDSREVKVGEYNAVADTLEIINDTIRFQGSEPPKDDYKDDDDK",
+      "sequence_sha256": "ab41241e74003618c7b068732d9e045287c185916acfe1a45b5bd9890022d835",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O75899"
+      ]
+    },
+    {
+      "apo": "4F80",
+      "chain": "A",
+      "cluster": "22KK_1",
+      "entity": "4F80_1",
+      "key": "4F80:A",
+      "label_chain": "A",
+      "sequence": "ADLQFSVLGPSGPILAMVGEDADLPCHLFPTMSAETMELKWVSSSLRQVVNVYADGKEVEDRQSAPYRGRTSILRDGITAGKAALRIHNVTASDSGKYLCYFQDGDFYEKALVELKVAALGSDLHVDVKGYKDGGIHLECRSTGWYPQPQIQWSNNKGENIPTVEAPVVADGVGLYAVAASVIMRGSSGEGVSCTIRSSLLGLEKTASISIADPFFRSAQHHHHHH",
+      "sequence_sha256": "15b847d58d247a0c1dfd185b40df2c89e498ac9176bd1fa18bf6d227273e7658",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O00481"
+      ]
+    },
+    {
+      "apo": "4F95",
+      "chain": "A",
+      "cluster": "2CAR_1",
+      "entity": "4F95_1",
+      "key": "4F95:A",
+      "label_chain": "A",
+      "sequence": "GSHMAASLVGKKIVFVTGNAKKLEEVVQILGDKFTCTLVAQKIDLPEYQGEPDEISIQKCQEAVRQVQGPVLVEDTCLCFNALGGLPGPYIKWFLEKLKPEGLHQLLAGFEDKSAYALCTFALSTGDPSQPVRLFRGRTSGRIVAPRGCQDFGWDPCFQPDGYEQTYAEMPKAEKNAVSHRFRALLELQEYFGSLAA",
+      "sequence_sha256": "1518221eb1660eb19fd5fa77e29596feab50a553148cee2ab3d0676126fc3134",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9BY32"
+      ]
+    },
+    {
+      "apo": "4HW4",
+      "chain": "A",
+      "cluster": "1WSX_1",
+      "entity": "4HW4_1",
+      "key": "4HW4:A",
+      "label_chain": "A",
+      "sequence": "GDELYRQSLEIISRYLREQATGAKDTKPMGRSGATSRKALETLRRVGDGVQRNHETAFQGMLRKLDIKNEDDVKSLSRVMIHVFSDGVTNWGRIVTLISFGAFVAKHLKTINQESCIEPLAESITDVLVRTKRDWLVKQRGWDGFVEFFHVEDLEGG",
+      "sequence_sha256": "1e4b36d6bd85b4f33e21ba069cc65a07931632335d6e03319ba7e2400a84d494",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q07820"
+      ]
+    },
+    {
+      "apo": "4IEA",
+      "chain": "A",
+      "cluster": "11SD_1",
+      "entity": "4IEA_1",
+      "key": "4IEA:A",
+      "label_chain": "A",
+      "sequence": "GAMGSMERASLIQKAKLAEQAERYEDMAAFMKGAVEKGEELSCEERNLLSVAYKNVVGGQRAAWRVLSSIEQKSNEEGSEEKGPEVREYREKVETELQGVCDTVLGLLDSHLIKEAGDAESRVFYLKMKGDYYRYLAEVATGDDKKRIIDSARSAYQEAMDISKKEMPPTNPIRLGLALNFSVFHYEIANSPEEAISLAKTTFDEAMADLHTLSEDSYKDSTLIMQLLRDNLTLWT",
+      "sequence_sha256": "3a89cbdf7efa7c3545f3341855f422e079fb649e30d91a044ee539ea17a8b0d8",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P31947"
+      ]
+    },
+    {
+      "apo": "4PW8",
+      "chain": "C",
+      "cluster": "4HKA_1",
+      "entity": "4PW8_1",
+      "key": "4PW8:C",
+      "label_chain": "C",
+      "sequence": "SNAPVEGSEEDKSQTGVNRASKGGLIYGNYLHLEKVLNAQELQSETKGNKIHDEHLFIITHQAYELWFKQILWELDSVREIFQNGHVRDERNMLKVVSRMHRVSVILKLLVQQFSILETMTALDFNDFREYLSPASGFQSLQFRLLENKIGVLQNMRVPYNRRHYRDNFKGEENELLLKSEQEKTLLELVEAWLERTPGLEPHGFNFWGKLEKNITRGLEEEFIRIQAKEESEEKEEQVAEFQKQKEVLLSLFDEKRHEHLLSKGERRLSYRALQGALMIYFYREEPRFQVPFQLLTSLMDIDSLMTKWRYNHVCMVHRMLGSKAGTGGSSGYHYLRSTVSDRYKVFVDLFNLSTYLIPRHWIPKMNPTIHKF",
+      "sequence_sha256": "d8719171a82cccc49986c0955ef8f1a9c4047a1fcb516850256f3a86bddacf58",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P48775"
+      ]
+    },
+    {
+      "apo": "4PYJ",
+      "chain": "A",
+      "cluster": "3A7E_1",
+      "entity": "4PYJ_1",
+      "key": "4PYJ:A",
+      "label_chain": "A",
+      "sequence": "MGDTKEQRILNHVLQHAEPGNAQSVLEAIDTYCEQKEWAMNVGDKKGKIVDAVIQEHQPSVLLELGAYCGYSAVRMARLLSPGARLITIEINPDCAAITQRMVDFAGVKDKVTLVVGASQDIIPQLKKKYDVDTLDMVFLDHWKDRYLPDTLLLEECGLLRKGTVLLADNVICPGAPDFLAHVRGSSCFECTHYQSFLEYREVVDGLEKAIYKGPGSEAGP",
+      "sequence_sha256": "622e00eb9660a40ee94aeb7a918e2be0fa91ac290f029516b9f0569d2b56e2ee",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P21964"
+      ]
+    },
+    {
+      "apo": "4TRL",
+      "chain": "A",
+      "cluster": "1K04_1",
+      "entity": "4TRL_1",
+      "key": "4TRL:A",
+      "label_chain": "A",
+      "sequence": "MGSSHHHHHHSQDPHTYEDPNQAVLKFTTEIHPSCVTRQKVIGAGEFGEVYKGMLKTSSGKKEVPVAIKTLKAGYTEKQRVDFLGEAGIMGQFSHHNIIRLEGVISKYKPMMIITEYMENGALDKFLREKDGEFSVLQLVGMLRGIAAGMKYLANMNYVHRDLAARNILVNSNLVCKVSDFGLSRVLEDDPEATYTTSGGKIPIRWTAPEAISYRKFTSASDVWSFGIVMWEVMTYGERPYWELSNHEVMKAINDGFRLPTPMDCPSAIYQLMMQCWQQERARRPKFADIVSILDKLIR",
+      "sequence_sha256": "c324944a61e70071ccd4b371cee59c42aaebde3f9ebc3a528aa5dc944df7371f",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P29317"
+      ]
+    },
+    {
+      "apo": "4YNO",
+      "chain": "A",
+      "cluster": "3COI_1",
+      "entity": "4YNO_1",
+      "key": "4YNO:A",
+      "label_chain": "A",
+      "sequence": "MGSSHHHHHHSSGLVPRGSMSLIRKKGFYKQDVNKTAWELPKTYVSPTHVGSGAYGSVCSAIDKRSGEKVAIKKLSRPFQSEIFAKRAYRELLLLKHMQHENVIGLLDVFTPASSLRNFYDFYLVMPFMQTDLQKIMGMEFSEEKIQYLVYQMLKGLKYIHSAGVVHRDLKPGNLAVNEDCELKILDFGLARHADAEMTGYVVTRWYRAPEVILSWMHYNQTVDIWSVGCIMAEMLTGKTLFKGKDYLDQLTQILKVTGVPGTEFVQKLNDKAAKSYIQSLPQTPRKDFTQLFPRASPQAADLLEKMLELDVDKRLTAAQALTHPFFEPFRDPEEETEAQQPFDDSLEHEKLTVDEWKQHIYKEIVNFSPI",
+      "sequence_sha256": "cea9b28507ec089d4aea44de26d361bfc392adf2cee14227ba8078181de832a2",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O15264"
+      ]
+    },
+    {
+      "apo": "5A7H",
+      "chain": "A",
+      "cluster": "1C7I_1",
+      "entity": "5A7H_1",
+      "key": "5A7H:A",
+      "label_chain": "A",
+      "sequence": "SPPVVDTVHGKVLGKFVSLEGFAQPVAIFLGIPFAKPPLGPLRFTPPQPAEPWSFVKQATSYPPMCTQDPKAGQLLSELFTNRKENIPLKLSEDCLYLNIYTPADLTKKNRLPVMVWIHGGGLMVGAASTYDGLALAAHENVVVVTIQYRLGIWGFFSTGDEHSRGNWGHLDQVAALRWVQDNIASFGGNPGSVTIFGESAGGESVSVLVLSPLAKNLFHRAISESGVALTSVLVKKGDVKPLAEQIAITAGCKTTTSAVMVHCLRQKTEEELLETTLKMKFLSLDLQGDPRESQPLLGTVIDGMLLLKTPEELQAERNFHTVPYMVGINKQEFGWLIPMLMSYPLSEGQLDQKTAMSLLWKSYPLVCIAKELIPEATEKYLGGTDDTVKKKDLFLDLIADVMFGVPSVIVARNHRDAGAPTYMYEFQYRPSFSSDMKPKTVIGDHGDELFSVFGAPFLKEGASEEEIRLSKMVMKFWANFARNGNPNGEGLPHWPEYNQKEGYLQIGANTQAAQKLKDKEVAFWTNLFAK",
+      "sequence_sha256": "46bb48980a0a219027025d0fb069cb9f0ebbba74f4a87d1c0d3336b2ba465f26",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P23141"
+      ]
+    },
+    {
+      "apo": "5AWX",
+      "chain": "A",
+      "cluster": "3JXF_1",
+      "entity": "5AWX_1",
+      "key": "5AWX:A",
+      "label_chain": "A",
+      "sequence": "GPAIPIKHFPKHVADLHASSGFTEEFEEVQSCTVDLGITADSSNHPDNKHKNRYINIVAYDHSRVKLAQLAEKDGKLTDYINANYVDGYNRPKAYIAAQGPLKSTAEDFWRMIWEHNVEVIVMITNLVEKGRRKCDQYWPADGSEEYGNFLVTQKSVQVLAYYTVRNFTLRNTKIKKGSQKGRPSGRVVTQYHYTQWPDMGVPEYSLPVLTFVRKAAYAKRHAVGPVVVHCSAGVGRTGTYIVLDSMLQQIQHEGTVNIFGFLKHIRSQRNYLVQTEEQYVFIHDTLVEAILSKETEV",
+      "sequence_sha256": "8ee1432a7fe5770a6a0a5d17c753b63946c8a6036866b5f533a49399e59589d6",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P23471"
+      ]
+    },
+    {
+      "apo": "5GNU",
+      "chain": "A",
+      "cluster": "5GNR_1",
+      "entity": "5GNU_1",
+      "key": "5GNU:A",
+      "label_chain": "A",
+      "sequence": "MAEPVSPLKHFVLAKKAITAIFDQLLEFVTEGSHFVEATYKNPELDRIATEDDLVEMQGYKDKLSIIGEVLSRRHMKVAFFGRTSSGKSSVINAMLWDKVLPSGIGHITNCFLSVEGTDGDKAYLMTEGSDEKKSVKTVNQLAHALHMDKDLKAGCLVRVFWPKAKCALLRDDLVLVDSPGTDVTTELDSWIDKFCLDADVFVLVANSESTLMNTEKHFFHKVNERLSKPNIFILNNRWDASASEPEYMEDVRRQHMERCLHFLVEELKVVNALEAQNRIFFVSAKEVLSARKQKAQGMPESGVALAEGFHARLQEFQNFEQIFEECISQSAVKTKFEQHTIRAKQILATVKNIMDSVNLAAEDGSGSGSGGSEIARLPKEIDQLEKIQNNSKLLRNKAVQLENELENFTKQFLPSSNEES",
+      "sequence_sha256": "044a2e034411aef843f89083204638635b7ba7ee2f06c38b695cc77d8883caca",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q8IWA4"
+      ]
+    },
+    {
+      "apo": "5M2I",
+      "chain": "C",
+      "cluster": "1A8M_1",
+      "entity": "5M2I_1",
+      "key": "5M2I:C",
+      "label_chain": "C",
+      "sequence": "VRSSSRTPSDKPVAHVVANPQAEGQLQWLNRRANALLANGVELRDNQLVVPSEGLYLIYSQVLFKGQGCPSTHVLLTHTISRIAVSYQTKVNLLSAIKSPCQRETPEGAEAKPWYEPIYLGGVFQLEKGDRLSAEINRPDYLDFAESGQVYFGIIAL",
+      "sequence_sha256": "788eca607f0924e37a17c50cf53e6f7cd09164eeccf8a2f35e0fd6d904293950",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P01375"
+      ]
+    },
+    {
+      "apo": "5NNF",
+      "chain": "A",
+      "cluster": "1X0J_1",
+      "entity": "5NNF_1",
+      "key": "5NNF:A",
+      "label_chain": "A",
+      "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+      "sequence_sha256": "fbf3f5c695a3b8c47960f7f87595ade0ba42d8f497f2c0c835fe377069f49978",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O60885"
+      ]
+    },
+    {
+      "apo": "5PZR",
+      "chain": "C",
+      "cluster": "1BK4_1",
+      "entity": "5PZR_1",
+      "key": "5PZR:C",
+      "label_chain": "C",
+      "sequence": "MADQAPFDTDVNTLTRFVMEEGRKARGTGELTQLLNSLCTAVKAISSAVRKAGIAHLYGIAGSTNVTGDQVKKLDVLSNDLVMNMLKSSFATCVLVSEEDKHAIIVEPEKRGKYVVCFDPLDGSSNIDCLVSVGTIFGIYRKKSTDEPSEKDALQPGRNLVAAGYALYGSATMLVLAMDCGVNCFMLDPAIGEFILVDKDVKIKKKGKIYSLNEGYAKDFDPAVTEYIQRKKFPPDNSAPYGARYVGSMVADVHRTLVYGGIFLYPANKKSPNGKLRLLYECNPMAYVMEKAGGMATTGKEAVLDVIPTDIHQRAPVILGSPDDVLEFLKVYEKHSAQ",
+      "sequence_sha256": "55d27f7f3c37c1d0eeb65008ef1c73a709f932230bd93b116f1b3091af66cdfe",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P09467"
+      ]
+    },
+    {
+      "apo": "5T44",
+      "chain": "A",
+      "cluster": "5T44_1",
+      "entity": "5T44_1",
+      "key": "5T44:A",
+      "label_chain": "A",
+      "sequence": "GSQPYHGEKGISVPDHGFCQPISIPLCTDIAYNQTILPNLLGHTNQEDAGLEVHQFYPLVKVQCSPELRFFLCSMYAPVCTVLDQAIPPCRSLCERARQGCEALMNKFGFQWPERLRCENFPVHGAGEICVGQNTSDGGNSHHHHHH",
+      "sequence_sha256": "6e0a86087e1fd1f3b426ed76c3dabffb2677f7e2a50026cd8aa6677ed83f9077",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O75084"
+      ]
+    },
+    {
+      "apo": "6CCT",
+      "chain": "A",
+      "cluster": "6CCR_1",
+      "entity": "6CCT_1",
+      "key": "6CCT:A",
+      "label_chain": "A",
+      "sequence": "GSGSKFRGHQKSKGNSYDVEVVLQHVDTGNSYLCGYLKIKGLTEEYPTLTTFFEGEIISKKHPFLTRKWDADEDVDRKHWGKFLAFYQYAKSFNSDDFDYEELKNGDYVFMRWKEQFLVPDHTIKDISGASFAGFYYICFQKSAASIEGYYYHRSSEWYQSLNLTHV",
+      "sequence_sha256": "2c0e2584aae9ff60e48a48ff9b21f3f513b93e4a792718e9fd61f779b7a3cf60",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q8IVV7"
+      ]
+    },
+    {
+      "apo": "6D0C",
+      "chain": "A",
+      "cluster": "1H2K_2",
+      "entity": "6D0C_1",
+      "key": "6D0C:A",
+      "label_chain": "A",
+      "sequence": "GEFKGLDSKTFLSEHSMDMKFTYCDDRITELIGYHPEELLGRSAYEFYHALDSENMTKSHQNLCTKGQVVSGQYRMLAKHGGYVWLETQGTVIYNPRNLQPQCIMCVNYVLSEIEKN",
+      "sequence_sha256": "3b3c2fa7c8c6dcc90b2796ccb482af622e7494e336c30ba2cfa0f1bcb0119d60",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q99814"
+      ]
+    },
+    {
+      "apo": "6DUP",
+      "chain": "B",
+      "cluster": "1BSX_1",
+      "entity": "6DUP_1",
+      "key": "6DUP:B",
+      "label_chain": "B",
+      "sequence": "MKKGHHHHHHGSERTGTQPLGVQGLTEEQRMMIRELMDAQMKTFDTTFSHFKNFRLPGVLSSGCELPESLQAPSREEAAKWSQVRKDLCSLKVSLQLRGEDGSVWNYKPPADSGGKEIFSLLPHMADMSTYMFKGIISFAKVISYFRDLPIEDQISLLKGAAFELCQLRFNTVFNAETGTWECGRLSYCLEDTAGGFQQLLLEPMLKFHYMLKKLQLHEEEYVLMQAISLFSPDRPGVLQHRVVDQLQEQFAITLKSYIECNRPQPAHRFLFLKIMAMLTELRSINAQHTQRLLRIQDIHPFATPLMQELFGITGSGGSGGSSHSSLTERHKILHRLLQEGSPS",
+      "sequence_sha256": "34923ac9d378de4473fd00abb41ac2767a2902d09e45a11a166254d8f338af76",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O75469"
+      ]
+    },
+    {
+      "apo": "6IBD",
+      "chain": "A",
+      "cluster": "2YSX_1",
+      "entity": "6IBD_1",
+      "key": "6IBD:A",
+      "label_chain": "A",
+      "sequence": "SMEQPEPDMITIFIGTWNMGNAPPPKKITSWFLSKGQGKTRDDSADYIPHDIYVIGTQEDPLSEKEWLEILKHSLQEITSVTFKTVAIHTLWNIRIVVLAKPEHENRISHICTDNVKTGIANTLGNKGAVGVSFMFNGTSLGFVNSHLTSGSEKKLRRNQNYMNILRFLALGDKKLSPFNITHRFTHLFWFGDLNYRVDLPTWEAETIIQKIKQQQYADLLSHDQLLTERREQKVFLHFEEEEITFAPTYRFERLTRDKYAYTKQKATGMKYNLPSWCDRVLWKSYPLVHVVCQSYGSTSDIMTSDHSPVFATFEAGVTSQFVSKNGPGTVDSQGQIEFLRCYATLKTKSQTKFYLEFHSSCLESFVKSQEGENEEGSEGELVVKFGETLPKLKPIISDPEYLLDQHILISIKSSDSDESYGEGCIALRLEATETQLPIYTPLTHHGELTGHFQGEIKLQTSQ",
+      "sequence_sha256": "9c3055c8e31f21abdf73caaea8fcb58c638a49a5bd9742c92bf47f822d399d42",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q92835"
+      ]
+    },
+    {
+      "apo": "6K9Y",
+      "chain": "A",
+      "cluster": "4A27_1",
+      "entity": "6K9Y_1",
+      "key": "6K9Y:A",
+      "label_chain": "A",
+      "sequence": "GPHMAAASPPLLRCLVLTGFGGYDKVKLQSRPAAPPAPGPGQLTLRLRACGLNFADLMARQGLYDRLPPLPVTPGMEGAGVVIAVGEGVSDRKAGDRVMVLNRSGMWQEEVTVPSVQTFLIPEAMTFEEAAALLVNYITAYMVLFDFGNLQPGHSVLVHMAAGGVGMAAVQLCRTVENVTVFGTASASKHEALKENGVTHPIDYHTTDYVDEIKKISPKGVDIVMDPLGGSDTAKGYNLLKPMGKVVTYGMANLLTGPKRNLMALARTWWNQFSVTALQLLQANRAVCGFHLGYLDGEVELVSGVVARLLALYNQGHIKPHIDSVWPFEKVADAMKQMQEKKNVGKVLLVPGPEKEN",
+      "sequence_sha256": "3faa7338fcc99294b544930986146078ae27418ddb42b0f68501d73967507ac9",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q99536"
+      ]
+    },
+    {
+      "apo": "6L8B",
+      "chain": "B",
+      "cluster": "1FM6_2",
+      "entity": "6L8B_1",
+      "key": "6L8B:B",
+      "label_chain": "B",
+      "sequence": "AEISSDIDQLNPESADLRALAKHLYDSYIKSFPLTKAKARAILTGKTTDKSPFVIYDMNSLMMGEDKIKFKHITPLQEQSKEVAIRIFQGCQFRSVEAVQEITEYAKSIPGFVNLDLNDQVTLLKYGVHEIIYTMLASLMNKDGVLISEGQGFMTREFLKSLRKPFGDFMEPKFEFAVKFNALELDDSDLAIFIAVIILSGDRPGLLNVKPIEDIQDNLLQALELQLKLNHPESSQLFAKLLQKMTDLRQIVTEHVQLLQVIKKTETDMSLHPLLQEIYKDLY",
+      "sequence_sha256": "6ae37491385baefa3c59ed8a469a931a69cdbf5decdc3c41cedaf158820260fc",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P37231"
+      ]
+    },
+    {
+      "apo": "6PW9",
+      "chain": "A",
+      "cluster": "10GS_1",
+      "entity": "6PW9_1",
+      "key": "6PW9:A",
+      "label_chain": "A",
+      "sequence": "MKGSRIELGDVTPHNIKQLKRLNQVIFPVSYNDKFYKDVLEVGELAKLAYFNDIAVGAVCCRVDHSQNQKRLYIMTLGCLAPYRRLGIGTKMLNHVLNICEKDGTFDNIYLHVQISNESAIDFYRKFGFEIIETKKNYYKRIEPADAHVLQKNLKVPSGQNADVQKTDN",
+      "sequence_sha256": "f906e51f63f89e856347156878cea2a5c557143b35c02b374839bec451877496",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9GZZ1"
+      ]
+    },
+    {
+      "apo": "6QG8",
+      "chain": "A",
+      "cluster": "1G5M_1",
+      "entity": "6QG8_1",
+      "key": "6QG8:A",
+      "label_chain": "A",
+      "sequence": "MSQDNREIVMKYISYKLSQRGYEWDAGDVEENRTEAPEGTESEVVHQTLRQAGDDFSLRYRRDFAEMSSQLHLTPGTAYASFATVVEELFRDGVNWGRIVAFFEFGGVMCVESVNREMSVLVDNIAAWMATYLNDHLHTWIQDNGGWDAFVELYGNNAAAESRKGQERFLEHHHHHH",
+      "sequence_sha256": "e34eb93731af34225c57275de52f0c49a5ea5cca1aaf4fcc42c92219f84f385a",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P10415"
+      ]
+    },
+    {
+      "apo": "6QGS",
+      "chain": "B",
+      "cluster": "1FJ2_1",
+      "entity": "6QGS_1",
+      "key": "6QGS:B",
+      "label_chain": "A",
+      "sequence": "GSRMCGNNMSTPLPAIVPAARKATAAVIFLHGLGDTGHGWAEAFAGIRSSHIKYICPHAPVRPVTLNMNVAMPSWFDIIGLSPDSQEDESGIKQAAENIKALIDQEVKNGIPSNRIILGGFSQGGALSLYTALTTQQKLAGVTALSCWLPLRASFPQGPIGGANRDISILQCHGDCDPLVPLMFGSLTVEKLKTLVNPANVTFKTYEGMMHSSCQQEMMDVKQFIDKLLPPID",
+      "sequence_sha256": "0e9c2011e56961aeb5d4f03d55f27a0968b00a72ca51b7e6280e060c7ee87f50",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O75608"
+      ]
+    },
+    {
+      "apo": "6QNV",
+      "chain": "A",
+      "cluster": "1QR4_1",
+      "entity": "6QNV_1",
+      "key": "6QNV:A",
+      "label_chain": "A",
+      "sequence": "SMPFPKDCSQAMLNGDTTSGLYTIYLNGDKAQALEVFCDMTSDGGGWIVFLRRKNGRENFYQNWKAYAAGFGDRREEFWLGLDNLNKITAQGQYELRVDLRDHGETAFAVYDKFSVGDAKTRYKLKVEGYSGTAGDSMAYHNGRSFSTFDKDTDSAITNCALSYKGAFWYRNCHRVNLMGRYGDNNHSQGVNWFHWKGHEHSIQFAEMKLRPSNFRNLEG",
+      "sequence_sha256": "f892c13395f210c50746090290d16e25287ce05e3d0fdbd6d506be43e69f1b85",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P24821"
+      ]
+    },
+    {
+      "apo": "6TLC",
+      "chain": "A",
+      "cluster": "11JG_1",
+      "entity": "6TLC_1",
+      "key": "6TLC:A",
+      "label_chain": "B",
+      "sequence": "GSGQANHPTAAVVTEKQQMLEQHLQDVRKRVQDLEQKMKVVENLQDDFDFNYKTLKSQGDMQDLNGNNQSVTRQKMQQLEQMLTALDQMRRSIVSELAGLLSAMEYVQKTLTDEELADWKRRQQIACIGGPPNICLDRLENWITSLAESQLQTRQQIKKLEELQQKVSYKGDPIVQHRPMLEERIVELFRNLMKSAFVVERQPCMPMHPDRPLVIKTGVQFTTKVRLLVKFPELNYQLKIKVCIDKDSGDVAALRGSRKFNILGTNTKVMNMEESNNGSLSAEFKHLTLREQRCGNGGRANCDASLIVTEELHLITFETEVYHQGLKIDLETHSLPVVVISNICQMPNAWASILWYNMLTNNPKNVNFFTKPPIGTWDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFCKENMAGKGFSFWVWLDNIIDLVKKYILALWNEGYIMGFISKERERAILSTKPPGTFLLRFSESSKEGGVTFTWVEKDISGKTQIQSVEPYTKQQLNNMSFAEIIMGYKIMDATNILVSPLVYLYPDIPKEEAFGKYCRPESQEHPEADPGSAAPYLKTKFICVTPTTCSNTI",
+      "sequence_sha256": "524a108f69dede917f815fba6a0fef65d8f8895171769a6e96ac2eacd8d057f5",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P40763"
+      ]
+    },
+    {
+      "apo": "6U8Z",
+      "chain": "A",
+      "cluster": "6OHM_1",
+      "entity": "6U8Z_1",
+      "key": "6U8Z:A",
+      "label_chain": "A",
+      "sequence": "HGTNFLKDHRFGSYAAIQENALAKWYVNAKGYFEDVANAMEEANEEIFITDWWLSPEIFLKRPVVEGNRWRLDCILKRKAQQGVRIFIMLYKEVELALGINSEYTKRTLMRLHPNIKVMRHPDHVSSTVYLWAHHEKLVIIDQSVAFVGGIDLAYGRWDDNEHRLTDVGSVFWHGKDYCNFVFKDWVQLDKPFADFIDRYSTPRMPWHDIASAVHGKAARDVARHFIQRWNFTKIMKSKYRSLSYPFLLPKSQTTAHELRYQVPGSVHANVQLLRSAADWSAGIKYHEESIHAAYVHVIENSRHYIYIENQFFISCADDKVVFNKIGDAIAQRILKAHRENQKYRVYVVIPLLPGFEGDISTGGGNALQAIMHFNYRTMCRGENSILGQLKAELGNQWINYISFCGLRTHAELEGNLVTELIYVHSKLLIADDNTVIIGSANINDRSMLGKRDSEMAVIVQDTETVPSVMDGKEYQAGRFARGLRLQCFRVVLGYLDDPSEDIQDPVSDKFFKEVWVSTAARNATIYDKVFRCLPNDEVHNLIQLRDFINKPVLAKEDPIRAEEELKKIRGFLVQFPFYFLSEESLLPSVGTKEAIVPMEVWT",
+      "sequence_sha256": "6e4363ca91a12f22146c4b43e53b9f65286a3084b2e2fdf854198e6d076f8b54",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q13393"
+      ]
+    },
+    {
+      "apo": "6UGH",
+      "chain": "A",
+      "cluster": "3UA3_1",
+      "entity": "6UGH_1",
+      "key": "6UGH:A",
+      "label_chain": "A",
+      "sequence": "MDYKDDDDKGRATMAAMAVGGAGGSRVSSGRDLNCVPEIADTLGAVAKQGFDFLCMPVFHPRFKREFIQEPAKNRPGPQTRSDLLLSGRDWNTLIVGKLSPWIRPDSKVEKIRRNSEAAMLQELNFGAYLGLPAFLLPLNQEDNTNLARVLTNHIHTGHHSSMFWMRVPLVAPEDLRDDIIENAPTTHTEEYSGEEKTWMWWHNFRTLCDYSKRIAVALEIGADLPSNHVIDRWLGEPIKAAILPTSIFLTNKKGFPVLSKMHQRLIFRLLKLEVQFIITGTNHHSEKEFCSYLQYLEYLSQNRPPPNAYELFAKGYEDYLQSPLQPLMDNLESQTYEVFEKDPIKYSQYQQAIYKCLLDRVPEEEKDTNVQVLMVLGAGRGPLVNASLRAAKQADRRIKLYAVEKNPNAVVTLENWQFEEWGSQVTVVSSDMREWVAPEKADIIVSELLGSFADNELSPECLDGAQHFLKDDGVSIPGEYTSFLAPISSSKLYNEVRACREKDRDPEAQFEMPYVVRLHNFHQLSAPQPCFTFSHPNRDPMIDNNRYCTLEFPVEVNTVLHGFAGYFETVLYQDITLSIRPETHSPGMFSWFPILFPIKQPITVREGQTICVRFWRCSNSKKVWYEWAVTAPVCSAIHNPTGRSYTIGL",
+      "sequence_sha256": "ee6235d6d23690d44732db27060c5164c01e83c3cc16a0a80deee1b20a3bfd4d",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O14744"
+      ]
+    },
+    {
+      "apo": "6UUS",
+      "chain": "E",
+      "cluster": "6UUS_7",
+      "entity": "6UUS_7",
+      "key": "6UUS:E",
+      "label_chain": "G",
+      "sequence": "MKTIIALSYIFCLVFADYKDDDDKRAGGCNETGMLERLPLCGKAFADMMGKVDVWKWCNLSEFIVYYESFTNCTEMEANVVGCYWPNPLAQGFITGIHRQFFSNCTVDRVHLEDPPDEVLIPLIVIPVVLTVAMAGLVVWRSKRTDTLL",
+      "sequence_sha256": "3198f347eff0457dd046c967163237fa01f2d2af393208493b9a8be3cd52ba3f",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O60896"
+      ]
+    },
+    {
+      "apo": "6VO7",
+      "chain": "A",
+      "cluster": "1FU5_1",
+      "entity": "6VO7_1",
+      "key": "6VO7:A",
+      "label_chain": "A",
+      "sequence": "NSPHSRAMYVYPPNVESSPELPKHIYNKLDKGQIIVVIWVIVSPNNDKQKYTLKINHDCVPEQVIAEAIRKKTRSMLLSSEQLKLCVLEYQGKYILKVCGCDEYFLEKYPLSQYKYIRSCIMLGRMPNLMLMAKESLYSQLPMD",
+      "sequence_sha256": "8732469869f0dca75fabd8efb0e58ad1650caf56bb2fb49b436672541f1a3659",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P42336"
+      ]
+    },
+    {
+      "apo": "6X3E",
+      "chain": "C",
+      "cluster": "31IC_1",
+      "entity": "6X3E_1",
+      "key": "6X3E:C",
+      "label_chain": "C",
+      "sequence": "GPMGKPARKGCEWKRFLKNNWVLLSTVAAVVLGITTGVLVREHSNLSTLEKFYFAFPGEILMRMLKLIILPLIISSMITGVAALDSNVSGKIGLRAVVYYFCTTLIAVILGIVLVVSIKPGVTQKVGEIARTGSTPEVSTVDAMLDLIRNMFPENLVQACFQQYKTKREEVKPPSDPEMNMTEESFTAVMTTAISKNKTKEYKIVGMYSDGINVLGLIVFCLVFGLVIGKMGEKGQILVDFFNALSDATMKIVQIIMCYMPLGILFLIAGKIIEVEDWEIFRKLGLYMATVLTGLAIHSIVILPLIYFIVVRKNPFRFAMGMAQALLTALMISSSSATLPVTFRCAEENNQVDKRITRFVLPVGATINMDGTALYEAVAAVFIAQLNDLDLGIGQIITISITATSASIGAAGVPQAGLVTMVIVLSAVGLPAEDVTLIIAVDWLLDRFRTMVNVLGDAFGTGIVEKLSKKELEQMDVSSEVNIVNPFALESTILDNEDSDTKKSYVNGGFAVDKSDTISFTQTSQF",
+      "sequence_sha256": "3ae91b99c9485295e9c4159bd02a381d57bea7b2a7c5abb914d636ff9c827cbf",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P43005"
+      ]
+    },
+    {
+      "apo": "6XXR",
+      "chain": "A",
+      "cluster": "1EVH_1",
+      "entity": "6XXR_1",
+      "key": "6XXR:A",
+      "label_chain": "A",
+      "sequence": "GSMSEQSICQARAAVMVYDDANKKWVPAGGSTGFSRVHIYHHTGNNTFRVVGRKIQDHQVVINCAIPKGLKYNQATQTFHQWRDARQVYGLNFGSKEDANVFASAMMHALEVL",
+      "sequence_sha256": "0589b879c7942719fb85c98ef71f803f20d3ada41a80e84978b873950b8c1bdb",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q8N8S7"
+      ]
+    },
+    {
+      "apo": "6Y23",
+      "chain": "B",
+      "cluster": "2WUH_1",
+      "entity": "6Y23_1",
+      "key": "6Y23:B",
+      "label_chain": "B",
+      "sequence": "GPVPHFAEADIVTLQGVTGGNTFAVPALPPGAVGDGPPRVDFPRSRLRFKEKLGEGQFGEVHLCEVDSPQDLVSLDFPLNVRKGHPLLVAVKILRPDATKNARNDFLKEVKIMSRLKDPNIIRLLGVCVQDDPLCMITDYMENGDLNQFLSAHQLEDKAAEGAPGDGQAAQGPTISYPMLLHVAAQIASGMRYLATLNFVHRDLATRNCLVGENFTIKIADFGMSRNLYAGDYYRVQGRAVLPIRWMAWECILMGKFTTASDVWAFGVTLWEVLMLCRAQPFGQLTDEQVIENAGEFFRDQGRQVYLSRPPACPQGLYELMLRCWSRESEQRPPFSQLHRFLAEDALNTV",
+      "sequence_sha256": "de615ed06fa833b44ab0f170f4756641ad4de4d3a273583b913c959588229e9f",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q08345"
+      ]
+    },
+    {
+      "apo": "7CR0",
+      "chain": "A",
+      "cluster": "1A68_1",
+      "entity": "7CR0_1",
+      "key": "7CR0:A",
+      "label_chain": "A",
+      "sequence": "MAGKPPKRNAFYRKLQNFLYNVLERPRGWAFIYHAYVFLLVFSCLVLSVFSTIKEYEKSSEGALYILEIVTIVVFGVEYFVRIWAAGCCCRYRGWRGRLKFARKPFCVIDIMVLIASIAVLAAGSQGNVFATSALRSLRFLQILRMIRMDRRGGTWKLLGSVVYAHSKELVTAWYIGFLCLILASFLVYLAEKGENDHFDTYADALWWGLITLTTIGYGDKYPQTWNGRLLAATFTLIGVSFFALPAGILGSGFALKVQEQHRQKHFEKRRNPAAGLIQSAWRFYATNLSRTDLHSTWQYYERTVTVPMYSSQTQTYGASRLIPPLNQLELLRNLKSKSGLAFRKDPPPEPSPSKGSPCRGPLCGCCPGRSSQKVSLKDRVFSSPRGVAAKGKGSPQAQTVRRSPSADQSLEDSPSKVPKSWSFGDRSRARQAFRIKGAASRQNSEEASLPGEDIVDDKSCPCEFVTEDLTPGLKVSIRAVCVMRFLVSKRKFKESLRPYDVMDVIEQYSAGHLDMLSRIKSLQSRVDQIVGRGPAITDKDRTKGPAEAELPEDPSMMGRLGKVEKQVLSMEKKLDFLVNIYMQRMGIPPTETEAYFGAKEPEPAPPYHSPEDSREHVDRHGCIVKIVRSSSSTGQKNFSVEGGSSGGWSHPQFEK",
+      "sequence_sha256": "5608085d2a410eb9f3706396a524dfb91c41c958a7147deeb5f0c44307508d5d",
+      "source": "d3pm",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "O43526"
+      ]
+    },
+    {
+      "apo": "7FYA",
+      "chain": "A",
+      "cluster": "1EAL_1",
+      "entity": "7FYA_1",
+      "key": "7FYA:A",
+      "label_chain": "A",
+      "sequence": "GSHMSFSGKYQLQSQENFEAFMKAIGLPEELIQKGKDIKGVSEIVQNGKHFKFTITAGSKVIQNEFTVGEECELETMTGEKVKTVVQLEGDNKLVTTFKNIKSVTELNGDIITNTMTLGDIVFKRISKRI",
+      "sequence_sha256": "2fc76506bf2706c4caca0307e07c91828b38c948fcbdcf52d2234bf786e74902",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P07148"
+      ]
+    },
+    {
+      "apo": "7QFT",
+      "chain": "A",
+      "cluster": "1AO5_1",
+      "entity": "7QFT_1",
+      "key": "7QFT:A",
+      "label_chain": "A",
+      "sequence": "LVHGGPCDKTSHPYQAALYTSGHLLCGGVLIHPLWVLTAAHCKKPNLQVFLGKHNLGQQESSQEQSSVVRAVIHPDYDAASHDQDIMLLRLARPAKLSELIQPLPLERDCSAQTTSCHILGWGKTADGDFPDTIQCAYIHLVSREECEHAYPGQITQNMLCAGDEKYGKDSCQGDSGGPLVCGDHLRGLVSWGNIPCGSKEKPGVYTNVCRYTNWIQKTIQAK",
+      "sequence_sha256": "e970c09d175190a5df0d30ad48470b43b6e21448c5959d4517d84ce05dc632df",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q92876"
+      ]
+    },
+    {
+      "apo": "8HMX",
+      "chain": "A",
+      "cluster": "10TC_1",
+      "entity": "8HMX_1",
+      "key": "8HMX:A",
+      "label_chain": "A",
+      "sequence": "VKPNYALKFTLAGHTKAVSSVKFSPNGEWLASSSADKLIKIWGAYDGKFEKTISGHKLGISDVAWSSDSNLLVSASDDKTLKIWDVSSGKCLKTLKGHSNYVFCCNFNPQSNLIVSGSFDESVRIWDVKTGKCLKTLPAHSDPVSAVHFNRDGSLIVSSSYDGLCRIWDTASGQCLKTLIDDDNPPVSFVKFSPNGKYILAATLDNTLKLWDYSKGKCLKTYTGHKNEKYCIFANFSVTGGKWIVSGSEDNLVYIWNLQTKEIVQKLQGHTDVVISTACHPTENIIASAALENDKTIKLWKSDC",
+      "sequence_sha256": "4c5802bc11cc5b7f44d46300892a69aab5ae957cde8e1acb6ac683003f05de91",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P61964"
+      ]
+    },
+    {
+      "apo": "8PI4",
+      "chain": "A",
+      "cluster": "1A7F_1",
+      "entity": "8PI4_1",
+      "key": "8PI4:A",
+      "label_chain": "A",
+      "sequence": "FVNQHLCGSHLVEALYLVCGERGFFYTPKAMKGIVEQCCTSICSLYQLENYCN",
+      "sequence_sha256": "f1a76b189c1291b4fd316be155e4017010ce1296ebf6cfec682ce6ee6cd60e14",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P01308"
+      ]
+    },
+    {
+      "apo": "8PQK",
+      "chain": "A",
+      "cluster": "11UE_1",
+      "entity": "8PQK_1",
+      "key": "8PQK:A",
+      "label_chain": "A",
+      "sequence": "KQKPRYEIRWRVIESISPDGHEYIYVDPMQLPYDSRWEFPRDGLVLGRVLGSGAFGKVVEGTAYGLSRSQPVMKVAVKMLKPTARSSEKQALMSELKIMTHLGPHLNIVNLLGACTKSGPIYIIIEYCFYGDLVNYLHKNRDSFLSHKKKSMLDSEVKNLLSDDNSEGLTLLDLLSFTYQVARGMEFLASKNCVHRDLAARNVLLAQGKIVKICDFGLARDIMHDSNYVSKGSTFLPVKWMAPESIFDNLYTTLSDVWSYGILLWEIFSLGGTPYPGMMVDSTFYNKIKSGYRMAKPDHATSEVYEIMVKCWNSEPEKRPSFYHLSEIVENLLPGQYKKSYEKIHLDFLKSD",
+      "sequence_sha256": "5964d558838e389ea146c5cf94e6b4b59d743656d364eba84b01f570aecc2d81",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P16234"
+      ]
+    },
+    {
+      "apo": "8QR1",
+      "chain": "I",
+      "cluster": "29JR_1",
+      "entity": "8QR1_7",
+      "key": "8QR1:I",
+      "label_chain": "J",
+      "sequence": "MKIEEVKSTTKTQRIASHSHVKGLGLDESGLAKQAASGLVGQENAREACGVIVELIKSKKMAGRAVLLAGPPGTGKTALALAIAQELGSKVPFCPMVGSEVYSTEIKKTEVLMENFRRAIGLRIKETKEVYEGEVTELTPCETENPMGGYGKTISHVIIGLKTAKGTKQLKLDPSIFESLQKERVEAGDVIYIEANSGAVKRQGRCDTYATEFDLEAEEYVPLPKGDVHKKKEIIQDVTLHDLDVANARPQGGQDILSMMGQLMKPKKTEITDKLRGEINKVVNKYIDQGIAELVPGVLFVDEVHMLDIECFTYLHRALESSIAPIVIFASNRGNCVIRGTEDITSPHGIPLDLLDRVMIIRTMLYTPQEMKQIIKIRAQTEGINISEEALNHLGEIGTKTTLRYSVQLLTPANLLAKINGKDSIEKEHVEEISELFYDAKSSAKILADQQDKYMK",
+      "sequence_sha256": "081c4d17fb8ac34f1390d9083195ce614a70747707cdff2588334a50d8c85144",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9Y265"
+      ]
+    },
+    {
+      "apo": "8RO8",
+      "chain": "A",
+      "cluster": "2WD5_1",
+      "entity": "8RO8_1",
+      "key": "8RO8:A",
+      "label_chain": "A",
+      "sequence": "MGFLKLIEIENFKSYKGRQIIGPFQRFTAIIGPNGSGKSNLMDAISFVLGEKTSNLRVKTLRDLIHGAPVGKPAANRAFVSMVYSEEGAEDRTFARVIVGGSSEYKINNKVVQLHEYSEELEKLGILIKARNFLVFQGAVESIAMKNPKERTALFEEISRSGELAQEYDKRKKEMVKAEEDTQFNYHRKKNIAAERKEAKESSKHPTSLVPRGSDAQAEEEIKQEMNTLQQKLNEQQSVLQRIAAPNMKAMEKLESVRDKFQETSDEFEAARKRAKKAKQAFEQIKKERFDRFNACFESVATNIDEIYKALSRNSSAQAFLGPENPEEPYLDGINYNCVAPGKRFRPMDNLSGGEKTVAALALLFAIHSYKPAPFFVLDQIDAALDNTNIGKVANYIKEQSTCNFQAIVISLKEEFYTKAESLIGVYPEQGDCVISKVLTFDLTKYPDANPNPNEQ",
+      "sequence_sha256": "2983313966f545306d9fecb5057e537b03b978329a74f4040c9327d97387909b",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q14683"
+      ]
+    },
+    {
+      "apo": "9B05",
+      "chain": "A",
+      "cluster": "1BG0_1",
+      "entity": "9B05_1",
+      "key": "9B05:A",
+      "label_chain": "A",
+      "sequence": "MGSSHHHHHHSSGLVPRGSHMENLYFQGAASERRRLYPPSAEYPDLRKHNNCMASHLTPAVYARLCDKTTPTGWTLDQCIQTGVDNPGHPFIKTVGMVAGDEETYEVFADLFDPVIQERHNGYDPRTMKHTTDLDASKIRSGYFDERYVLSSRVRTGRSIRGLSLPPACTRAERREVERVVVDALSGLKGDLAGRYYRLSEMTEAEQQQLIDDHFLFDKPVSPLLTAAGMARDWPDARGIWHNNEKSFLIWVNEEDHTRVISMEKGGNMKRVFERFCRGLKEVERLIQERGWEFMWNERLGYILTCPSNLGTGLRAGVHIKLPLLSKDSRFPKILENLRLQKRGTGGVDTAATGGVFDISNLDRLGKSEVELVQLVIDGVNYLIDCERRLERGQDIRIPTPVIHTKHGSSDYKDDDDK",
+      "sequence_sha256": "9a81596878a2a07db35af604bcda5ad2a4ba354092fec553f684fc4ef08372e1",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P12532"
+      ]
+    },
+    {
+      "apo": "9C54",
+      "chain": "A",
+      "cluster": "1L8K_1",
+      "entity": "9C54_1",
+      "key": "9C54:A",
+      "label_chain": "A",
+      "sequence": "GMPTTIEREFEELDTQRRWQPLYLEIRNESHDYPHRVAKFPENRNRNRYRDVSPYDHSRVKLQNAENDYINASLVDIEEAQRSYILTQGPLPNTCCHFWLMVWQQKTKAVVMLNRIVEKESVKCAQYWPTDDQEMLFKETGFSVKLLSEDVKSYYTVHLLQLENINSGETRTISHFHYTTWPDFGVPESPASFLNFLFKVRESGSLNPDHGPAVIHCSAGIGRSGTFSLVDTCLVLMEKGDDINIKQVLLNMRKYRMGLIQTPDQLRFSYMAIIEGAKCIKGDSSIQKRWKELSKEDLSPAFDHSPNKIMTEKYN",
+      "sequence_sha256": "1159519fb0dff4812a9d8f05a7611e9c7cb221b5da6f895d2419bfec664aed62",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P17706"
+      ]
+    },
+    {
+      "apo": "9EUU",
+      "chain": "A",
+      "cluster": "10XU_1",
+      "entity": "9EUU_1",
+      "key": "9EUU:A",
+      "label_chain": "C",
+      "sequence": "MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA",
+      "sequence_sha256": "9a06387610edd099466d614941c42a433f444feb6a8f25375bb0b6ad8ec9c6f4",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P37840"
+      ]
+    },
+    {
+      "apo": "9IMW",
+      "chain": "A",
+      "cluster": "13DW_1",
+      "entity": "9IMW_1",
+      "key": "9IMW:A",
+      "label_chain": "A",
+      "sequence": "DQPMEEEEVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYESLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEKERDKEVSDDEAE",
+      "sequence_sha256": "8877a90953adda17977771e3a7b635edf36517a4bfa61dcaaa4645d4092cb950",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P07900"
+      ]
+    },
+    {
+      "apo": "9IWJ",
+      "chain": "A",
+      "cluster": "1FM6_2",
+      "entity": "9IWJ_1",
+      "key": "9IWJ:A",
+      "label_chain": "A",
+      "sequence": "GSHMTADLKSLAKRIYEAYLKNFNMNKVKARVILSGKASNNPPFVIHDMETLCMAEKTLVAKLVANGIQNKEAEVRIFHCCQCTSVETVTELTEFAKAIPGFANLDLNDQVTLLKYGVYEAIFAMLSSVMNKDGMLVAYGNGFITREFLKSLRKPFCDIMEPKFDFAMKFNALELDDSDISLFVAAIICCGDRPGLLNVGHIEKMQEGIVHVLRLHLQSNHPDDIFLFPKLLQKMADLRQLVTEHAQLVQIIKKTESDAALHPLLQEIYRDMY",
+      "sequence_sha256": "92087d2435e9ebbd3fcb6bc2377eaa52c2281a3887c3c573777e6dac017b242a",
+      "source": "cryptobank",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q07869"
+      ]
+    }
+  ],
+  "inputs": {
+    "cryptobank_sha256": "9e9b5a348911876747bdcb78fc050412001ab110e0c56400b544a321356da5f7",
+    "d3pm_sha256": "5d29522a35ef4947fef54c09ba2011b5344d43b315964aabbc146b0daa74bf72",
+    "human_uniprot_lookup_sha256": "d4bbe55baf59df9df3d27730a5c2ff03bc80bce67954d0794adf0ed18e1b52be"
+  },
+  "scope_pairs": {
+    "cryptobank": {
+      "offered": 651,
+      "resolved": 632,
+      "selected": 47
+    },
+    "d3pm": {
+      "offered": 221,
+      "resolved": 49,
+      "selected": 42
+    }
+  },
+  "source_pairs": {
+    "1A3S:A": {
+      "accession": "P63279",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5F6U",
+        "chain": "A",
+        "cluster": "1A3S_1",
+        "entity": "5F6U_1",
+        "key": "5F6U:A",
+        "label_chain": "A",
+        "sequence": "SGIALSRLAQERKAWRKDHPFGFVAVPTKNPDGTMNLMNWECAIPGAAGTPWAGGLFKLRMLFKDDYPSSPPKCKFEPPLFHPNVYPSGTVCLSILEEDKDWRPAITIKQILLGIQELLNEPNIQDPAQAEAYTIYCQNRVEYEKRVRAQAKKFAPS",
+        "sequence_sha256": "dbb121c7884fdb03d309e909f083defb97be06d2c97a138a95c87465cdff8df2",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P63279"
+        ]
+      },
+      "holo_pdb": "5F6U",
+      "ligand": "5VK",
+      "pdb": "1A3S",
+      "source": "d3pm",
+      "source_ordinal": 459,
+      "source_score": 1.29,
+      "volume_apo": 39.0,
+      "volume_holo": 133.0
+    },
+    "1A7X:A": {
+      "accession": "P62942",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1FAP",
+        "chain": "A",
+        "cluster": "1A7X_1",
+        "entity": "1FAP_1",
+        "key": "1FAP:A",
+        "label_chain": "A",
+        "sequence": "GVQVETISPGDGRTFPKRGQTCVVHYTGMLEDGKKFDSSRDRNKPFKFMLGKQEVIRGWEEGVAQMSVGQRAKLTISPDYAYGATGHPGIIPPHATLVFDVELLKLE",
+        "sequence_sha256": "de9f93373c7a22b99699ccaa54e0525a0a5f2bfcc7f774f55377740fa14b3a3a",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P62942"
+        ]
+      },
+      "holo_pdb": "1FAP",
+      "ligand": "RAP",
+      "pdb": "1A7X",
+      "source": "d3pm",
+      "source_ordinal": 457,
+      "source_score": 1.44,
+      "volume_apo": 255.0,
+      "volume_holo": 329.0
+    },
+    "1AUC:A": {
+      "accession": "P10599",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5DQY",
+        "chain": "A",
+        "cluster": "1AIU_1",
+        "entity": "5DQY_1",
+        "key": "5DQY:A",
+        "label_chain": "A",
+        "sequence": "MVKQIESKTAFQEALDAAGDKLVVVDFSATWCGPCKMIKPFFHSLSEKYSNVIFLEVDVDDCQDVASECEVKCMPTFQFFKKGQKVGEFSGANKEKLEATINELV",
+        "sequence_sha256": "b4e779decb4a567276d8385aefc4b0b7d43c5f6973b9f554511e6ca472f4fbc0",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P10599"
+        ]
+      },
+      "holo_pdb": "5DQY",
+      "ligand": "BEZ",
+      "ligand_author_id": 401,
+      "pdb": "1AUC",
+      "source": "cryptobank",
+      "source_ordinal": 5241967,
+      "source_score": 1.0
+    },
+    "1CZV:A": {
+      "accession": "P12259",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1CZS",
+        "chain": "A",
+        "cluster": "1CZS_1",
+        "entity": "1CZS_1",
+        "key": "1CZS:A",
+        "label_chain": "A",
+        "sequence": "GCSTPLGMENGKIENKQITASSFKKSWWGDYWEPFRARLNAQGRVNAWQAKANNNKQWLEIDLLKIKKITAIITQGCKSLSSEMYVKSYTIHYSEQGVEWKPYRLKSSMVDKIFEGNTNTKGHVKNFFNPPIISRFIRVIPKTWNQSITLRLELFGCDIY",
+        "sequence_sha256": "d1d1cea2b8f2f9806757b09463c36da3794f2e2ebb601d40e1efa8d29384c251",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P12259"
+        ]
+      },
+      "holo_pdb": "1CZS",
+      "ligand": "PHG",
+      "ligand_author_id": 296,
+      "pdb": "1CZV",
+      "source": "cryptobank",
+      "source_ordinal": 5946620,
+      "source_score": 0.69
+    },
+    "1EMH:A": {
+      "accession": "P13051",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "3FCK",
+        "chain": "B",
+        "cluster": "1AKZ_1",
+        "entity": "3FCK_1",
+        "key": "3FCK:B",
+        "label_chain": "A",
+        "sequence": "MEFFGESWKKHLSGEFGKPYFIKLMGFVAEERKHYTVYPPPHQVFTWTQMCDIKDVKVVILGQDPYHGPNQAHGLCFSVQRPVPPPPSLENIYKELSTDIEDFVHPGHGDLSGWAKQGVLLLNAVLTVRAHQANSHKERGWEQFTDAVVSWLNQNSNGLVFLLWGSYAQKKGSAIDRKRHHVLQTAHPSPLSVYRGFFGCRHFSKTNELLQKSGKKPIDWKEL",
+        "sequence_sha256": "f9841119326fdefbdc84a9466d6e8b84ad4500f708915aec0eb2ec0e64a338be",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P13051"
+        ]
+      },
+      "holo_pdb": "3FCK",
+      "ligand": "FCK",
+      "ligand_author_id": 1,
+      "pdb": "1EMH",
+      "source": "cryptobank",
+      "source_ordinal": 5531607,
+      "source_score": 0.67
+    },
+    "1FGK:A": {
+      "accession": "P11362",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4RWJ",
+        "chain": "A",
+        "cluster": "10OO_1",
+        "entity": "4RWJ_1",
+        "key": "4RWJ:A",
+        "label_chain": "A",
+        "sequence": "MGHHHHHHMAGVSEYELPEDPRWELPRDRLVLGKPLGEGAFGQVVLAEAIGLDKDKPNRVTKVAVKMLKSDATEKDLSDLISEMEMMKMIGKHKNIINLLGACTQDGPLYVIVEYASKGNLREYLQARRPPGLEYSYNPSHNPEEQLSSKDLVSCAYQVARGMEYLASKKCIHRDLAARNVLVTEDNVMKIADFGLARDIHHIDYYKKTTNGRLPVKWMAPEALFDRIYTHQSDVWSFGVLLWEIFTLGGSPYPGVPVEELFKLLKEGHRMDKPSNCTNELYMMMRDCWHAVPSQRPTFKQLVEDLDRIVALTSNQE",
+        "sequence_sha256": "d6232882c41b4eb3b57300ae9978df0ced5a8014cce9631f67772f404e2e1695",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P11362"
+        ]
+      },
+      "holo_pdb": "4RWJ",
+      "ligand": "66T",
+      "pdb": "1FGK",
+      "source": "d3pm",
+      "source_ordinal": 283,
+      "source_score": 1.93,
+      "volume_apo": 432.0,
+      "volume_holo": 590.0
+    },
+    "1GAG:A": {
+      "accession": "P06213",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "3ETA",
+        "chain": "A",
+        "cluster": "1GAG_1",
+        "entity": "3ETA_1",
+        "key": "3ETA:A",
+        "label_chain": "A",
+        "sequence": "MKKGHHHHHHGEVSREKITLLRELGQGSFGMVYEGNARDIIKGEAETRVAVKTVNESASLRERIEFLNEASVMKGFTCHHVVRLLGVVSKGQPTLVVMELMAHGDLKSYLRSLRPEAENNPGRPPPTLQEMIQMAAEIADGMAYLNAKKFVHRDLAARNCMVAHDFTVKIGDFGMTRDIYETDYYRKGGKGLLPVRWMAPESLKDGVFTTSSDMWSFGVVLWEITSLAEQPYQGLSNEQVLKFVMDGGYLDQPDNCPERVTDLMRMCWQFNPKMRPTFLEIVNLLKDDLHPSFPEVSFFHSEENKAPESEELEMEFE",
+        "sequence_sha256": "92b1eb9d12f4004eff20e74f06439f328a5fee46801db3c9e4f5b01e310e63ed",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P06213"
+        ]
+      },
+      "holo_pdb": "3ETA",
+      "ligand": "351",
+      "pdb": "1GAG",
+      "source": "d3pm",
+      "source_ordinal": 240,
+      "source_score": 4.41,
+      "volume_apo": 404.0,
+      "volume_holo": 799.0
+    },
+    "1GSD:A": {
+      "accession": "P08263",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6ATQ",
+        "chain": "A",
+        "cluster": "10GS_1",
+        "entity": "6ATQ_1",
+        "key": "6ATQ:A",
+        "label_chain": "A",
+        "sequence": "AEKPKLHYFNARGRMESTRWLLAAAGVEFEEKFIKSAEDLDKLRNDGYLMFQQVPMVEIDGMKLVQTRAILNYIASKYNLYGKDIKERALIDMYIEGIADLGEMILLLPVCPPEEKDAKLALIKEKIKNRYFPAFEKVLKSHGQDYLVGNKLSRADIHLVELLYYVEELDSSLISSFPLLKALKTRISNLPTVKKFLQPGSPRKPPMDEKSLEEARKIFRF",
+        "sequence_sha256": "ed45f8e00de9ddd50dea9e5300b31d1fb185a23f5e2fc47120a0db01d33c0043",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P08263"
+        ]
+      },
+      "holo_pdb": "6ATQ",
+      "ligand": "MPD",
+      "ligand_author_id": 304,
+      "pdb": "1GSD",
+      "source": "cryptobank",
+      "source_ordinal": 5239099,
+      "source_score": 0.66
+    },
+    "1GZK:A": {
+      "accession": "P31751",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2XH5",
+        "chain": "A",
+        "cluster": "1GZK_1",
+        "entity": "2XH5_1",
+        "key": "2XH5:A",
+        "label_chain": "A",
+        "sequence": "GAMDPKVTMNDFDYLKLLGKGTFGKVILVREKATGRYYAMKILRKEVIIAKDEVAHTVTESRVLQNTRHPFLTALKYAFQTHDRLCFVMEYANGGELFFHLSRERVFTEERARFYGAEIVSALEYLHSRDVVYRDIKLENLMLDKDGHIKITDFGLCKEGISDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHERLFELILMEEIRFPRTLSPEAKSLLAGLLKKDPKQRLGGGPSDAKEVMEHRFFLSINWQDVVQKKLLPPFKPQVTSEVDTRYFDDEFTAQSITITPPDRYDSLGLLELDQREEQEMFEDFDYIADW",
+        "sequence_sha256": "7e472945bcab89367f5bb32d052bfe02ecb214b7084b66fbf03bafc2d6520e2c",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P31751"
+        ]
+      },
+      "holo_pdb": "2XH5",
+      "ligand": "X37",
+      "pdb": "1GZK",
+      "source": "d3pm",
+      "source_ordinal": 379,
+      "source_score": 4.45,
+      "volume_apo": 556.0,
+      "volume_holo": 730.0
+    },
+    "1HCL:A": {
+      "accession": "P24941",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5FP6",
+        "chain": "A",
+        "cluster": "11GV_1",
+        "entity": "5FP6_1",
+        "key": "5FP6:A",
+        "label_chain": "A",
+        "sequence": "MENFQKVEKIGEGTYGVVYKARNKLTGEVVALKKIRLDTETEGVPSTAIREISLLKELNHPNIVKLLDVIHTENKLYLVFEFLHQDLKKFMDASALTGIPLPLIKSYLFQLLQGLAFCHSHRVLHRDLKPQNLLINTEGAIKLADFGLARAFGVPVRTYTHEVVTLWYRAPEILLGCKYYSTAVDIWSLGCIFAEMVTRRALFPGDSEIDQLFRIFRTLGTPDEVVWPGVTSMPDYKPSFPKWARQDFSKVVPPLDEDGRSLLSQMLHYDPNKRISAKAALAHPFFQDVTKPVPHLRL",
+        "sequence_sha256": "fe22d91e18cd544a85d7c768cd864172200252df906b774d890dc103224f7c8d",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P24941"
+        ]
+      },
+      "holo_pdb": "5FP6",
+      "ligand": "MFZ",
+      "ligand_author_id": 1296,
+      "pdb": "1HCL",
+      "source": "cryptobank",
+      "source_ordinal": 2922567,
+      "source_score": 1.0
+    },
+    "1JUO:B": {
+      "accession": "P30626",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4USL",
+        "chain": "A",
+        "cluster": "1GJY_1",
+        "entity": "4USL_1",
+        "key": "4USL:A",
+        "label_chain": "A",
+        "sequence": "MAYPGHPGAGGGYYPGGYGGAPGGPAFPGQTQDPLYGYFAAVAGQDGQIDADELQRCLTQSGIAGGYKPFNLETCRLMVSMLDRDMSGTMGFNEFKELWAVLNGWRQHFISFDTDRSGTVDPQELQKALTTMGFRLSPQAVNSIAKRYSTNGKITFDDYIACCVKLRALTDSFRRRDTAQQGVVNFPYDDFIQCVMSV",
+        "sequence_sha256": "d76b80b9079dc87b6ce60f39963c47a8cf81fbadd6fd116e4681c7d702fed724",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P30626"
+        ]
+      },
+      "holo_pdb": "4USL",
+      "ligand": "PEG",
+      "ligand_author_id": 1204,
+      "pdb": "1JUO",
+      "source": "cryptobank",
+      "source_ordinal": 5711261,
+      "source_score": 0.67
+    },
+    "1KTZ:A": {
+      "accession": "P10600",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1TGJ",
+        "chain": "A",
+        "cluster": "13FJ_1",
+        "entity": "1TGJ_1",
+        "key": "1TGJ:A",
+        "label_chain": "A",
+        "sequence": "ALDTNYCFRNLEENCCVRPLYIDFRQDLGWKWVHEPKGYYANFCSGPCPYLRSADTTHSTVLGLYNTLNPEASASPCCVPQDLEPLTILYYVGRTPKVEQLSNMVVKSCKCS",
+        "sequence_sha256": "db60755ed213663a74cfe742239ef4763fb5669826df82525788688f688b939b",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P10600"
+        ]
+      },
+      "holo_pdb": "1TGJ",
+      "ligand": "DIO",
+      "ligand_author_id": 113,
+      "pdb": "1KTZ",
+      "source": "cryptobank",
+      "source_ordinal": 5745977,
+      "source_score": 0.67
+    },
+    "1LZ4:A": {
+      "accession": "P61626",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "207L",
+        "chain": "A",
+        "cluster": "12GC_1",
+        "entity": "207L_1",
+        "key": "207L:A",
+        "label_chain": "A",
+        "sequence": "KVFERCELARTLKRLGMDGYRGISLANWMCLAKWESGYNTRATNYNAGDRSTDYGIFQINSRYWCNDGKTPGAVNAAHLSCSALLQDNIADAVACAKRVVRDPQGIRAWVAWRNRCQNRDVRQYVQGCGV",
+        "sequence_sha256": "0b1f7f2773d6dc1237cb74607886328448248ab5b872be1fb78d21627e3124b6",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P61626"
+        ]
+      },
+      "holo_pdb": "207L",
+      "ligand": "SC2",
+      "ligand_author_id": 200,
+      "pdb": "1LZ4",
+      "source": "cryptobank",
+      "source_ordinal": 3951149,
+      "source_score": 1.0
+    },
+    "1POD:A": {
+      "accession": "P14555",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1AYP",
+        "chain": "A",
+        "cluster": "1A2A_1",
+        "entity": "1AYP_1",
+        "key": "1AYP:A",
+        "label_chain": "A",
+        "sequence": "NLVNFHRMIKLTTGKEAALSYGFYGCHCGVGGRGSPKDATDRCCVTHDCCYKRLEKRGCGTKFLSYKFSNSGSRITCAKQDSCRSQLCECDKAAATCFARNKTTYNKKYQYYSNKHCRGSTPRC",
+        "sequence_sha256": "0e2674b0c05c246afdf1a002c337163688b5518f26c58e52151e89cc935522da",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P14555"
+        ]
+      },
+      "holo_pdb": "1AYP",
+      "ligand": "INB",
+      "pdb": "1POD",
+      "source": "d3pm",
+      "source_ordinal": 297,
+      "source_score": 1.25,
+      "volume_apo": 460.0,
+      "volume_holo": 624.0
+    },
+    "1T8P:B": {
+      "accession": "P07738",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2H52",
+        "chain": "A",
+        "cluster": "1BQ3_1",
+        "entity": "2H52_1",
+        "key": "2H52:A",
+        "label_chain": "A",
+        "sequence": "MSKYKLIMLRHGEGAWNKENRFCSWVDQKLNSEGMEEARNCGKQLKALNFEFDLVFTSVLNRSIHTAWLILEELGQEWVPVESSWRLNERHYGALIGLNREQMALNHGEEQVRLWRRSYNVTPPPIEESHPYYQEIYNDRRYKVCDVPLDQLPRSESLKDVLERLLPYWNERIAPEVLRGKTILISAHGNSSRALLKHLEGISDEDIINITLPTGVPILLELDENLRAVGPHQFLGDQEAIQAAIKKVEDQGKVKQAKKLEHHHHHH",
+        "sequence_sha256": "7d2c115f65516f7db810d79541e96ef7df2fbe6b5216a3bf5fb380dba41df99e",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P07738"
+        ]
+      },
+      "holo_pdb": "2H52",
+      "ligand": "HAI",
+      "ligand_author_id": 2000,
+      "pdb": "1T8P",
+      "source": "cryptobank",
+      "source_ordinal": 5645229,
+      "source_score": 0.74
+    },
+    "1TAZ:A": {
+      "accession": "Q01064",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5UP0",
+        "chain": "A",
+        "cluster": "1TAZ_1",
+        "entity": "5UP0_1",
+        "key": "5UP0:A",
+        "label_chain": "A",
+        "sequence": "VGPTYSTAVLNCLKNLDLWCFDVFSLNQAADDHALRTIVFELLTRHNLISRFKIPTVFLMSFLDALETGYGKYKNPYHNQIHAADVTQTVHCFLLRTGMVHCLSEIELLAIIFAAAIHDYEHTGTTNSFHIQTKSECAIVYNDRSVLENHHISSVFRLMQDDEMNIFINLTKDEFVELRALVIEMVLATDMSCHFQQVKTMKTALQQLERIDKPKALSLLLHAADISHPTKQWLVHSRWTKALMEEFFRQGDKEAELGLPFSPLCDRTSTLVAQSQIGFIDFIVEPTFSVLTDVAEKSVQPLADEDSKSKNQPSFQWRQPSLDVEVGDPNPDVVSFRSTWVKRIQENKQKWKERAASGITN",
+        "sequence_sha256": "720e220131153a2037d5315d84b58a97b59c1647616d762a37c72798bd7117ae",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q01064"
+        ]
+      },
+      "holo_pdb": "5UP0",
+      "ligand": "8HP",
+      "pdb": "1TAZ",
+      "source": "d3pm",
+      "source_ordinal": 491,
+      "source_score": 1.01,
+      "volume_apo": 281.0,
+      "volume_holo": 446.0
+    },
+    "1TFC:A": {
+      "accession": "P62508",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2P7Z",
+        "chain": "A",
+        "cluster": "1KV6_1",
+        "entity": "2P7Z_1",
+        "key": "2P7Z:A",
+        "label_chain": "A",
+        "sequence": "MGSSHHHHHHSSGLVPRGSHMPAKKPYNKIVSHLLVAEPEKIYAMPDPTVPDSDIKALTTLCDLADRELVVIIGWAKHIPGFSTLSLADQMSLLQSAWMEILILGVVYRSLSFEDELVYADDYIMDEDQSKLAGLLDLNNAILQLVKKYKSMKLEKEEFVTLKAIALANSDSMHIEDVEAVQKLQDVLHEALQDYEAGQHMEDPRRAGKMLMTLPLLRQTSTKAVQHFYNIKLEGKVPMHKLFLEMLEAKV",
+        "sequence_sha256": "d9ad8d2dd7ec60eb3481e48dcaaec6dbfc57014cf4a32f63b18a5e416e8d412d",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P62508"
+        ]
+      },
+      "holo_pdb": "2P7Z",
+      "ligand": "OHT",
+      "ligand_author_id": 201,
+      "pdb": "1TFC",
+      "source": "cryptobank",
+      "source_ordinal": 5393630,
+      "source_score": 1.0
+    },
+    "1UCF:A": {
+      "accession": "Q99497",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6AFE",
+        "chain": "A",
+        "cluster": "1J42_1",
+        "entity": "6AFE_1",
+        "key": "6AFE:A",
+        "label_chain": "A",
+        "sequence": "MASKRALVILAKGAEEMETVIPVDVMRRAGIKVTVAGLAGKDPVQCSRDVVICPDASLEDAKKEGPYDVVVLPGGNLGAQNLSESAAVKEILKEQENRKGLIAAICAGPTALLAHEIGFGSKVTTHPLAKDKMMNGGHYTYSENRVEKDGLILTSRGPGTSFEFALAIVEALNGKEVAAQVKAPLVLKD",
+        "sequence_sha256": "8c00caffdd00302d00ed1cca33741abae543f9c6a7b61edc3b5a0c286e88e181",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q99497"
+        ]
+      },
+      "holo_pdb": "6AFE",
+      "ligand": "72T",
+      "ligand_author_id": 202,
+      "pdb": "1UCF",
+      "source": "cryptobank",
+      "source_ordinal": 4775943,
+      "source_score": 0.89
+    },
+    "1V1R:A": {
+      "accession": "P12694",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2BEW",
+        "chain": "A",
+        "cluster": "1DTW_1",
+        "entity": "2BEW_1",
+        "key": "2BEW:A",
+        "label_chain": "A",
+        "sequence": "SSLDDKPQFPGASAEFIDKLEFIQPNVISGIPIYRVMDRQGQIINPSEDPHLPKEKVLKLYKSMTLLNTMDRILYESQRQGRISFYMTNYGEEGTHVGSAAALDNTDLVFGQYREAGVLMYRDYPLELFMAQCYGNISDLGKGRQMPVHYGCKERHFVTISSPLATQIPQAVGAAYAAKRANANRVVICYFGEGAASEGDAHAGFNFAATLECPIIFFCRNNGYAISTPTSEQYRGDGIAARGPGYGIMSIRVDGNDVFAVYNATKEARRRAVAENQPFLIEAMTYRIGHHSTSDDSSAYRSVDEVNYWDKQDHPISRLRHYLLSQGWWDEEQEKAWRKQSRRKVMEAFEQAERKPKPNPNLLFSDVYQEMPAQLRKQQESLARHLQTYGEHYPLDHFDK",
+        "sequence_sha256": "f726963ec57289bce1b2d710d09cc4a7b9fccb0523ab8dbc8c08b313c5eaed56",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P12694"
+        ]
+      },
+      "holo_pdb": "2BEW",
+      "ligand": "THW",
+      "pdb": "1V1R",
+      "source": "d3pm",
+      "source_ordinal": 288,
+      "source_score": 1.28,
+      "volume_apo": 135.0,
+      "volume_holo": 184.0
+    },
+    "2AR7:B": {
+      "accession": "P27144",
+      "chain": "B",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "2BBW",
+        "chain": "B",
+        "cluster": "1ZD8_1",
+        "entity": "2BBW_1",
+        "key": "2BBW:B",
+        "label_chain": "B",
+        "sequence": "MHHHHHHSSGVDLGTENLYFQSMASKLLRAVILGPPGSGKGTVCQRIAQNFGLQHLSSGHFLRENIKASTEVGEMAKQYIEKSLLVPDHVITRLMMSELENRRGQHWLLDGFPRTLGQAEALDKICEVDLVISLNIPFETLKDRLSRRWIHPPSGRVYNLDFNPPHVHGIDDVTGEPLVQQEDDKPEAVAARLRQYKDVAKPVIELYKSRGVLHQFSGTETNKIWPYVYTLFSNKITPIQSKEAYL",
+        "sequence_sha256": "072ba165cce6611f98ebe1167448575c8e7ceb1b42312f3b35048e46720c3534",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P27144"
+        ]
+      },
+      "holo_pdb": "2BBW",
+      "ligand": "GP5",
+      "ligand_author_id": 225,
+      "pdb": "2AR7",
+      "source": "cryptobank",
+      "source_ordinal": 5877647,
+      "source_score": 0.56
+    },
+    "2GER:A": {
+      "accession": "P32322",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2GRA",
+        "chain": "A",
+        "cluster": "2GER_1",
+        "entity": "2GRA_1",
+        "key": "2GRA:A",
+        "label_chain": "A",
+        "sequence": "RGMSVGFIGAGQLAFALAKGFTAAGVLAAHKIMASSPDMDLATVSALRKMGVKLTPHNKETVQHSDVLFLAVKPHIIPFILDEIGADIEDRHIVVSCAAGVTISSIEKKLSAFRPAPRVIRCMTNTPVVVREGATVYATGTHAQVEDGRLMEQLLSSVGFCTEVEEDLIDAVTGLSGSGPAYAFTALDALADGGVKMGLPRRLAVRLGAQALLGAAKMLLHSEQHPGQLKDNVSSPGGATIHALHVLESGGFRSLLINAVEASCIRTRELQSMADQE",
+        "sequence_sha256": "8a83520cc319fbdc2031ed38201bace3de594388a37708768d804ffed5d2d3e0",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P32322"
+        ]
+      },
+      "holo_pdb": "2GRA",
+      "ligand": "NAP",
+      "pdb": "2GER",
+      "source": "d3pm",
+      "source_ordinal": 383,
+      "source_score": 1.08,
+      "volume_apo": 155.0,
+      "volume_holo": 285.0
+    },
+    "2IHC:A": {
+      "accession": "O14867",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "9GRA",
+        "chain": "A",
+        "cluster": "29HH_6",
+        "entity": "9GRA_1",
+        "key": "9GRA:A",
+        "label_chain": "A",
+        "sequence": "SMSVFAYESSVHSTNVLLSLNDQRKKDVLCDVTIFVEGQRFRAHRSVLAACSSYFHSRIVGQADGELNITLPEEVTVKGFEPLIQFAYTAKLILSKENVDEVCKCVEFLSVHNIEESCFQFLKF",
+        "sequence_sha256": "69bfbecb1605974b157a32cf70501f072aa850b02a790e6451df3c3108e94137",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O14867"
+        ]
+      },
+      "holo_pdb": "9GRA",
+      "ligand": "MRD",
+      "ligand_author_id": 201,
+      "pdb": "2IHC",
+      "source": "cryptobank",
+      "source_ordinal": 5738240,
+      "source_score": 1.0
+    },
+    "2II0:A": {
+      "accession": "Q07889",
+      "chain": "A",
+      "holo_chain": "N",
+      "holo_construct": {
+        "apo": "5WFR",
+        "chain": "N",
+        "cluster": "1BKD_2",
+        "entity": "5WFR_2",
+        "key": "5WFR:N",
+        "label_chain": "C",
+        "sequence": "GQMRLPSADVYRFAEPDSEENIIFEENMQPKAGIPIIKAGTVIKLIERLTYHMYADPNFVRTFLTTYRSFCKPQELLSLIIERFEIPEPEPTEADRIAIENGDQPLSAELKRFRKEYIQPVQLRVLNVCRHWVEHHFYDFERDAYLLQRMEEFIGTVRGKAMKKWVESITKIIQRKKIARDNGPGHNITFQSSPPTVEWHISRPGHIETFDLLTLHPIEIARQLTLLESDLYRAVQPSELVGSVWTKEDKEINSPNLLKMIRHTTNLTLWFEKCIVETENLEERVAVVSRIIEILQVFQELNNFNGVLEVVSAMNSSPVYRLDHTFEQIPSRQKKILEEAHELSEDHYKKYLAKLRSINPPCVPFFGIYLTNILKTEEGNPEVLKRHGKELINFSKRRKVAEITGEIQQYQNQPYCLRVESDIKRFFENLNPMGNSMEKEFTDYLFNKSLEIEPRNPKPLPRFPKKYSYPLKSPGVRPSNPR",
+        "sequence_sha256": "72dfbfa5e8810ccaa27a1aeef39548714bc8ed5a03cffc26040bbe818f078139",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q07889"
+        ]
+      },
+      "holo_pdb": "5WFR",
+      "ligand": "5UW",
+      "pdb": "2II0",
+      "source": "d3pm",
+      "source_ordinal": 504,
+      "source_score": 1.59,
+      "volume_apo": 331.0,
+      "volume_holo": 478.0
+    },
+    "2NS2:B": {
+      "accession": "Q9Y657",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5JSJ",
+        "chain": "A",
+        "cluster": "2NS2_1",
+        "entity": "5JSJ_1",
+        "key": "5JSJ:A",
+        "label_chain": "A",
+        "sequence": "MHHHHHHGSRRNIVGCRIQHGWKEGNGPVTQWKGTVLDQVPVNPSLYLIKYDGFDCVYGLELNKDERVSALEVLPDRVATSRISDAHLADTMIGKAVEHMFETEDGSKDEWRGMVLARAPVMNTWFYITYEKDPVLYMYQLLDDYKEGDLRIMPDSNDSPPAEREPGEVVDSLVGKQVEYAKEDGSKRTGMVIHQVEAKPSVYFIKFDDDFHIYVYDLVKTS",
+        "sequence_sha256": "45744403ec778030e93aa0b01b3602137f854f0fd96526431efd63d08a5f7dcd",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q9Y657"
+        ]
+      },
+      "holo_pdb": "5JSJ",
+      "ligand": "6PD",
+      "pdb": "2NS2",
+      "source": "d3pm",
+      "source_ordinal": 690,
+      "source_score": 1.48,
+      "volume_apo": 157.0,
+      "volume_holo": 597.0
+    },
+    "2OB4:A": {
+      "accession": "P49427",
+      "chain": "A",
+      "holo_chain": "C",
+      "holo_construct": {
+        "apo": "3RZ3",
+        "chain": "C",
+        "cluster": "2AWF_1",
+        "entity": "3RZ3_1",
+        "key": "3RZ3:C",
+        "label_chain": "C",
+        "sequence": "GAMGSPSSQKALLLELKGLQEEPVEGFRVTLVDEGDLYNWEVAIFGPPNTYYEGGYFKARLKFPIDYPYSPPAFRFLTKMWHPNIYETGDVCISILHPPVDDPQSGELPSERWNPTQNVRTILLSVISLLNEPNTFSPANVDASVMYRKWKESKGKDREYTDIIRKQVLGTKVDAERDGVKVP",
+        "sequence_sha256": "af3d55bb6aa79605d2cbada685c55d0a42153e99a717d9a6b13ec0d08fe5a462",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P49427"
+        ]
+      },
+      "holo_pdb": "3RZ3",
+      "ligand": "U94",
+      "pdb": "2OB4",
+      "source": "d3pm",
+      "source_ordinal": 430,
+      "source_score": 1.11,
+      "volume_apo": 306.0,
+      "volume_holo": 572.0
+    },
+    "2OCK:A": {
+      "accession": "Q86WA6",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2OCI",
+        "chain": "A",
+        "cluster": "2OCG_1",
+        "entity": "2OCI_1",
+        "key": "2OCI:A",
+        "label_chain": "A",
+        "sequence": "SVTSAKVAVNGVQLHYQQTGEGDHAVLLLPGMLGSGETDFGPQLKNLNKKLFTVVAWDPRGYGHSRPPDRDFPADFFERDAKDAVDLMKALKFKKVSLLGWSDGGITALIAAAKYPSYIHKMVIWGANAYVTDEDSMIYEGIRDVSKWSERTRKPLEALYGYDYFARTCEKWVDGIRQFKHLPDGNICRHLLPRVQCPALIVHGEKDPLVPRFHADFIHKHVKGSRLHLMPEGKHNLHLRFADEFNKLAEDFLQ",
+        "sequence_sha256": "bdb84e0dcd63b1758ed28a894aaf1909733c67ccf74623c9b6633e9ce2018048",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q86WA6"
+        ]
+      },
+      "holo_pdb": "2OCI",
+      "ligand": "TYC",
+      "pdb": "2OCK",
+      "source": "d3pm",
+      "source_ordinal": 593,
+      "source_score": 1.24,
+      "volume_apo": 286.0,
+      "volume_holo": 380.0
+    },
+    "2OVE:A": {
+      "accession": "P07360",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2OVD",
+        "chain": "A",
+        "cluster": "1IW2_1",
+        "entity": "2OVD_1",
+        "key": "2OVD:A",
+        "label_chain": "A",
+        "sequence": "QKPQRPRRPASPISTIQPKANFDAQQFAGTWLLVAVGSAARFLQEQGHRAEATTLHVAPQGTAMAVSTFRKLDGICWQVRQLYGDTGVLGRFLLQARGARGAVHVVVAETDYQSFAVLYLERAGQLSVKLYARSLPVSDSVLSGFEQRVQEAHLTEDQIFYFPKYGFCEAADQFHVLDEVRR",
+        "sequence_sha256": "1c98d2b496aa3bf2d60ad3ea4140c0bdef9d9b958b9269508b7ed2fee04706b8",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P07360"
+        ]
+      },
+      "holo_pdb": "2OVD",
+      "ligand": "DAO",
+      "ligand_author_id": 190,
+      "pdb": "2OVE",
+      "source": "cryptobank",
+      "source_ordinal": 5638964,
+      "source_score": 0.67
+    },
+    "2R5G:A": {
+      "accession": "O15247",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2R4V",
+        "chain": "A",
+        "cluster": "1K0M_1",
+        "entity": "2R4V_1",
+        "key": "2R4V:A",
+        "label_chain": "A",
+        "sequence": "MSGLRPGTQVDPEIELFVKAGSDGESIGNCPFCQRLFMILWLKGVKFNVTTVDMTRKPEELKDLAPGTNPPFLVYNKELKTDFIKIEEFLEQTLAPPRYPHLSPKYKESFDVGCNLFAKFSAYIKNTQKEANKNFEKSLLKEFKRLDDYLNTPLLDEIDPDSAEEPPVSRRLFLDGDQLTLADCSLLPKLNIIKVAAKKYRDFDIPAEFSGVWRYLHNAYAREEFTHTCPEDKEIENTYANVAKQKS",
+        "sequence_sha256": "1c66fc8ed303ff49738aeb5e956669f2f17dc1a112c025bd6cdbcbe15c38b524",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O15247"
+        ]
+      },
+      "holo_pdb": "2R4V",
+      "ligand": "GSH",
+      "ligand_author_id": 248,
+      "pdb": "2R5G",
+      "source": "cryptobank",
+      "source_ordinal": 5911024,
+      "source_score": 0.85
+    },
+    "2V2X:D": {
+      "accession": "P04439",
+      "chain": "D",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4U6Y",
+        "chain": "A",
+        "cluster": "11OE_1",
+        "entity": "4U6Y_1",
+        "key": "4U6Y:A",
+        "label_chain": "A",
+        "sequence": "GSHSMRYFFTSVSRPGRGEPRFIAVGYVDDTQFVRFDSDAASQRMEPRAPWIEQEGPEYWDGETRKVKAHSQTHRVDLGTLRGYYNQSEAGSHTVQRMYGCDVGSDWRFLRGYHQYAYDGKDYIALKEDLRSWTAADMAAQTTKHKWEAAHVAEQLRAYLEGTCVEWLRRYLENGKETLQRTDAPKTHMTHHAVSDHEATLRCWALSFYPAEITLTWQRDGEDQTQDTELVETRPAGDGTFQKWAAVVVPSGQEQRYTCHVQHEGLPKPLTLRWEP",
+        "sequence_sha256": "92a5349401aafd21a9b05dfda33931566a467bbca181695a071f4dd52fec89bd",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P04439"
+        ]
+      },
+      "holo_pdb": "4U6Y",
+      "ligand": "PEG",
+      "ligand_author_id": 302,
+      "pdb": "2V2X",
+      "source": "cryptobank",
+      "source_ordinal": 3056646,
+      "source_score": 0.86
+    },
+    "3CAL:C": {
+      "accession": "P02751",
+      "chain": "C",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "2RKZ",
+        "chain": "B",
+        "cluster": "1E88_1",
+        "entity": "2RKZ_1",
+        "key": "2RKZ:B",
+        "label_chain": "B",
+        "sequence": "AEETCFDKYTGNTYRVGDTYERPKDSMIWDCTCIGAGRGRISCTIANRCHEGGQSYKIGDTWRRPHETGGYMLECVCLGNGKGEWTCKPI",
+        "sequence_sha256": "3941c8eaf7bbbffa20e48e5dc664e694a13f3a4ecd47b50dd6d7e9d2de3fa6f0",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P02751"
+        ]
+      },
+      "holo_pdb": "2RKZ",
+      "ligand": "SIN",
+      "ligand_author_id": 201,
+      "pdb": "3CAL",
+      "source": "cryptobank",
+      "source_ordinal": 5786512,
+      "source_score": 1.0
+    },
+    "3ECV:D": {
+      "accession": "P00441",
+      "chain": "D",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4A7T",
+        "chain": "A",
+        "cluster": "1AZV_1",
+        "entity": "4A7T_1",
+        "key": "4A7T:A",
+        "label_chain": "A",
+        "sequence": "ATKAVCVLKGDGPVQGIINFEQKESNGPVKVWGSIKGLTEGLHGFHVHEFGDNTAGCTSAGPHFNPLSRKHGGPKDEERHVGDLGNVTADKDGVADVSIEDSVISLSGDHCITGRTLVVHEKADDLGKGGNEESTKTGNAGSRLACGVIGIAQ",
+        "sequence_sha256": "de943f1fdd77becd0f8a96880aefafaf6e1ba1b59e6dce444852e078e7b74ad9",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P00441"
+        ]
+      },
+      "holo_pdb": "4A7T",
+      "ligand": "5FW",
+      "ligand_author_id": 1001,
+      "pdb": "3ECV",
+      "source": "cryptobank",
+      "source_ordinal": 4302356,
+      "source_score": 0.99
+    },
+    "3ENM:C": {
+      "accession": "P52564",
+      "chain": "C",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "3FME",
+        "chain": "A",
+        "cluster": "3ENM_1",
+        "entity": "3FME_1",
+        "key": "3FME:A",
+        "label_chain": "A",
+        "sequence": "SMEVKADDLEPIMELGRGAYGVVEKMRHVPSGQIMAVKRIRATVNSQEQKRLLMDLDISMRTVDCPFTVTFYGALFREGDVWICMELMDTSLDKFYKQVIDKGQTIPEDILGKIAVSIVKALEHLHSKLSVIHRDVKPSNVLINALGQVKMCDFGISGYLVDDVAKDIDAGCKPYMAPERINPELNQKGYSVKSDIWSLGITMIELAILRFPYDSWGTPFQQLKQVVEEPSPQLPADKFSAEFVDFTSQCLKKNSKERPTYPELMQHPFFTLHESKGTDVASFVKLILGD",
+        "sequence_sha256": "102fd3058884d9f0dc393eacd246560918dbff0dff7c57cd048245fb01d1c161",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P52564"
+        ]
+      },
+      "holo_pdb": "3FME",
+      "ligand": "STU",
+      "pdb": "3ENM",
+      "source": "d3pm",
+      "source_ordinal": 436,
+      "source_score": 2.3,
+      "volume_apo": 314.0,
+      "volume_holo": 419.0
+    },
+    "3EVS:B": {
+      "accession": "P43026",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1WAQ",
+        "chain": "A",
+        "cluster": "1WAQ_1",
+        "entity": "1WAQ_1",
+        "key": "1WAQ:A",
+        "label_chain": "A",
+        "sequence": "MKRQGKRPSKNLKARCSRKALHVNFKDMGWDDWIIAPLEYEAFHCEGLCEFPLRSHLEPTNHAVIQTLMNSMDPESTPPTCCVPTRLSPISILFIDSANNVVYKQYEDMVVESCGCR",
+        "sequence_sha256": "d787b69017626c1cec442f0855e0eab2ed7a07aafe560a7fcce0efe30c2482ed",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P43026"
+        ]
+      },
+      "holo_pdb": "1WAQ",
+      "ligand": "MPD",
+      "ligand_author_id": 1121,
+      "pdb": "3EVS",
+      "source": "cryptobank",
+      "source_ordinal": 5662964,
+      "source_score": 1.0
+    },
+    "3GLK:A": {
+      "accession": "O00763",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "3GID",
+        "chain": "B",
+        "cluster": "1OD2_1",
+        "entity": "3GID_1",
+        "key": "3GID:B",
+        "label_chain": "B",
+        "sequence": "MGSSHHHHHHENLYFQGLHRDFTVASPAEFVTRFGGDRVIEKVLIANNGIAAVKCMRSIRRWAYEMFRNERAIRFVVMVTPEDLKANAEYIKMADHYVPVPGGPNNNNYANVELIVDIAKRIPVQAVWAGWGHASENPKLPELLCKNGVAFLGPPSEAMWALGDKIASTVVAQTLQVPTLPWSGSGLTVEWTEDDLQQGKRISVPEDVYDKGCVKDVDEGLEAAERIGFPLMIKASEGGGGKGIRKAESAEDFPILFRQVQSEIPGSPIFLMKLAQHARHLEVQILADQYGNAVSLFGRDCSIQRRHQKIVEEAPATIAPLAIFEFMEQCAIRLAKTVGYVSAGTVEYLYSQDGSFHFLELNPRLQVEHPCTEMIADVNLPAAQLQIAMGVPLHRLKDIRLLYGESPWGVTPISFETPSNPPLARGHVIAARITSENPDEGFKPSSGTVQELNFRSSKNVWGYFSVAATGGLHEFADSQFGHCFSWGENREEAISNMVVALKELSIRGDFRTTVEYLINLLETESFQNNDIDTGWLDYLI",
+        "sequence_sha256": "529e203433798cd03cd64226f142c8a03a1f44df153f3e13b8d25ecd974425dc",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O00763"
+        ]
+      },
+      "holo_pdb": "3GID",
+      "ligand": "S1A",
+      "ligand_author_id": 1000,
+      "pdb": "3GLK",
+      "source": "cryptobank",
+      "source_ordinal": 5807993,
+      "source_score": 1.0
+    },
+    "3LDN:A": {
+      "accession": "P11021",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "3LDP",
+        "chain": "A",
+        "cluster": "1ATR_1",
+        "entity": "3LDP_1",
+        "key": "3LDP:A",
+        "label_chain": "A",
+        "sequence": "GSDVGTVVGIDLGTTYSCVGVFKNGRVEIIANDQGNRITPSYVAFTPEGERLIGDAAKNQLTSNPENTVFDAKRLIGRTWNDPSVQQDIKFLPFKVVEKKTKPYIQVDIGGGQTKTFAPEEISAMVLTKMKETAEAYLGKKVTHAVVTVPAYFNDAQRQATKDAGTIAGLNVMRIINEPTAAAIAYGLDKREGEKNILVFDLGGGTFDVSLLTIDNGVFEVVATNGDTHLGGEDFDQRVMEHFIKLYKKKTGKDVRKDNRAVQKLRREVEKAKRALSSQHQARIEIESFYEGEDFSETLTRAKFEELNMDLFRSTMKPVQKVLEDSDLKKSDIDEIVLVGGSTRIPKIQQLVKEFFNGKEPSRGINPDEAVAYGAAVQAGVLSG",
+        "sequence_sha256": "2080c4e2b8330b5dacc9917665df841c85756acdcac5f52d5607bc38e218f07e",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P11021"
+        ]
+      },
+      "holo_pdb": "3LDP",
+      "ligand": "3P1",
+      "ligand_author_id": 408,
+      "pdb": "3LDN",
+      "source": "cryptobank",
+      "source_ordinal": 5574897,
+      "source_score": 0.67
+    },
+    "3QCN:A": {
+      "accession": "P23470",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "3QCL",
+        "chain": "A",
+        "cluster": "2H4V_1",
+        "entity": "3QCL_1",
+        "key": "3QCL:A",
+        "label_chain": "A",
+        "sequence": "GSHMGSMEAIPVKQFVKHIGELYSNNQHGFSEDFEEVQRSTADMNITAEHSNHPENKHKNRYINILAYDHSRVKLRPLPGKDSKHSDYINANYVDGYNKAKAYIATQGPLKSTFEDFWRMIWEQNTGIIVMITNLVEKGRRKCDQYWPTENTEEYGNIIVTLKSTKIHACYTVRRFSIRNTKVKKGQKGNPKGRQNERVVIQYHYTQWPDMGVPEYALPVLTFVRRSSAARMPETGPVLVHCSAGVGRTGTYIVIDSMLQQIKDKSTVNVLGFLKHIRTQRNYLVQTEEQYIFIHDALLEAILGKETEVS",
+        "sequence_sha256": "f745f3d8abe47d71dd059aaadc80ab40852591eff99ff5bf24a68c9729ce5399",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P23470"
+        ]
+      },
+      "holo_pdb": "3QCL",
+      "ligand": "NXV",
+      "ligand_author_id": 2001,
+      "pdb": "3QCN",
+      "source": "cryptobank",
+      "source_ordinal": 5617403,
+      "source_score": 1.0
+    },
+    "3RCW:B": {
+      "accession": "O95696",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5FG6",
+        "chain": "A",
+        "cluster": "2D9E_1",
+        "entity": "5FG6_1",
+        "key": "5FG6:A",
+        "label_chain": "A",
+        "sequence": "SMRLTPLTVLLRSVLDQLQDKDPARIFAQPVSLKEVPDYLDHIKHPMDFATMRKRLEAQGYKNLHEFEEDFDLIIDNCMKYNARDTVFYRAAVRLRDQGGVVLRQARREVDSIGLEEASGMHLPERPA",
+        "sequence_sha256": "93d5d1ce4da2bd53a221d48ec8dfe96cd8f953b2a409285ceaf7e38f102e6c1b",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O95696"
+        ]
+      },
+      "holo_pdb": "5FG6",
+      "ligand": "5XE",
+      "pdb": "3RCW",
+      "source": "d3pm",
+      "source_ordinal": 210,
+      "source_score": 1.1,
+      "volume_apo": 277.0,
+      "volume_holo": 428.0
+    },
+    "3U84:B": {
+      "accession": "O00255",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6WNH",
+        "chain": "A",
+        "cluster": "3U84_1",
+        "entity": "6WNH_1",
+        "key": "6WNH:A",
+        "label_chain": "A",
+        "sequence": "SGLKAAQKTLFPLRSIDDVVRLFAAELGREEPDLVLLSLVLGFVEHFLAVNRVIPTNVPELTFQPSPAPDPPGGLTYFPVADLSIIAALYARFTAQIRGAVDLSLYPREGGVSSRELVKKVSDVIWNSLSRSYFKDRAHIQSLFSFITGTKLDSSGVAFAVVGACQALGLRDVHLALSEDHAWVVFGPNGEQTAEVTWHGKGNEDRRGQTVNAGVAERSWLYLKGSYMRCDRKMEVAFMVCAINPSIDLHTDSLELLQLQQKLLWLLYDLGHLERYPMALGNLADLEELEPTPGRPDPLTLYHKGIASAKTYYRDEHIYPYMYLAGYHCRNRNVREALQAWADTATVIQDYNYCREDEEIYKEFFEVANDVIPNLLKEAASLLEAGEERPGEQSQGTQSQGSALQDPECFAHLLRFYDGICKWEEGSPTPVLHVGWATFLVQSLGRFEGQVRQKVRIVSGTVAGTARGPEGGSTAQVPAPTASPPPEGPVLTFQSEKMKGMKELLVATKINSSAIKLQLTAQSQVQMKKQKVSTPSDYTLSFLKRQRKGL",
+        "sequence_sha256": "8c32762b81031f35d2bfbbefa6970f6dd8abe00daa6ba5bc17673bd96171d4e5",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O00255"
+        ]
+      },
+      "holo_pdb": "6WNH",
+      "ligand": "7PR",
+      "ligand_author_id": 704,
+      "pdb": "3U84",
+      "source": "cryptobank",
+      "source_ordinal": 5732871,
+      "source_score": 0.67
+    },
+    "3UYS:A": {
+      "accession": "P48730",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "4TW9",
+        "chain": "B",
+        "cluster": "1CKI_1",
+        "entity": "4TW9_1",
+        "key": "4TW9:B",
+        "label_chain": "B",
+        "sequence": "MELRVGNRYRLGNKIGSGSFGDIYLGTDIAAGEEVAIKLECVKTKHPQLHIESKIYKMMQGGVGIPTIRWCGAEGDYNVMVMELLGPSLEDLFNFCSRKFSLKTVLLLADQMISRIEYIHSKNFIHRDVKPDNFLMGLGKKGNLVYIIDFGLAKKYRDARTHQHIPYRENKNLTGTARYASINTHLGIEQSRRDDLESLGYVLMYFNLGSLPWQGLKAATKRQKYERISEKKMSTPIEVLCKGYPSEFATYLNFCRSLRFDDKPDYSYLRQLFRNLFHRQGFSYDYVFDWNMLKF",
+        "sequence_sha256": "4f48eb27526405a4a6d7fd7d9b338ee6df31dbc6decc975d72188b1612894af7",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P48730"
+        ]
+      },
+      "holo_pdb": "4TW9",
+      "ligand": "386",
+      "pdb": "3UYS",
+      "source": "d3pm",
+      "source_ordinal": 424,
+      "source_score": 1.14,
+      "volume_apo": 292.0,
+      "volume_holo": 410.0
+    },
+    "3VCM:B": {
+      "accession": "P00797",
+      "chain": "B",
+      "holo_chain": "C",
+      "holo_construct": {
+        "apo": "3O9L",
+        "chain": "C",
+        "cluster": "1AM5_1",
+        "entity": "3O9L_1",
+        "key": "3O9L:C",
+        "label_chain": "C",
+        "sequence": "LTLGNTTSSVILTNYMDTQYYGEIGIGTPPQTFKVVFDTGSSNVWVPSSKCSRLYTACVYHKLFDASDSSSYKHNGTELTLRYSTGTVSGFLSQDIITVGGITVTQMFGEVTEMPALPFMLAEFDGVVGMGFIEQAIGRVTPIFDNIISQGVLKEDVFSFYYNRDS",
+        "sequence_sha256": "34dcd14d7daa49ffd528efa7141f8e85f46cda8c4127633eb614b6c6b0541602",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P00797"
+        ]
+      },
+      "holo_pdb": "3O9L",
+      "ligand": "LPN",
+      "pdb": "3VCM",
+      "source": "d3pm",
+      "source_ordinal": 221,
+      "source_score": 2.62,
+      "volume_apo": 87.0,
+      "volume_holo": 660.0
+    },
+    "4ASZ:A": {
+      "accession": "Q16620",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4AT3",
+        "chain": "A",
+        "cluster": "1WWC_1",
+        "entity": "4AT3_1",
+        "key": "4AT3:A",
+        "label_chain": "A",
+        "sequence": "GAMDTFVQHIKRHNIVLKRELGEGAFGKVFLAECYNLCPEQDKILVAVKTLKDASDNARKDFHREAELLTNLQHEHIVKFYGVCVEGDPLIMVFEYMKHGDLNKFLRAHGPDAVLMAEGNPPTELTQSQMLHIAQQIAAGMVYLASQHFVHRDLATRNCLVGENLLVKIGDFGMSRDVYSTDYYRVGGHTMLPIRWMPPESIMYRKFTTESDVWSLGVVLWEIFTYGKQPWYQLSNNEVIECITQGRVLQRPRTCPQEVYELMLGCWQREPHMRKNIKGIHTLLQNLAKASPVYLDILG",
+        "sequence_sha256": "63209ed03b158dc0cc4f29c379b8c825223b7a1686c70da01e2da8050e666e00",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q16620"
+        ]
+      },
+      "holo_pdb": "4AT3",
+      "ligand": "LTI",
+      "ligand_author_id": 1839,
+      "pdb": "4ASZ",
+      "source": "cryptobank",
+      "source_ordinal": 5919312,
+      "source_score": 0.67
+    },
+    "4C41:A": {
+      "accession": "P08185",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2VDY",
+        "chain": "A",
+        "cluster": "1AS4_1",
+        "entity": "2VDY_1",
+        "key": "2VDY:A",
+        "label_chain": "A",
+        "sequence": "SNHHRGLASANVDFAFSLYKHLVALSPKKNIFISPVSISMALAMLSLGTCGHTRAQLLQGLGFNLTERSETEIHQGFQHLHQLFAKSDTSLEMTMGNALFLDGSLELLESFSADIKHYYESEVLAMNFQDWATASRQINSYVKNKTQGKIVDLFSGLDSPAILVLVNYIFFKGTWTQPFDLASTREENFYVDETTVVKVPMMLQSSTISYLHDSELPCQLVQMNYVGNGTVFFILPDKGKMNTVIAALSRDTINRWSAGLTSSQVDLYIPKVTISGVYDLGDVLEEMGIADLFTTQANFSRITQDAQLKSSKVVHKAVLQLNEEGTEAAGAMFLEAIPRSKPIILRFNQPFIIMIFDHFTWSSLFLARVMNPV",
+        "sequence_sha256": "32b9b62ca8fc722e7f3a0ef820f5334ffe34fe6af1d6e712efa252b7767c407a",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P08185"
+        ]
+      },
+      "holo_pdb": "2VDY",
+      "ligand": "HCY",
+      "pdb": "4C41",
+      "source": "d3pm",
+      "source_ordinal": 252,
+      "source_score": 2.17,
+      "volume_apo": 90.0,
+      "volume_holo": 433.0
+    },
+    "4F11:A": {
+      "accession": "O75899",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "4MS3",
+        "chain": "B",
+        "cluster": "4F11_1",
+        "entity": "4MS3_2",
+        "key": "4MS3:B",
+        "label_chain": "B",
+        "sequence": "WARGAPRPPPSSPPLSIMGLMPLTKEVAKGSIGRGVLPAVELAIEQIRNESLLRPYFLDLRLYDTECDNAKGLKAFYDAIKYGPNHLMVFGGVCPSVTSIIAESLQGWNLVQLSFAATTPVLADKKKYPYFFRTVPSDNAVNPAILKLLKHYQWKRVGTLTQDVQRFSEVRNDLTGVLYGEDIEISDTESFSNDPCTSVKKLKGNDVRIILGQFDQNMAAKVFCCAYEENMYGSKYQWIIPGWYEPSWWEQVHTEANSSRCLRKNLLAAMEGYIGVDFEPLSSKQIKTISGKTPQQYEREYNNKRSGVGPSKFHGYAYDGIWVIAKTLQRAMETLHASSRHQRIQDFNYTDHTLGRIILNAMNETNFFGVTGQVVFRNGERMGTIKFTQFQDSREVKVGEYNAVADTLEIINDTIRFQGSEPPKDDYKDDDDK",
+        "sequence_sha256": "ab41241e74003618c7b068732d9e045287c185916acfe1a45b5bd9890022d835",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O75899"
+        ]
+      },
+      "holo_pdb": "4MS3",
+      "ligand": "NAG",
+      "ligand_author_id": 501,
+      "pdb": "4F11",
+      "source": "cryptobank",
+      "source_ordinal": 5731618,
+      "source_score": 0.67
+    },
+    "4F80:A": {
+      "accession": "O00481",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4JKW",
+        "chain": "A",
+        "cluster": "22KK_1",
+        "entity": "4JKW_1",
+        "key": "4JKW:A",
+        "label_chain": "A",
+        "sequence": "SAQFSVLGPSGPILAMVGEDADLPCHLFPTMSAETMELKWVSSSLRQVVNVYADGKEVEDRQSAPYRGRTSILRDGITAGKAALRIHNVTASDSGKYLCYFQDGDFYEKALVELKVLEHHHHHH",
+        "sequence_sha256": "2d52f13c7f772cebbe2aba0006935800f1e535c3871464b310d8b4ce14656dfc",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O00481"
+        ]
+      },
+      "holo_pdb": "4JKW",
+      "ligand": "IPE",
+      "pdb": "4F80",
+      "source": "d3pm",
+      "source_ordinal": 133,
+      "source_score": 1.36,
+      "volume_apo": 95.0,
+      "volume_holo": 233.0
+    },
+    "4F95:A": {
+      "accession": "Q9BY32",
+      "chain": "A",
+      "holo_chain": "D",
+      "holo_construct": {
+        "apo": "2J4E",
+        "chain": "D",
+        "cluster": "2CAR_1",
+        "entity": "2J4E_1",
+        "key": "2J4E:D",
+        "label_chain": "D",
+        "sequence": "GSMAASLVGKKIVFVTGNAKKLEEVVQILGDKFPCTLVAQKIDLPEYQGEPDEISIQKCQEAVRQVQGPVLVEDTCLCFNALGGLPGPYIKWFLEKLKPEGLHQLLAGFEDKSAYALCTFALSTGDPSQPVRLFRGRTSGRIVAPRGCQDFGWDPCFQPDGYEQTYAEMPKAEKNAVSHRFRALLELQEYFGSLAA",
+        "sequence_sha256": "ae2439088f5e6579a6ee4ba6e0745deb513f2a9ead3278e133880b47cfc97def",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q9BY32"
+        ]
+      },
+      "holo_pdb": "2J4E",
+      "ligand": "IMP",
+      "pdb": "4F95",
+      "source": "d3pm",
+      "source_ordinal": 647,
+      "source_score": 2.93,
+      "volume_apo": 139.0,
+      "volume_holo": 339.0
+    },
+    "4HW4:A": {
+      "accession": "Q07820",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4ZBI",
+        "chain": "A",
+        "cluster": "1WSX_1",
+        "entity": "4ZBI_1",
+        "key": "4ZBI:A",
+        "label_chain": "A",
+        "sequence": "GDELYRQSLEIISRYLREQATGAKDTKPMGRSGATSRKALETLRRVGDGVQRNHETAFQGMLRKLDIKNEDDVKSLSRVMIHVFSDGVTNWGRIVTLISFGAFVAKHLKTINQESCIEPLAESITDVLVRTKRDWLVKQRGWDGFVEFFHVEDLEGG",
+        "sequence_sha256": "1e4b36d6bd85b4f33e21ba069cc65a07931632335d6e03319ba7e2400a84d494",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q07820"
+        ]
+      },
+      "holo_pdb": "4ZBI",
+      "ligand": "4M6",
+      "ligand_author_id": 400,
+      "pdb": "4HW4",
+      "source": "cryptobank",
+      "source_ordinal": 4811505,
+      "source_score": 1.0
+    },
+    "4IEA:A": {
+      "accession": "P31947",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5N5T",
+        "chain": "A",
+        "cluster": "11SD_1",
+        "entity": "5N5T_1",
+        "key": "5N5T:A",
+        "label_chain": "A",
+        "sequence": "GAMGSMERASLIQKAKLAEQAERYEDMAAFMKGAVEKGEELSCEERNLLSVAYKNVVGGQRAAWRVLSSIEQKSNEEGSEEKGPEVREYREKVETELQGVCDTVLGLLDSHLIKEAGDAESRVFYLKMKGDYYRYLAEVATGDDKKRIIDSARSAYQEAMDISKKEMPPTNPIRLGLALNFSVFHYEIANSPEEAISLAKTTFDEAMADLHTLSEDSYKDSTLIMQLLRDNLTLWT",
+        "sequence_sha256": "3a89cbdf7efa7c3545f3341855f422e079fb649e30d91a044ee539ea17a8b0d8",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P31947"
+        ]
+      },
+      "holo_pdb": "5N5T",
+      "ligand": "8OB",
+      "ligand_author_id": 304,
+      "pdb": "4IEA",
+      "source": "cryptobank",
+      "source_ordinal": 2930778,
+      "source_score": 1.0
+    },
+    "4PW8:C": {
+      "accession": "P48775",
+      "chain": "C",
+      "holo_chain": "D",
+      "holo_construct": {
+        "apo": "6A4I",
+        "chain": "D",
+        "cluster": "4HKA_1",
+        "entity": "6A4I_1",
+        "key": "6A4I:D",
+        "label_chain": "D",
+        "sequence": "MGSSHHHHHHSSGLVPRGSHMPVEGSEEDKSQTGVNRASKGGLIYGNYLHLEKVLNAQELQSETKGNKIHDEHLFIITHQAYELWFKQILWELDSVREIFQNGHVRDERNMLKVVSRMHRVSVILKLLVQQFSILETMTALDFNDFREYLSPASGFQSLQFRLLENKIGVLQNMRVPYNRRHYRDNFKGEENELLLKSEQEKTLLELVEAWLERTPGLEPHGFNFWGKLEKNITRGLEEEFIRIQAKEESEEKEEQVAEFQKQKEVLLSLFDEKRHEHLLSKGERRLSYRALQGALMIYFYREEPRFQVPFQLLTSLMDIDSLMTKWRYNHVCMVHRMLGSKAGTGGSSGYHYLRSTVSDRYKVFVDLFNLSTYLIPRHWIPKMNPTIHKF",
+        "sequence_sha256": "9af69ada7fe4bd0b1c54d0481d479fb66302fbbff154bc9c2759171bb910c3eb",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P48775"
+        ]
+      },
+      "holo_pdb": "6A4I",
+      "ligand": "HEM",
+      "pdb": "4PW8",
+      "source": "d3pm",
+      "source_ordinal": 426,
+      "source_score": 1.45,
+      "volume_apo": 325.0,
+      "volume_holo": 694.0
+    },
+    "4PYJ:A": {
+      "accession": "P21964",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4XUD",
+        "chain": "A",
+        "cluster": "3A7E_1",
+        "entity": "4XUD_1",
+        "key": "4XUD:A",
+        "label_chain": "A",
+        "sequence": "NLLAGDTKEQRILNHVLQHAEPGNAQSVLEAIDTYCEQKEWAMNVGDKKGKIVDAVIQEHQPSVLLELGAYCGYSAVRMARLLSPGARLITIEINPDCAAITQRMVDFAGVKDKVTLVVGASQDIIPQLKKKYDVDTLDMVFLDHWKDRYLPDTLLLEECGLLRKGTVLLADNVICPGAPDFLAHVRGSSCFECTHYQSFLEYREVVDGLEKAIYKGP",
+        "sequence_sha256": "47e9e8b41777ad9845ec32637eb23abf6d4e1c83f53268dd05bf956c11cd24af",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P21964"
+        ]
+      },
+      "holo_pdb": "4XUD",
+      "ligand": "SAM",
+      "pdb": "4PYJ",
+      "source": "d3pm",
+      "source_ordinal": 341,
+      "source_score": 4.7,
+      "volume_apo": 255.0,
+      "volume_holo": 427.0
+    },
+    "4TRL:A": {
+      "accession": "P29317",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5IA4",
+        "chain": "A",
+        "cluster": "1K04_1",
+        "entity": "5IA4_1",
+        "key": "5IA4:A",
+        "label_chain": "A",
+        "sequence": "GDPNQAVLKFTTEIHPSCVTRQKVIGAGEFGEVYKGMLKTSSGKKEVPVAIKTLKAGYTEKQRVDFLGEAGIMGQFSHHNIIRLEGVISKYKPMMIITEYMENGALDKFLREKDGEFSVLQLVGMLRGIAAGMKYLANMNYVHRDLAARNILVNSNLVCKVSDFGLSRVLEDDPEATYTTSGGKIPIRWTAPEAISYRKFTSASDVWSFGIVMWEVMTYGERPYWELSNHEVMKAINDGFRLPTPMDCPSAIYQLMMQCWQQERARRPKFADIVSILDKLIRAPDSLKTLADFDPRVSIRLPSTSG",
+        "sequence_sha256": "5e2cf644e7545b7dba71e2b656457a43d79ef2598dd7c40b2ca07fe245cb39a8",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P29317"
+        ]
+      },
+      "holo_pdb": "5IA4",
+      "ligand": "88Z",
+      "pdb": "4TRL",
+      "source": "d3pm",
+      "source_ordinal": 371,
+      "source_score": 2.89,
+      "volume_apo": 346.0,
+      "volume_holo": 806.0
+    },
+    "4YNO:A": {
+      "accession": "O15264",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5EKO",
+        "chain": "A",
+        "cluster": "3COI_1",
+        "entity": "5EKO_1",
+        "key": "5EKO:A",
+        "label_chain": "A",
+        "sequence": "MGSSHHHHHHSSGLVPRGSMSLIRKKGFYKQDVNKTAWELPKTYVSPTHVGSGAYGSVCSAIDKRSGEKVAIKKLSRPFQSEIFAKRAYRELLLLKHMQHENVIGLLDVFTPASSLRNFYDFYLVMPFMQTDLQKIMGMEFSEEKIQYLVYQMLKGLKYIHSAGVVHRDLKPGNLAVNEDCELKILDFGLARHADAEMTGYVVTRWYRAPEVILSWMHYNQTVDIWSVGCIMAEMLTGKTLFKGKDYLDQLTQILKVTGVPGTEFVQKLNDKAAKSYIQSLPQTPRKDFTQLFPRASPQAADLLEKMLELDVDKRLTAAQALTHPFFEPFRDPEEETEAQQPFDDSLEHEKLTVDEWKQHIYKEIVNFSPI",
+        "sequence_sha256": "cea9b28507ec089d4aea44de26d361bfc392adf2cee14227ba8078181de832a2",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O15264"
+        ]
+      },
+      "holo_pdb": "5EKO",
+      "ligand": "N17",
+      "pdb": "4YNO",
+      "source": "d3pm",
+      "source_ordinal": 144,
+      "source_score": 1.18,
+      "volume_apo": 561.0,
+      "volume_holo": 781.0
+    },
+    "5A7H:A": {
+      "accession": "P23141",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2DQZ",
+        "chain": "A",
+        "cluster": "1C7I_1",
+        "entity": "2DQZ_1",
+        "key": "2DQZ:A",
+        "label_chain": "A",
+        "sequence": "HPSSPPVVDTVHGKVLGKFVSLEGFAQPVAIFLGIPFAKPPLGPLRFTPPQPAEPWSFVKNATSYPPMCTQDPKAGQLLSELFTNRKENIPLKLSEDCLYLNIYTPADLTKKNRLPVMVWIHGGGLMVGAASTYDGLALAAHENVVVVTIQYRLGIWGFFSTGDEHSRGNWGHLDQVAALRWVQDNIASFGGNPGSVTIFGESAGGESVSVLVLSPLAKNLFHRAISESGVALTSVLVKKGDVKPLAEQIAITAGCKTTTSAVMVHCLRQKTEEELLETTLKMKFLSLDLQGDPRESQPLLGTVIDGMLLLKTPEELQAERNFHTVPYMVGINKQEFGWLIPMLMSYPLSEGQLDQKTAMSLLWKSYPLVCIAKELIPEATEKYLGGTDDTVKKKDLFLDLIADVMFGVPSVIVARNHRDAGAPTYMYEFQYRPSFSSDMKPKTVIGDHGDELFSVFGAPFLKEGASEEEIRLSKMVMKFWANFARNGNPNGEGLPHWPEYNQKEGYLQIGANTQAAQKLKDKEVAFWTNLFAKKAVEKPPQ",
+        "sequence_sha256": "1423858ed1f8d2bc0ccbc7307c3de688a4f92035b9c783c1e44f7e942166cb99",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P23141"
+        ]
+      },
+      "holo_pdb": "2DQZ",
+      "ligand": "HTQ",
+      "pdb": "5A7H",
+      "source": "d3pm",
+      "source_ordinal": 347,
+      "source_score": 1.25,
+      "volume_apo": 203.0,
+      "volume_holo": 297.0
+    },
+    "5AWX:A": {
+      "accession": "P23471",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5H08",
+        "chain": "A",
+        "cluster": "3JXF_1",
+        "entity": "5H08_1",
+        "key": "5H08:A",
+        "label_chain": "A",
+        "sequence": "GPAIPIKHFPKHVADLHASSGFTEEFEEVQSCTVDLGITADSSNHPDNKHKNRYINIVAYDHSRVKLAQLAEKDGKLTDYINANYVDGYNRPKAYIAAQGPLKSTAEDFWRMIWEHNVEVIVMITNLVEKGRRKCDQYWPADGSEEYGNFLVTQKSVQVLAYYTVRNFTLRNTKIKKGSQKGRPSGRVVTQYHYTQWPDMGVPEYSLPVLTFVRKAAYAKRHAVGPVVVHCSAGVGRTGTYIVLDSMLQQIQHEGTVNIFGFLKHIRSQRNYLVQTEEQYVFIHDTLVEAILSKETEV",
+        "sequence_sha256": "8ee1432a7fe5770a6a0a5d17c753b63946c8a6036866b5f533a49399e59589d6",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P23471"
+        ]
+      },
+      "holo_pdb": "5H08",
+      "ligand": "7WL",
+      "pdb": "5AWX",
+      "source": "d3pm",
+      "source_ordinal": 352,
+      "source_score": 1.97,
+      "volume_apo": 167.0,
+      "volume_holo": 619.0
+    },
+    "5GNU:A": {
+      "accession": "Q8IWA4",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5GNR",
+        "chain": "A",
+        "cluster": "5GNR_1",
+        "entity": "5GNR_1",
+        "key": "5GNR:A",
+        "label_chain": "A",
+        "sequence": "MAEPVSPLKHFVLAKKAITAIFDQLLEFVTEGSHFVEATYKNPELDRIATEDDLVEMQGYKDKLSIIGEVLSRRHMKVAFFGRTSSGASSVINAMLWDKVLPSGIGHITNCFLSVEGTDGDKAYLMTEGSDEKKSVKTVNQLAHALHMDKDLKAGCLVRVFWPKAKCALLRDDLVLVDSPGTDVTTELDSWIDKFCLDADVFVLVANSESTLMNTEKHFFHKVNERLSKPNIFILNNRWDASASEPEYMEDVRRQHMERCLHFLVEELKVVNALEAQNRIFFVSAKEVLSARKQKAQGMPESGVALAEGFHARLQEFQNFEQIFEECISQSAVKTKFEQHTIRAKQILATVKNIMDSVNLAAEDGSGSGSGGSEIARLPKEIDQLEKIQNNSKLLRNKAVQLENELENFTKQFLPSSNEES",
+        "sequence_sha256": "0917a34f5a3e05e4663cd05a4e072b4dfc1fad26614174b616c9331c394dd8da",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q8IWA4"
+        ]
+      },
+      "holo_pdb": "5GNR",
+      "ligand": "GDP",
+      "pdb": "5GNU",
+      "source": "d3pm",
+      "source_ordinal": 605,
+      "source_score": 1.66,
+      "volume_apo": 131.0,
+      "volume_holo": 436.0
+    },
+    "5M2I:C": {
+      "accession": "P01375",
+      "chain": "C",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6OOY",
+        "chain": "A",
+        "cluster": "1A8M_1",
+        "entity": "6OOY_1",
+        "key": "6OOY:A",
+        "label_chain": "A",
+        "sequence": "VRSSSRTPSDKPVAHVVANPQAEGQLQWLNRRANALLANGVELRDNQLVVPSEGLYLIYSQVLFKGQGCPSTHVLLTHTISRIAVSYQTKVNLLSAIKSPCQRETPEGAEAKPWYEPIYLGGVFQLEKGDRLSAEINRPDYLDFAESGQVYFGIIAL",
+        "sequence_sha256": "788eca607f0924e37a17c50cf53e6f7cd09164eeccf8a2f35e0fd6d904293950",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P01375"
+        ]
+      },
+      "holo_pdb": "6OOY",
+      "ligand": "MRD",
+      "ligand_author_id": 201,
+      "pdb": "5M2I",
+      "source": "cryptobank",
+      "source_ordinal": 5218149,
+      "source_score": 1.0
+    },
+    "5NNF:A": {
+      "accession": "O60885",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6AFR",
+        "chain": "A",
+        "cluster": "1X0J_1",
+        "entity": "6AFR_1",
+        "key": "6AFR:A",
+        "label_chain": "A",
+        "sequence": "SMNPPPPETSNPNKPKRQTNQLQYLLRVVLKTLWKHQFAWPFQQPVDAVKLNLPDYYKIIKTPMDMGTIKKRLENNYYWNAQECIQDFNTMFTNCYIYNKPGDDIVLMAEALEKLFLQKINELPTEE",
+        "sequence_sha256": "fbf3f5c695a3b8c47960f7f87595ade0ba42d8f497f2c0c835fe377069f49978",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O60885"
+        ]
+      },
+      "holo_pdb": "6AFR",
+      "ligand": "9E3",
+      "ligand_author_id": 201,
+      "pdb": "5NNF",
+      "source": "cryptobank",
+      "source_ordinal": 3325827,
+      "source_score": 0.66
+    },
+    "5PZR:C": {
+      "accession": "P09467",
+      "chain": "C",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5Q03",
+        "chain": "A",
+        "cluster": "1BK4_1",
+        "entity": "5Q03_1",
+        "key": "5Q03:A",
+        "label_chain": "A",
+        "sequence": "MADQAPFDTDVNTLTRFVMEEGRKARGTGELTQLLNSLCTAVKAISSAVRKAGIAHLYGIAGSTNVTGDQVKKLDVLSNDLVMNMLKSSFATCVLVSEEDKHAIIVEPEKRGKYVVCFDPLDGSSNIDCLVSVGTIFGIYRKKSTDEPSEKDALQPGRNLVAAGYALYGSATMLVLAMDCGVNCFMLDPAIGEFILVDKDVKIKKKGKIYSLNEGYAKDFDPAVTEYIQRKKFPPDNSAPYGARYVGSMVADVHRTLVYGGIFLYPANKKSPNGKLRLLYECNPMAYVMEKAGGMATTGKEAVLDVIPTDIHQRAPVILGSPDDVLEFLKVYEKHSAQ",
+        "sequence_sha256": "55d27f7f3c37c1d0eeb65008ef1c73a709f932230bd93b116f1b3091af66cdfe",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P09467"
+        ]
+      },
+      "holo_pdb": "5Q03",
+      "ligand": "95M",
+      "pdb": "5PZR",
+      "source": "d3pm",
+      "source_ordinal": 773,
+      "source_score": 4.17,
+      "volume_apo": 259.0,
+      "volume_holo": 422.0
+    },
+    "5T44:A": {
+      "accession": "O75084",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5URV",
+        "chain": "A",
+        "cluster": "5T44_1",
+        "entity": "5URV_1",
+        "key": "5URV:A",
+        "label_chain": "A",
+        "sequence": "AGSQPYHGEKGISVPDHGFCQPISIPLCTDIAYNQTILPNLLGHTNQEDAGLEVHQFYPLVKVQCSPELRFFLCSMYAPVCTVLDQAIPPCRSLCERARQGCEALMNKFGFQWPERLRCENFPVHGAGEICVGQNTSDGGNSHHHHHH",
+        "sequence_sha256": "aa02fd4ce3bb674cf3de4d164acd703ef9a27b427bbea870e67f50e7fe9291d5",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O75084"
+        ]
+      },
+      "holo_pdb": "5URV",
+      "ligand": "NER",
+      "pdb": "5T44",
+      "source": "d3pm",
+      "source_ordinal": 192,
+      "source_score": 1.47,
+      "volume_apo": 157.0,
+      "volume_holo": 306.0
+    },
+    "6CCT:A": {
+      "accession": "Q8IVV7",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "7U3K",
+        "chain": "A",
+        "cluster": "6CCR_1",
+        "entity": "7U3K_1",
+        "key": "7U3K:A",
+        "label_chain": "A",
+        "sequence": "GSGSKFRGHQKSKGNSYDVEVVLQHVDTGNSYLCGYLKIKGLTEEYPTLTTFFEGEIISKKHPFLTRKWDADEDVDRKHWGKFLAFYQYAKSFNSDDFDYEELKNGDYVFMRWKEQFLVPDHTIKDISGASFAGFYYICFQKSAASIEGYYYHRSSEWYQSLNLTHV",
+        "sequence_sha256": "2c0e2584aae9ff60e48a48ff9b21f3f513b93e4a792718e9fd61f779b7a3cf60",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q8IVV7"
+        ]
+      },
+      "holo_pdb": "7U3K",
+      "ligand": "L73",
+      "ligand_author_id": 401,
+      "pdb": "6CCT",
+      "source": "cryptobank",
+      "source_ordinal": 5487928,
+      "source_score": 0.56
+    },
+    "6D0C:A": {
+      "accession": "Q99814",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6D09",
+        "chain": "A",
+        "cluster": "1H2K_2",
+        "entity": "6D09_1",
+        "key": "6D09:A",
+        "label_chain": "A",
+        "sequence": "GEFKGLDSKTFLSEHSMDMKFTYCDDRITELIGYHPEELLGRSAYEFYHALDSENMTKSHQNLCTKGQVVSGQYRMLAKHGGYVWLETQGTVIYNPRNLQPQCIMCVNYVLSEIEKN",
+        "sequence_sha256": "3b3c2fa7c8c6dcc90b2796ccb482af622e7494e336c30ba2cfa0f1bcb0119d60",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q99814"
+        ]
+      },
+      "holo_pdb": "6D09",
+      "ligand": "FOJ",
+      "pdb": "6D0C",
+      "source": "d3pm",
+      "source_ordinal": 855,
+      "source_score": 2.43,
+      "volume_apo": 142.0,
+      "volume_holo": 217.0
+    },
+    "6DUP:B": {
+      "accession": "O75469",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "1NRL",
+        "chain": "A",
+        "cluster": "1BSX_1",
+        "entity": "1NRL_1",
+        "key": "1NRL:A",
+        "label_chain": "A",
+        "sequence": "MKKGHHHHHHGSERTGTQPLGVQGLTEEQRMMIRELMDAQMKTFDTTFSHFKNFRLPGVLSSGCELPESLQAPSREEAAKWSQVRKDLCSLKVSLQLRGEDGSVWNYKPPADSGGKEIFSLLPHMADMSTYMFKGIISFAKVISYFRDLPIEDQISLLKGAAFELCQLRFNTVFNAETGTWECGRLSYCLEDTAGGFQQLLLEPMLKFHYMLKKLQLHEEEYVLMQAISLFSPDRPGVLQHRVVDQLQEQFAITLKSYIECNRPQPAHRFLFLKIMAMLTELRSINAQHTQRLLRIQDIHPFATPLMQELFGITGS",
+        "sequence_sha256": "98a3ecdb42c55ebd03616ac28f7c17ff5207dce285461ab2862f32bddb2a49aa",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O75469"
+        ]
+      },
+      "holo_pdb": "1NRL",
+      "ligand": "SRL",
+      "pdb": "6DUP",
+      "source": "d3pm",
+      "source_ordinal": 195,
+      "source_score": 1.0,
+      "volume_apo": 766.0,
+      "volume_holo": 939.0
+    },
+    "6IBD:A": {
+      "accession": "Q92835",
+      "chain": "A",
+      "holo_chain": "AAA",
+      "holo_construct": {
+        "apo": "8PDJ",
+        "chain": "AAA",
+        "cluster": "2YSX_1",
+        "entity": "8PDJ_1",
+        "key": "8PDJ:AAA",
+        "label_chain": "A",
+        "sequence": "SMEQPEPDMITIFIGTWNMGNAPPPKKITSWFLSKGQGKTRDDSADYIPHDIYVIGTQEDPLSEKEWLEILKHSLQEITSVTFKTVAIHTLWNIRIVVLAKPEHENRISHICTDNVKTGIANTLGNKGAVGVSFMFNGTSLGFVNSHLTSGSEKKLRRNQNYMNILRFLALGDKKLSPFNITHRFTHLFWFGDLNYRVDLPTWEAETIIQKIKQQQYADLLSHDQLLTERREQKVFLHFEEEEITFAPTYRFERLTRDKYAYTKQKATGMKYNLPSWCDRVLWKSYPLVHVVCQSYGSTSDIMTSDHSPVFATFEAGVTSQFVSKNGPGTVDSQGQIEFLRCYATLKTKSQTKFYLEFHSSCLESFVKSQEGENEEGSEGELVVKFGETLPKLKPIISDPEYLLDQHILISIKSSDSDESYGEGCIALRLEATETQLPIYTPLTHHGELTGHFQGEIKLQTSQ",
+        "sequence_sha256": "9c3055c8e31f21abdf73caaea8fcb58c638a49a5bd9742c92bf47f822d399d42",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q92835"
+        ]
+      },
+      "holo_pdb": "8PDJ",
+      "ligand": "YC5",
+      "ligand_author_id": 901,
+      "pdb": "6IBD",
+      "source": "cryptobank",
+      "source_ordinal": 4706380,
+      "source_score": 0.98
+    },
+    "6K9Y:A": {
+      "accession": "Q99536",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "6LHR",
+        "chain": "B",
+        "cluster": "4A27_1",
+        "entity": "6LHR_1",
+        "key": "6LHR:B",
+        "label_chain": "B",
+        "sequence": "GPASPPLLRCLVLTGFGGYDKVKLQSRPAAPPAPGPGQLTLRLRACGLNFADLMARQGLYDRLPPLPVTPGMEGAGVVIAVGEGVSDRKAGDRVMVLNRSGMWQEEVTVPSVQTFLIPEAMTFEEAAALLVNYITAYMVLFDFGNLQPGHSVLVHMAAGGVGMAAVQLCRTVENVTVFGTASASKHEALKENGVTHPIDYHTTDYVDEIKKISPKGVDIVMDPLGGSDTAKGYNLLKPMGKVVTYGMANLLTGPKRNLMALARTWWNQFSVTALQLLQANRAVCGFHLGYLDGEVELVSGVVARLLALYNQGHIKPHIDSVWPFEKVADAMKQMQEKKNVGKVLLVPGPEKEN",
+        "sequence_sha256": "0e71970bd53d7df0ee7b2d816724034617f71cf154e2c8ee07709a652ac95a57",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q99536"
+        ]
+      },
+      "holo_pdb": "6LHR",
+      "ligand": "NAP",
+      "pdb": "6K9Y",
+      "source": "d3pm",
+      "source_ordinal": 854,
+      "source_score": 2.35,
+      "volume_apo": 416.0,
+      "volume_holo": 815.0
+    },
+    "6L8B:B": {
+      "accession": "P37231",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5GTN",
+        "chain": "A",
+        "cluster": "1FM6_2",
+        "entity": "5GTN_1",
+        "key": "5GTN:A",
+        "label_chain": "A",
+        "sequence": "AEISSDIDQLNPESADLRALAKHLYDSYIKSFPLTKAKARAILTGKTTDKSPFVIYDMNSLMMGEDKIKFKHITPLQEQSKEVAIRIFQGCQFRSVEAVQEITEYAKSIPGFVNLDLNDQVTLLKYGVHEIIYTMLASLMNKDGVLISEGQGFMTREFLKSLRKPFGDFMEPKFEFAVKFNALELDDSDLAIFIAVIILSGDRPGLLNVKPIEDIQDNLLQALELQLKLNHPESSQLFAKLLQKMTDLRQIVTEHVQLLQVIKKTETDMSLHPLLQEIYKDLY",
+        "sequence_sha256": "6ae37491385baefa3c59ed8a469a931a69cdbf5decdc3c41cedaf158820260fc",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P37231"
+        ]
+      },
+      "holo_pdb": "5GTN",
+      "ligand": "Q35",
+      "ligand_author_id": 501,
+      "pdb": "6L8B",
+      "source": "cryptobank",
+      "source_ordinal": 3652476,
+      "source_score": 1.0
+    },
+    "6PW9:A": {
+      "accession": "Q9GZZ1",
+      "chain": "A",
+      "holo_chain": "E",
+      "holo_construct": {
+        "apo": "6WFG",
+        "chain": "E",
+        "cluster": "10GS_1",
+        "entity": "6WFG_1",
+        "key": "6WFG:E",
+        "label_chain": "C",
+        "sequence": "GSMKGSRIELGDVTPHNIKQLKRLNQVIFPVSYNDKFYKDVLEVGELAKLAYFNDIAVGAVCCRVDHSQNQKRLYIMTLGCLAPYRRLGIGTKMLNHVLNICEKDGTFDNIYLHVQISNESAIDFYRKFGFEIIETKKNYYKRIEPADAHVLQKNLKVPSGQNADVQKTDN",
+        "sequence_sha256": "dcc1b336263a816948d3c5526a449df9c97dbdb54be9d768cde61ead9fa55ff2",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q9GZZ1"
+        ]
+      },
+      "holo_pdb": "6WFG",
+      "ligand": "U3V",
+      "pdb": "6PW9",
+      "source": "d3pm",
+      "source_ordinal": 860,
+      "source_score": 3.86,
+      "volume_apo": 707.0,
+      "volume_holo": 861.0
+    },
+    "6QG8:A": {
+      "accession": "P10415",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6QGG",
+        "chain": "A",
+        "cluster": "1G5M_1",
+        "entity": "6QGG_1",
+        "key": "6QGG:A",
+        "label_chain": "A",
+        "sequence": "MSQDNREIVMKYISYKLSQRGYEWDAGDVEENRTEAPEGTESEVVHQTLRQAGDDFSLRYRRDFAEMSSQLHLTPGTAYASFATVVEELFRDGVNWGRIVAFFEFGGVMCVESVNREMSVLVDNIAAWMATYLNDHLHTWIQDNGGWDAFVELYGNNAAAESRKGQERFLEHHHHHH",
+        "sequence_sha256": "e34eb93731af34225c57275de52f0c49a5ea5cca1aaf4fcc42c92219f84f385a",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P10415"
+        ]
+      },
+      "holo_pdb": "6QGG",
+      "ligand": "J1H",
+      "ligand_author_id": 401,
+      "pdb": "6QG8",
+      "source": "cryptobank",
+      "source_ordinal": 5781421,
+      "source_score": 0.94
+    },
+    "6QGS:B": {
+      "accession": "O75608",
+      "chain": "B",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "6QGN",
+        "chain": "B",
+        "cluster": "1FJ2_1",
+        "entity": "6QGN_1",
+        "key": "6QGN:B",
+        "label_chain": "B",
+        "sequence": "GSRMSGNNMSTPLPAIVPAARKATAAVIFLHGLGDTGHGWAEAFAGIRSSHIKYICPHAPVRPVTLNMNVAMPSWFDIIGLSPDSQEDESGIKQAAENIKALIDQEVKNGIPSNRIILGGFSQGGALSLYTALTTQQKLAGVTALSCWLPLRASFPQGPIGGANRDISILQCHGDCDPLVPLMFGSLTVEKLKTLVNPANVTFKTYEGMMHSSCQQEMMDVKQFIDKLLPPID",
+        "sequence_sha256": "1c7b0dc76ee380f44666fdac34295e78b808df978dd94f1f4280dac96553ebf3",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O75608"
+        ]
+      },
+      "holo_pdb": "6QGN",
+      "ligand": "J1W",
+      "pdb": "6QGS",
+      "source": "d3pm",
+      "source_ordinal": 759,
+      "source_score": 3.94,
+      "volume_apo": 92.0,
+      "volume_holo": 425.0
+    },
+    "6QNV:A": {
+      "accession": "P24821",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "5R62",
+        "chain": "A",
+        "cluster": "1QR4_1",
+        "entity": "5R62_1",
+        "key": "5R62:A",
+        "label_chain": "A",
+        "sequence": "SMPFPKDCSQAMLNGDTTSGLYTIYLNGDKAQALEVFCDMTSDGGGWIVFLRRKNGRENFYQNWKAYAAGFGDRREEFWLGLDNLNKITAQGQYELRVDLRDHGETAFAVYDKFSVGDAKTRYKLKVEGYSGTAGDSMAYHNGRSFSTFDKDTDSAITNCALSYKGAFWYRNCHRVNLMGRYGDNNHSQGVNWFHWKGHEHSIQFAEMKLRPSNFRNLEG",
+        "sequence_sha256": "f892c13395f210c50746090290d16e25287ce05e3d0fdbd6d506be43e69f1b85",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P24821"
+        ]
+      },
+      "holo_pdb": "5R62",
+      "ligand": "RXJ",
+      "pdb": "6QNV",
+      "source": "d3pm",
+      "source_ordinal": 790,
+      "source_score": 2.02,
+      "volume_apo": 29.0,
+      "volume_holo": 52.0
+    },
+    "6TLC:A": {
+      "accession": "P40763",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6NUQ",
+        "chain": "A",
+        "cluster": "11JG_1",
+        "entity": "6NUQ_1",
+        "key": "6NUQ:A",
+        "label_chain": "A",
+        "sequence": "GQANHPTAAVVTEKQQMLEQHLQDVRKRVQDLEQKMKVVENLQDDFDFNYKTLKSQGDMQDLNGNNQSVTRQKMQQLEQMLTALDQMRRSIVSELAGLLSAMEYVQKTLTDEELADWKRRQQIACIGGPPNICLDRLENWITSLAESQLQTRQQIKKLEELQQKVSYKGDPIVQHRPMLEERIVELFRNLMKSAFVVERQPCMPMHPDRPLVIKTGVQFTTKVRLLVKFPELNYQLKIKVCIDKDSGDVAALRGSRKFNILGTNTKVMNMEESNNGSLSAEFKHLTLREQRCGNGGRANCDASLIVTEELHLITFETEVYHQGLKIDLETHSLPVVVISNICQMPNAWASILWYNMLTNNPKNVNFFTKPPIGTWDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFCKENMAGKGFSFWVWLDNIIDLVKKYILALWNEGYIMGFISKERERAILSTKPPGTFLLRFSESSKEGGVTFTWVEKDISGKTQIQSVEPYTKQQLNNMSFAEIIMGYKIMDATNILVSPLVYLYPDIPKEEAFGKYCR",
+        "sequence_sha256": "6f0fe9e97820f85f65fdb9e82624019f96941e7f93626102e541b8ced2b1eae3",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P40763"
+        ]
+      },
+      "holo_pdb": "6NUQ",
+      "ligand": "KQV",
+      "pdb": "6TLC",
+      "source": "d3pm",
+      "source_ordinal": 804,
+      "source_score": 3.13,
+      "volume_apo": 71.0,
+      "volume_holo": 102.0
+    },
+    "6U8Z:A": {
+      "accession": "Q13393",
+      "chain": "A",
+      "holo_chain": "D",
+      "holo_construct": {
+        "apo": "6OHR",
+        "chain": "D",
+        "cluster": "6OHM_1",
+        "entity": "6OHR_1",
+        "key": "6OHR:D",
+        "label_chain": "D",
+        "sequence": "GNSYRHARWWGGAIEEFIQKHGTNFLKDHRFGSYAAIQENALAKWYVNAKGYFEDVANAMEEANEEIFITDWWLSPEIFLKRPVVEGNRWRLDCILKRKAQQGVRIFIMLYKEVELALGINSEYTKRTLMRLHPNIKVMRHPDHVSSTVYLWAHHEKLVIIDQSVAFVGGIDLAYGRWDDNEHRLTDVGSGSGSGSGSGSGSGSGSGSGSHGETRFWHGKDYCNFVFKDWVQLDKPFADFIDRYSTPRMPWHDIASAVHGKAARDVARHFIQRWNFTKIMKSKYRSLSYPFLLPKSQTTAHELRYQVPGSVHANVQLLRSAADWSAGIKYHEESIHAAYVHVIENSRHYIYIENQFFISCADDKVVFNKIGDAIAQRILKAHRENQKYRVYVVIPLLPGFEGDISTGGGNALQAIMHFNYRTMCRGENSILGQLKAELGNQWINYISFCGLRTHAELEGNLVTELIYVHSKLLIADDNTVIIGSANINDRSMLGKRDSEMAVIVQDTETVPSVMDGKEYQAGRFARGLRLQCFRVVLGYLDDPSEDIQDPVSDKFFKEVWVSTAARNATIYDKVFRCLPNDEVHNLIQLRDFINKPVLAKEDPIRAEEELKKIRGFLVQFPFYFLSEESLLPSVGTKEAIVPMEVWT",
+        "sequence_sha256": "26b8e5ac5a4eacc57b6c3499ed8082a5a6dd77f4ac3521341e35da6e2b236529",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q13393"
+        ]
+      },
+      "holo_pdb": "6OHR",
+      "ligand": "MKG",
+      "pdb": "6U8Z",
+      "source": "d3pm",
+      "source_ordinal": 829,
+      "source_score": 2.02,
+      "volume_apo": 629.0,
+      "volume_holo": 1055.0
+    },
+    "6UGH:A": {
+      "accession": "O14744",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6RLL",
+        "chain": "A",
+        "cluster": "3UA3_1",
+        "entity": "6RLL_1",
+        "key": "6RLL:A",
+        "label_chain": "A",
+        "sequence": "MDYKDDDDKAAMAVGGAGGSRVSSGRDLNCVPEIADTLGAVAKQGFDFLCMPVFHPRFKREFIQEPAKNRPGPQTRSDLLLSGRDWNTLIVGKLSPWIRPDSKVEKIRRNSEAAMLQELNFGAYLGLPAFLLPLNQEDNTNLARVLTNHIHTGHHSSMFWMRVPLVAPEDLRDDIIENAPTTHTEEYSGEEKTWMWWHNFRTLCDYSKRIAVALEIGADLPSNHVIDRWLGEPIKAAILPTSIFLTNKKGFPVLSKMHQRLIFRLLKLEVQFIITGTNHHSEKEFCSYLQYLEYLSQNRPPPNAYELFAKGYEDYLQSPLQPLMDNLESQTYEVFEKDPIKYSQYQQAIYKCLLDRVPEEEKDTNVQVLMVLGAGRGPLVNASLRAAKQADRRIKLYAVEKNPNAVVTLENWQFEEWGSQVTVVSSDMREWVAPEKADIIVSELLGSFADNELSPECLDGAQHFLKDDGVSIPGEYTSFLAPISSSKLYNEVRACREKDRDPEAQFEMPYVVRLHNFHQLSAPQPCFTFSHPNRDPMIDNNRYCTLEFPVEVNTVLHGFAGYFETVLYQDITLSIRPETHSPGMFSWFPILFPIKQPITVREGQTICVRFWRCSNSKKVWYEWAVTAPVCSAIHNPTGRSYTIGL",
+        "sequence_sha256": "7d08b0ea6c1d0820e11ee888f72349823aa87a3ce5c1679037bd56841b1fc85d",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O14744"
+        ]
+      },
+      "holo_pdb": "6RLL",
+      "ligand": "K8H",
+      "pdb": "6UGH",
+      "source": "d3pm",
+      "source_ordinal": 748,
+      "source_score": 4.22,
+      "volume_apo": 321.0,
+      "volume_holo": 394.0
+    },
+    "6UUS:E": {
+      "accession": "O60896",
+      "chain": "E",
+      "holo_chain": "E",
+      "holo_construct": {
+        "apo": "8F2A",
+        "chain": "E",
+        "cluster": "2XVT_1",
+        "entity": "8F2A_1",
+        "key": "8F2A:E",
+        "label_chain": "A",
+        "sequence": "MKTIIALSYIFCLVFADYKDDDDKRAGGCNETGMLERLPLCGKAFADMMGKVDVWKWCNLSEFIVYYESFTNCTEMEANVVGCYWPNPLAQGFITGIHRQFFSNCTVDRVHLEDPPDEVLIPLIVIPVVLTVAMAGLVVWRSKRTDTLL",
+        "sequence_sha256": "3198f347eff0457dd046c967163237fa01f2d2af393208493b9a8be3cd52ba3f",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O60896"
+        ]
+      },
+      "holo_pdb": "8F2A",
+      "ligand": "NAG",
+      "ligand_author_id": 202,
+      "pdb": "6UUS",
+      "source": "cryptobank",
+      "source_ordinal": 5768887,
+      "source_score": 1.0
+    },
+    "6VO7:A": {
+      "accession": "P42336",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "9B4U",
+        "chain": "A",
+        "cluster": "1FU5_1",
+        "entity": "9B4U_1",
+        "key": "9B4U:A",
+        "label_chain": "A",
+        "sequence": "NSPHSRAMYVYPPNVESSPELPKHIYNKLDKGQIIVVIWVIVSPNNDKQKYTLKINHDCVPEQVIAEAIRKKTRSMLLSSEQLKLCVLEYQGKYILKVCGCDEYFLEKYPLSQYKYIRSCIMLGRMPNLMLMAKESLYSQLPMD",
+        "sequence_sha256": "8732469869f0dca75fabd8efb0e58ad1650caf56bb2fb49b436672541f1a3659",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P42336"
+        ]
+      },
+      "holo_pdb": "9B4U",
+      "ligand": "A1AIR",
+      "ligand_author_id": 1000,
+      "pdb": "6VO7",
+      "source": "cryptobank",
+      "source_ordinal": 5871502,
+      "source_score": 0.72
+    },
+    "6X3E:C": {
+      "accession": "P43005",
+      "chain": "C",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6S3Q",
+        "chain": "A",
+        "cluster": "31IC_1",
+        "entity": "6S3Q_1",
+        "key": "6S3Q:A",
+        "label_chain": "A",
+        "sequence": "MGKPARKGCEWKRFLKNNWVLLSTVAAVVLGITTGVLVREHRNLSTLEKFYFAFPGEILMRMLKLIILPLIISSMITGVAALDSNVSGKIGVRAVVYYFCTTLIAVILGIVLVVSIKPGVTQKVGEIARTGSTPEVSTVDAMLDLIRNMFPENLVQACFQQYKTKREEVKPPSDPEMNMTEESFTAVMTTAISKNKTKEYKIVGMYSDGINVLGLIVFCLVFGLVIGKMGEKGQILVDFFNALSDATMKIVQIIMCYMPLGILFLIAGKIIEVEDWEIFRKLGLYMATVLTGLAIHSIVILPLIYFIVVRKNPFRFAMGMAQALLTALMISSSSATLPVTFRCAEENNQVDKRITRFVLPVGATINMDGTALYEAVAAVFIAQLNDLDLGIGQIITISITATSASIGAAGVPQAGLVTMVIVLSAVGLPAEDVTLIIAVDWLLDRFRTMVNVLGDAFGTGIVEKLSKKELEQMDVSSEVNAENLYFQ",
+        "sequence_sha256": "6c3080ccfb4fff5a63871035ebcee4042e50a8ea954877517d2d4172ba8a6907",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P43005"
+        ]
+      },
+      "holo_pdb": "6S3Q",
+      "ligand": "7O9",
+      "pdb": "6X3E",
+      "source": "d3pm",
+      "source_ordinal": 805,
+      "source_score": 3.06,
+      "volume_apo": 591.0,
+      "volume_holo": 837.0
+    },
+    "6XXR:A": {
+      "accession": "Q8N8S7",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "7AKI",
+        "chain": "A",
+        "cluster": "1EVH_1",
+        "entity": "7AKI_1",
+        "key": "7AKI:A",
+        "label_chain": "A",
+        "sequence": "GSMSEQSICQARAAVMVYDDANKKWVPAGGSTGFSRVHIYHHTGNNTFRVVGRKIQDHQVVINCAIPKGLKYNQATQTFHQWRDARQVYGLNFGSKEDANVFASAMMHALEVL",
+        "sequence_sha256": "0589b879c7942719fb85c98ef71f803f20d3ada41a80e84978b873950b8c1bdb",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q8N8S7"
+        ]
+      },
+      "holo_pdb": "7AKI",
+      "ligand": "RJQ",
+      "pdb": "6XXR",
+      "source": "d3pm",
+      "source_ordinal": 848,
+      "source_score": 2.92,
+      "volume_apo": 35.0,
+      "volume_holo": 158.0
+    },
+    "6Y23:B": {
+      "accession": "Q08345",
+      "chain": "B",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6BSD",
+        "chain": "A",
+        "cluster": "2WUH_1",
+        "entity": "6BSD_1",
+        "key": "6BSD:A",
+        "label_chain": "A",
+        "sequence": "QNSVPHYAEADIVTLQGVTGGNTYAVPALPPGAVGDGPPRVDFPRSRLRFKEKLGEGQFGEVHLCEVDSPQDLVSLDFPLNVRKGHPLLVAVKILRPDATKNARNDFLKEVKIMSRLKDPNIIRLLGVCVQDDPLCMITDYMENGDLNQFLSAHQLEDKAAEGAPGDGQAAQGPTISYPMLLHVAAQIASGMRYLATLNFVHRDLATRNCLVGENFTIKIADFGMSRNLYAGDYYRVQGRAVLPIRWMAWECILMGKFTTASDVWAFGVTLWEVLMLCRAQPFGQLTDEQVIENAGEFFRDQGRQVYLSRPPACPQGLYELMLRCWSRESEQRPPFSQLHRFLAEDALNTV",
+        "sequence_sha256": "3590fab4e2607f62a6405e0943d2be393b5fd7a8d7a0b950846f5550176787da",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q08345"
+        ]
+      },
+      "holo_pdb": "6BSD",
+      "ligand": "1N1",
+      "pdb": "6Y23",
+      "source": "d3pm",
+      "source_ordinal": 823,
+      "source_score": 3.47,
+      "volume_apo": 64.0,
+      "volume_holo": 374.0
+    },
+    "7CR0:A": {
+      "accession": "O43526",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "7CR4",
+        "chain": "A",
+        "cluster": "1A68_1",
+        "entity": "7CR4_1",
+        "key": "7CR4:A",
+        "label_chain": "A",
+        "sequence": "MAGKPPKRNAFYRKLQNFLYNVLERPRGWAFIYHAYVFLLVFSCLVLSVFSTIKEYEKSSEGALYILEIVTIVVFGVEYFVRIWAAGCCCRYRGWRGRLKFARKPFCVIDIMVLIASIAVLAAGSQGNVFATSALRSLRFLQILRMIRMDRRGGTWKLLGSVVYAHSKELVTAWYIGFLCLILASFLVYLAEKGENDHFDTYADALWWGLITLTTIGYGDKYPQTWNGRLLAATFTLIGVSFFALPAGILGSGFALKVQEQHRQKHFEKRRNPAAGLIQSAWRFYATNLSRTDLHSTWQYYERTVTVPMYSSQTQTYGASRLIPPLNQLELLRNLKSKSGLAFRKDPPPEPSPSKGSPCRGPLCGCCPGRSSQKVSLKDRVFSSPRGVAAKGKGSPQAQTVRRSPSADQSLEDSPSKVPKSWSFGDRSRARQAFRIKGAASRQNSEEASLPGEDIVDDKSCPCEFVTEDLTPGLKVSIRAVCVMRFLVSKRKFKESLRPYDVMDVIEQYSAGHLDMLSRIKSLQSRVDQIVGRGPAITDKDRTKGPAEAELPEDPSMMGRLGKVEKQVLSMEKKLDFLVNIYMQRMGIPPTETEAYFGAKEPEPAPPYHSPEDSREHVDRHGCIVKIVRSSSSTGQKNFSVEGGSSGGWSHPQFEK",
+        "sequence_sha256": "5608085d2a410eb9f3706396a524dfb91c41c958a7147deeb5f0c44307508d5d",
+        "source": "d3pm",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "O43526"
+        ]
+      },
+      "holo_pdb": "7CR4",
+      "ligand": "GB9",
+      "pdb": "7CR0",
+      "source": "d3pm",
+      "source_ordinal": 754,
+      "source_score": 3.25,
+      "volume_apo": 12.0,
+      "volume_holo": 230.0
+    },
+    "7FYA:A": {
+      "accession": "P07148",
+      "chain": "A",
+      "holo_chain": "C",
+      "holo_construct": {
+        "apo": "7G0W",
+        "chain": "C",
+        "cluster": "1EAL_1",
+        "entity": "7G0W_1",
+        "key": "7G0W:C",
+        "label_chain": "C",
+        "sequence": "GSHMSFSGKYQLQSQENFEAFMKAIGLPEELIQKGKDIKGVSEIVQNGKHFKFTITAGSKVIQNEFTVGEECELETMTGEKVKTVVQLEGDNKLVTTFKNIKSVTELNGDIITNTMTLGDIVFKRISKRI",
+        "sequence_sha256": "2fc76506bf2706c4caca0307e07c91828b38c948fcbdcf52d2234bf786e74902",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P07148"
+        ]
+      },
+      "holo_pdb": "7G0W",
+      "ligand": "BEN",
+      "ligand_author_id": 202,
+      "pdb": "7FYA",
+      "source": "cryptobank",
+      "source_ordinal": 5368922,
+      "source_score": 1.0
+    },
+    "7QFT:A": {
+      "accession": "Q92876",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6QHB",
+        "chain": "A",
+        "cluster": "1AO5_1",
+        "entity": "6QHB_1",
+        "key": "6QHB:A",
+        "label_chain": "A",
+        "sequence": "LVHGGPCDKTSHPYQAALYTSGHLLCGGVLIHPLWVLTAAHCKKPNLQVFLGKHNLGQQESSQEQSSVVRAVIHPDYDAASHDQDIMLLRLARPAKLSELIQPLPLERDCSAQTTSCHILGWGKTADGDFPDTIQCAYIHLVSREECEHAYPGQITQNMLCAGDEKYGKDSCQGDSGGPLVCGDHLRGLVSWGNIPCGSKEKPGVYTNVCRYTNWIQKTIQAK",
+        "sequence_sha256": "e970c09d175190a5df0d30ad48470b43b6e21448c5959d4517d84ce05dc632df",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q92876"
+        ]
+      },
+      "holo_pdb": "6QHB",
+      "ligand": "J2W",
+      "ligand_author_id": 301,
+      "pdb": "7QFT",
+      "source": "cryptobank",
+      "source_ordinal": 5552448,
+      "source_score": 1.0
+    },
+    "8HMX:A": {
+      "accession": "P61964",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6U8L",
+        "chain": "A",
+        "cluster": "10TC_1",
+        "entity": "6U8L_1",
+        "key": "6U8L:A",
+        "label_chain": "A",
+        "sequence": "VKPNYALKFTLAGHTKAVSSVKFSPNGEWLASSSADKLIKIWGAYDGKFEKTISGHKLGISDVAWSSDSNLLVSASDDKTLKIWDVSSGKCLKTLKGHSNYVFCCNFNPQSNLIVSGSFDESVRIWDVKTGKCLKTLPAHSDPVSAVHFNRDGSLIVSSSYDGLCRIWDTASGQCLKTLIDDDNPPVSFVKFSPNGKYILAATLDNTLKLWDYSKGKCLKTYTGHKNEKYCIFANFSVTGGKWIVSGSEDNLVYIWNLQTKEIVQKLQGHTDVVISTACHPTENIIASAALENDKTIKLWKSDC",
+        "sequence_sha256": "4c5802bc11cc5b7f44d46300892a69aab5ae957cde8e1acb6ac683003f05de91",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P61964"
+        ]
+      },
+      "holo_pdb": "6U8L",
+      "ligand": "Q1S",
+      "ligand_author_id": 402,
+      "pdb": "8HMX",
+      "source": "cryptobank",
+      "source_ordinal": 4023595,
+      "source_score": 0.67
+    },
+    "8PI4:A": {
+      "accession": "P01308",
+      "chain": "A",
+      "holo_chain": "D",
+      "holo_construct": {
+        "apo": "8PI5",
+        "chain": "D",
+        "cluster": "1A7F_1",
+        "entity": "8PI5_1",
+        "key": "8PI5:D",
+        "label_chain": "B",
+        "sequence": "FVNQHLCGSHLVEALYLVCGERGFFYTPKAMKGIVEQCCTSICSLYQLENYCN",
+        "sequence_sha256": "f1a76b189c1291b4fd316be155e4017010ce1296ebf6cfec682ce6ee6cd60e14",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P01308"
+        ]
+      },
+      "holo_pdb": "8PI5",
+      "ligand": "RCO",
+      "ligand_author_id": 103,
+      "pdb": "8PI4",
+      "source": "cryptobank",
+      "source_ordinal": 5889126,
+      "source_score": 0.97
+    },
+    "8PQK:A": {
+      "accession": "P16234",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "8PQH",
+        "chain": "A",
+        "cluster": "11UE_1",
+        "entity": "8PQH_1",
+        "key": "8PQH:A",
+        "label_chain": "A",
+        "sequence": "KQKPRYEIRWRVIESISPDGHEYIYVDPMQLPYDSRWEFPRDGLVLGRVLGSGAFGKVVEGTAYGLSRSQPVMKVAVKMLKPTARSSEKQALMSELKIMTHLGPHLNIVNLLGACTKSGPIYIIIEYCFYGDLVNYLHKNRDSFLSHKKKSMLDSEVKNLLSDDNSEGLTLLDLLSFTYQVARGMEFLASKNCVHRDLAARNVLLAQGKIVKICDFGLARDIMHDSNYVSKGSTFLPVKWMAPESIFDNLYTTLSDVWSYGILLWEIFSLGGTPYPGMMVDSTFYNKIKSGYRMAKPDHATSEVYEIMVKCWNSEPEKRPSFYHLSEIVENLLPGQYKKSYEKIHLDFLKSD",
+        "sequence_sha256": "5964d558838e389ea146c5cf94e6b4b59d743656d364eba84b01f570aecc2d81",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P16234"
+        ]
+      },
+      "holo_pdb": "8PQH",
+      "ligand": "PEG",
+      "ligand_author_id": 1002,
+      "pdb": "8PQK",
+      "source": "cryptobank",
+      "source_ordinal": 5705933,
+      "source_score": 1.0
+    },
+    "8QR1:I": {
+      "accession": "Q9Y265",
+      "chain": "I",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "2C9O",
+        "chain": "A",
+        "cluster": "29JR_1",
+        "entity": "2C9O_1",
+        "key": "2C9O:A",
+        "label_chain": "A",
+        "sequence": "MKIEEVKSTTKTQRIASHSHVKGLGLDESGLAKQAASGLVGQENAREACGVIVELIKSKKMAGRAVLLAGPPGTGKTALALAIAQELGSKVPFCPMVGSEVYSTEIKKTEVLMENFRRAIGLRIKETKEVYEGEVTELTPCETENPMGGYGKTISHVIIGLKTAKGTKQLKLDPSIFESLQKERVEAGDVIYIEANSGAVKRQGRCDTYATEFDLEAEEYVPLPKGDVHKKKEIIQDVTLHDLDVANARPQGGQDILSMMGQLMKPKKTEITDKLRGEINKVVNKYIDQGIAELVPGVLFVDEVHMLDIECFTYLHRALESSIAPIVIFASNRGNCVIRGTEDITSPHGIPLDLLDRVMIIRTMLYTPQEMKQIIKIRAQTEGINISEEALNHLGEIGTKTTLRYSVQLLTPANLLAKINGKDSIEKEHVEEISELFYDAKSSAKILADQQDKYMK",
+        "sequence_sha256": "081c4d17fb8ac34f1390d9083195ce614a70747707cdff2588334a50d8c85144",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q9Y265"
+        ]
+      },
+      "holo_pdb": "2C9O",
+      "ligand": "ADP",
+      "ligand_author_id": 1450,
+      "pdb": "8QR1",
+      "source": "cryptobank",
+      "source_ordinal": 5404183,
+      "source_score": 0.73
+    },
+    "8RO8:A": {
+      "accession": "Q14683",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "8ROA",
+        "chain": "A",
+        "cluster": "2WD5_1",
+        "entity": "8ROA_1",
+        "key": "8ROA:A",
+        "label_chain": "A",
+        "sequence": "MGFLKLIEIENFKSYKGRQIIGPFQRFTAIIGPNGSGKSNLMDAISFVLGEKTSNLRVKTLRDLIHGAPVGKPAANRAFVSMVYSEEGAEDRTFARVIVGGSSEYKINNKVVQLHEYSEELEKLGILIKARNFLVFQGAVESIAMKNPKERTALFEEISRSGELAQEYDKRKKEMVKAEEDTQFNYHRKKNIAAERKEAKESSKHPTSLVPRGSDAQAEEEIKQEMNTLQQKLNEQQSVLQRIAAPNMKAMEKLESVRDKFQETSDEFEAARKRAKKAKQAFEQIKKERFDRFNACFESVATNIDEIYKALSRNSSAQAFLGPENPEEPYLDGINYNCVAPGKRFRPMDNLSGGEKTVAALALLFAIHSYKPAPFFVLDQIDAALDNTNIGKVANYIKEQSTCNFQAIVISLKEEFYTKAESLIGVYPEQGDCVISKVLTFDLTKYPDANPNPNEQ",
+        "sequence_sha256": "2983313966f545306d9fecb5057e537b03b978329a74f4040c9327d97387909b",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q14683"
+        ]
+      },
+      "holo_pdb": "8ROA",
+      "ligand": "ADP",
+      "ligand_author_id": 2000,
+      "pdb": "8RO8",
+      "source": "cryptobank",
+      "source_ordinal": 5793186,
+      "source_score": 0.67
+    },
+    "9B05:A": {
+      "accession": "P12532",
+      "chain": "A",
+      "holo_chain": "B",
+      "holo_construct": {
+        "apo": "9B14",
+        "chain": "B",
+        "cluster": "1BG0_1",
+        "entity": "9B14_1",
+        "key": "9B14:B",
+        "label_chain": "B",
+        "sequence": "MGSSHHHHHHSSGLVPRGSHMENLYFQGAASERRRLYPPSAEYPDLRKHNNCMASHLTPAVYARLCDKTTPTGWTLDQCIQTGVDNPGHPFIKTVGMVAGDEETYEVFADLFDPVIQERHNGYDPRTMKHTTDLDASKIRSGYFDERYVLSSRVRTGRSIRGLSLPPACTRAERREVERVVVDALSGLKGDLAGRYYRLSEMTEAEQQQLIDDHFLFDKPVSPLLTAAGMARDWPDARGIWHNNEKSFLIWVNEEDHTRVISMEKGGNMKRVFERFCRGLKEVERLIQERGWEFMWNERLGYILTCPSNLGTGLRAGVHIKLPLLSKDSRFPKILENLRLQKRGTGGVDTAATGGVFDISNLDRLGKSEVELVQLVIDGVNYLIDCERRLERGQDIRIPTPVIHTKHGSSDYKDDDDK",
+        "sequence_sha256": "9a81596878a2a07db35af604bcda5ad2a4ba354092fec553f684fc4ef08372e1",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P12532"
+        ]
+      },
+      "holo_pdb": "9B14",
+      "ligand": "ADP",
+      "ligand_author_id": 402,
+      "pdb": "9B05",
+      "source": "cryptobank",
+      "source_ordinal": 5705473,
+      "source_score": 0.67
+    },
+    "9C54:A": {
+      "accession": "P17706",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "9C56",
+        "chain": "A",
+        "cluster": "1L8K_1",
+        "entity": "9C56_1",
+        "key": "9C56:A",
+        "label_chain": "A",
+        "sequence": "GMPTTIEREFEELDTQRRWQPLYLEIRNESHDYPHRVAKFPENRNRNRYRDVSPYDHSRVKLQNAENDYINASLVDIEEAQRSYILTQGPLPNTCCHFWLMVWQQKTKAVVMLNRIVEKESVKCAQYWPTDDQEMLFKETGFSVKLLSEDVKSYYTVHLLQLENINSGETRTISHFHYTTWPDFGVPESPASFLNFLFKVRESGSLNPDHGPAVIHCSAGIGRSGTFSLVDTCLVLMEKGDDINIKQVLLNMRKYRMGLIQTPDQLRFSYMAIIEGAKCIKGDSSIQKRWKELSKEDLSPAFDHSPNKIMTEKYN",
+        "sequence_sha256": "1159519fb0dff4812a9d8f05a7611e9c7cb221b5da6f895d2419bfec664aed62",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P17706"
+        ]
+      },
+      "holo_pdb": "9C56",
+      "ligand": "FRJ",
+      "ligand_author_id": 401,
+      "pdb": "9C54",
+      "source": "cryptobank",
+      "source_ordinal": 5746616,
+      "source_score": 0.98
+    },
+    "9EUU:A": {
+      "accession": "P37840",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "7YNF",
+        "chain": "A",
+        "cluster": "10XU_1",
+        "entity": "7YNF_1",
+        "key": "7YNF:A",
+        "label_chain": "A",
+        "sequence": "MDVFMKGLSKAKEGVVAAAEKTKQGVAEAAGKTKEGVLYVGSKTKEGVVHGVATVAEKTKEQVTNVGGAVVTGVTAVAQKTVEGAGSIAAATGFVKKDQLGKNEEGAPQEGILEDMPVDPDNEAYEMPSEEGYQDYEPEA",
+        "sequence_sha256": "9a06387610edd099466d614941c42a433f444feb6a8f25375bb0b6ad8ec9c6f4",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P37840"
+        ]
+      },
+      "holo_pdb": "7YNF",
+      "ligand": "V79",
+      "ligand_author_id": 201,
+      "pdb": "9EUU",
+      "source": "cryptobank",
+      "source_ordinal": 4119410,
+      "source_score": 0.77
+    },
+    "9IMW:A": {
+      "accession": "P07900",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "4HY6",
+        "chain": "A",
+        "cluster": "13DW_1",
+        "entity": "4HY6_1",
+        "key": "4HY6:A",
+        "label_chain": "A",
+        "sequence": "DQPMEEEEVETFAFQAEIAQLMSLIINTFYSNKEIFLRELISNSSDALDKIRYESLTDPSKLDSGKELHINLIPNKQDRTLTIVDTGIGMTKADLINNLGTIAKSGTKAFMEALQAGADISMIGQFGVGFYSAYLVAEKVTVITKHNDDEQYAWESSAGGSFTVRTDTGEPMGRGTKVILHLKEDQTEYLEERRIKEIVKKHSQFIGYPITLFVEKERDKEVSDDEAE",
+        "sequence_sha256": "8877a90953adda17977771e3a7b635edf36517a4bfa61dcaaa4645d4092cb950",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "P07900"
+        ]
+      },
+      "holo_pdb": "4HY6",
+      "ligand": "FJ1",
+      "ligand_author_id": 501,
+      "pdb": "9IMW",
+      "source": "cryptobank",
+      "source_ordinal": 3341565,
+      "source_score": 0.79
+    },
+    "9IWJ:A": {
+      "accession": "Q07869",
+      "chain": "A",
+      "holo_chain": "A",
+      "holo_construct": {
+        "apo": "6KBA",
+        "chain": "A",
+        "cluster": "1FM6_2",
+        "entity": "6KBA_1",
+        "key": "6KBA:A",
+        "label_chain": "A",
+        "sequence": "GSHMTADLKSLAKRIYEAYLKNFNMNKVKARVILSGKASNNPPFVIHDMETLCMAEKTLVAKLVANGIQNKEAEVRIFHCCQCTSVETVTELTEFAKAIPGFANLDLNDQVTLLKYGVYEAIFAMLSSVMNKDGMLVAYGNGFITREFLKSLRKPFCDIMEPKFDFAMKFNALELDDSDISLFVAAIICCGDRPGLLNVGHIEKMQEGIVHVLRLHLQSNHPDDIFLFPKLLQKMADLRQLVTEHAQLVQIIKKTESDAALHPLLQEIYRDMY",
+        "sequence_sha256": "92087d2435e9ebbd3fcb6bc2377eaa52c2281a3887c3c573777e6dac017b242a",
+        "source": "cryptobank",
+        "split": "test",
+        "taxonomy": [
+          9606
+        ],
+        "uniprot": [
+          "Q07869"
+        ]
+      },
+      "holo_pdb": "6KBA",
+      "ligand": "WY1",
+      "ligand_author_id": 502,
+      "pdb": "9IWJ",
+      "source": "cryptobank",
+      "source_ordinal": 4898123,
+      "source_score": 0.97
+    }
+  }
+}
