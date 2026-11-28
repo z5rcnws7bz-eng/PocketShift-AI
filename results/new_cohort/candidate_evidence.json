@@ -1,0 +1,305 @@
+{
+  "coordinate_manifest": {
+    "7I7Y": {
+      "sha256": "703abb096224b1e8f8f9b782e3dbbad7094a5a0cfc6601cf3f40223c8e4549bf",
+      "url": "https://files.rcsb.org/download/7I7Y.cif.gz"
+    },
+    "8HZY": {
+      "sha256": "52e506f8dae1e4c3084bef46d87b0a2ea0e93b70b7853ccbed9b5abf65de1ef8",
+      "url": "https://files.rcsb.org/download/8HZY.cif.gz"
+    },
+    "8R9A": {
+      "sha256": "1d1f778cce5857d141f12b8468ac977bb92afd25074bdf581703ac7c6fb63c26",
+      "url": "https://files.rcsb.org/download/8R9A.cif.gz"
+    },
+    "8VRN": {
+      "sha256": "760a9bf92ae1125d2db0954d1fff8deaf0bf83347bd55443362efd563adf9583",
+      "url": "https://files.rcsb.org/download/8VRN.cif.gz"
+    },
+    "8XXU": {
+      "sha256": "10c3d4ac1a338d14607df945c36dd9b5a35c125e8df998280d34da42ec896c80",
+      "url": "https://files.rcsb.org/download/8XXU.cif.gz"
+    },
+    "9C9C": {
+      "sha256": "8e07a3a753ca08497bf44f9bb4e12a40297d748c88151ebab4db2b31ceffbebb",
+      "url": "https://files.rcsb.org/download/9C9C.cif.gz"
+    },
+    "9CX8": {
+      "sha256": "893f29e3ee9c178417b28f08113f19a3ae30e19264981590c1bb771fbb41d5c4",
+      "url": "https://files.rcsb.org/download/9CX8.cif.gz"
+    },
+    "9D5F": {
+      "sha256": "67bca6ed54af1598d621b002c18d47a1d643d8abb1fcdc29137c25d3763633c7",
+      "url": "https://files.rcsb.org/download/9D5F.cif.gz"
+    },
+    "9EFQ": {
+      "sha256": "535d3196281d6a9da96919ec31211c639ff09f85242fde638d89316e578782a1",
+      "url": "https://files.rcsb.org/download/9EFQ.cif.gz"
+    },
+    "9GU8": {
+      "sha256": "4d3912fcab08e1ee6ac32a0a3d0ccebebf04aa2bd149bae2baf679ff73e5fb78",
+      "url": "https://files.rcsb.org/download/9GU8.cif.gz"
+    },
+    "9HIB": {
+      "sha256": "41023fbf92983525fd7bb72b5f5b52f8672bd236a1275288d3704613e4ba13a8",
+      "url": "https://files.rcsb.org/download/9HIB.cif.gz"
+    },
+    "9HVE": {
+      "sha256": "1cca4bac793004c0af14863fb2db1e550693d282228713e7cecec3b1ada27308",
+      "url": "https://files.rcsb.org/download/9HVE.cif.gz"
+    },
+    "9I9G": {
+      "sha256": "13f699990e6c7df62651d8e73f7c133aec5f8f25c9994c9f3d544e7416e4e117",
+      "url": "https://files.rcsb.org/download/9I9G.cif.gz"
+    },
+    "9IFK": {
+      "sha256": "2afbe877c2e74a020b1002efd6c47bd251ae0644613b304f4de8443477bef200",
+      "url": "https://files.rcsb.org/download/9IFK.cif.gz"
+    },
+    "9K53": {
+      "sha256": "cd4fd0c4f65e6c30a715a0183ebc48de4ac869e1c9dbd260d503ebf25f0f81da",
+      "url": "https://files.rcsb.org/download/9K53.cif.gz"
+    },
+    "9L92": {
+      "sha256": "6cacb3d12615351b96823a9ed22b7990872f58019f02304644beca465c2792b9",
+      "url": "https://files.rcsb.org/download/9L92.cif.gz"
+    },
+    "9LIO": {
+      "sha256": "ebb57114a9fe63ca81e2543fb0a7459fb454dc5be83986521116d39145c47f04",
+      "url": "https://files.rcsb.org/download/9LIO.cif.gz"
+    },
+    "9M1J": {
+      "sha256": "16ca9fda5bc0be6c80c7e11d08edb450ca2f9380bae421faeed903c19e103ae9",
+      "url": "https://files.rcsb.org/download/9M1J.cif.gz"
+    },
+    "9MHB": {
+      "sha256": "82b3af3bccab023aef32aebe2604070b77f16fd385c1e29277435cc2f0fd2211",
+      "url": "https://files.rcsb.org/download/9MHB.cif.gz"
+    },
+    "9N4C": {
+      "sha256": "8d6ea323a1eb623c345c07f765add913a342f372f3baa461fff2f0015e9a5399",
+      "url": "https://files.rcsb.org/download/9N4C.cif.gz"
+    },
+    "9NKG": {
+      "sha256": "1076e60d707770fcba67fcc4b85aee1ccdbb77f5856dad7096c61e72c36dce3d",
+      "url": "https://files.rcsb.org/download/9NKG.cif.gz"
+    },
+    "9RGD": {
+      "sha256": "2e1d9994738173ae833b871a93568fc6a6e8f487118913ea0c362dd784b21481",
+      "url": "https://files.rcsb.org/download/9RGD.cif.gz"
+    },
+    "9TFD": {
+      "sha256": "2d72c8ea0ad6d2483eadf279ddf7448f3b2e680348a848d96acf79b4a4f82b72",
+      "url": "https://files.rcsb.org/download/9TFD.cif.gz"
+    }
+  },
+  "domain_rows": {
+    "7I7Y:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "7I7Y:A",
+      "observed_residues": 327,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8HZY:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8HZY:A",
+      "observed_residues": 462,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8R9A:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8R9A:A",
+      "observed_residues": 285,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8VRN:E": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8VRN:E",
+      "observed_residues": 333,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "8XXU:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "8XXU:A",
+      "observed_residues": 316,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9C9C:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9C9C:B",
+      "observed_residues": 189,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9CX8:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9CX8:A",
+      "observed_residues": 291,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9D5F:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9D5F:A",
+      "observed_residues": 271,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9EFQ:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9EFQ:B",
+      "observed_residues": 373,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9GU8:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9GU8:B",
+      "observed_residues": 162,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9HIB:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9HIB:A",
+      "observed_residues": 505,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9HVE:O": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9HVE:O",
+      "observed_residues": 460,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9I9G:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9I9G:A",
+      "observed_residues": 167,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9IFK:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9IFK:A",
+      "observed_residues": 169,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9K53:E": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9K53:E",
+      "observed_residues": 389,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9L92:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9L92:A",
+      "observed_residues": 206,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9LIO:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9LIO:A",
+      "observed_residues": 344,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9M1J:G": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9M1J:G",
+      "observed_residues": 184,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9MHB:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9MHB:A",
+      "observed_residues": 337,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9N4C:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9N4C:A",
+      "observed_residues": 179,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9NKG:C": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9NKG:C",
+      "observed_residues": 389,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9RGD:B": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9RGD:B",
+      "observed_residues": 344,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    },
+    "9TFD:A": {
+      "classified_observed_residues": 0,
+      "entry_response": false,
+      "key": "9TFD:A",
+      "observed_residues": 291,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "split": "test",
+      "superfamilies": {}
+    }
+  }
+}

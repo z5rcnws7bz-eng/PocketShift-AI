@@ -1,0 +1,1956 @@
+[
+  {
+    "alignment_name": "domain001",
+    "anchor": "1BHS:A",
+    "domain": "1bhsA00",
+    "observed_residues": 284,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        284
+      ]
+    ],
+    "superfamily": "3.40.50.720"
+  },
+  {
+    "alignment_name": "domain002",
+    "anchor": "1D7K:B",
+    "domain": "1d7kB01",
+    "observed_residues": 133,
+    "partition": "train",
+    "segments": [
+      [
+        29,
+        39
+      ],
+      [
+        274,
+        403
+      ]
+    ],
+    "superfamily": "2.40.37.10"
+  },
+  {
+    "alignment_name": "domain003",
+    "anchor": "1D7K:B",
+    "domain": "1d7kB02",
+    "observed_residues": 234,
+    "partition": "train",
+    "segments": [
+      [
+        40,
+        273
+      ]
+    ],
+    "superfamily": "3.20.20.10"
+  },
+  {
+    "alignment_name": "domain004",
+    "anchor": "1E3G:A",
+    "domain": "1e3gA00",
+    "observed_residues": 250,
+    "partition": "train",
+    "segments": [
+      [
+        13,
+        262
+      ]
+    ],
+    "superfamily": "1.10.565.10"
+  },
+  {
+    "alignment_name": "domain005",
+    "anchor": "1EFH:B",
+    "domain": "1efhB00",
+    "observed_residues": 282,
+    "partition": "validation",
+    "segments": [
+      [
+        4,
+        287
+      ]
+    ],
+    "superfamily": "3.40.50.300"
+  },
+  {
+    "alignment_name": "domain006",
+    "anchor": "1FDP:A",
+    "domain": "1fdpA01",
+    "observed_residues": 114,
+    "partition": "validation",
+    "segments": [
+      [
+        9,
+        19
+      ],
+      [
+        115,
+        224
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain007",
+    "anchor": "1FDP:A",
+    "domain": "1fdpA02",
+    "observed_residues": 105,
+    "partition": "validation",
+    "segments": [
+      [
+        20,
+        114
+      ],
+      [
+        225,
+        234
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain008",
+    "anchor": "1G1O:D",
+    "domain": "1g1oD00",
+    "observed_residues": 116,
+    "partition": "train",
+    "segments": [
+      [
+        10,
+        125
+      ]
+    ],
+    "superfamily": "2.60.40.180"
+  },
+  {
+    "alignment_name": "domain009",
+    "anchor": "1J8F:C",
+    "domain": "1j8fC02",
+    "observed_residues": 110,
+    "partition": "train",
+    "segments": [
+      [
+        57,
+        112
+      ],
+      [
+        154,
+        207
+      ]
+    ],
+    "superfamily": "3.30.1600.10"
+  },
+  {
+    "alignment_name": "domain010",
+    "anchor": "1J8F:C",
+    "domain": "1j8fC01",
+    "observed_residues": 192,
+    "partition": "train",
+    "segments": [
+      [
+        21,
+        56
+      ],
+      [
+        113,
+        153
+      ],
+      [
+        208,
+        322
+      ]
+    ],
+    "superfamily": "3.40.50.1220"
+  },
+  {
+    "alignment_name": "domain011",
+    "anchor": "1JLH:A",
+    "domain": "1jlhA03",
+    "observed_residues": 41,
+    "partition": "train",
+    "segments": [
+      [
+        516,
+        556
+      ]
+    ],
+    "superfamily": "1.10.1390.10"
+  },
+  {
+    "alignment_name": "domain012",
+    "anchor": "1JLH:A",
+    "domain": "1jlhA01",
+    "observed_residues": 319,
+    "partition": "train",
+    "segments": [
+      [
+        2,
+        99
+      ],
+      [
+        295,
+        515
+      ]
+    ],
+    "superfamily": "3.40.50.10490"
+  },
+  {
+    "alignment_name": "domain013",
+    "anchor": "1JLH:A",
+    "domain": "1jlhA02",
+    "observed_residues": 195,
+    "partition": "train",
+    "segments": [
+      [
+        100,
+        294
+      ]
+    ],
+    "superfamily": "3.40.50.10490"
+  },
+  {
+    "alignment_name": "domain014",
+    "anchor": "1LUG:A",
+    "domain": "1lugA00",
+    "observed_residues": 259,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        259
+      ]
+    ],
+    "superfamily": "3.10.200.10"
+  },
+  {
+    "alignment_name": "domain015",
+    "anchor": "1MUF:A",
+    "domain": "1mufA02",
+    "observed_residues": 144,
+    "partition": "validation",
+    "segments": [
+      [
+        114,
+        257
+      ]
+    ],
+    "superfamily": "2.170.270.10"
+  },
+  {
+    "alignment_name": "domain016",
+    "anchor": "1MUF:A",
+    "domain": "1mufA01",
+    "observed_residues": 113,
+    "partition": "validation",
+    "segments": [
+      [
+        1,
+        113
+      ]
+    ],
+    "superfamily": "2.20.110.10"
+  },
+  {
+    "alignment_name": "domain017",
+    "anchor": "1NKO:A",
+    "domain": "1nkoA00",
+    "observed_residues": 121,
+    "partition": "validation",
+    "segments": [
+      [
+        3,
+        129
+      ]
+    ],
+    "superfamily": "2.60.40.10"
+  },
+  {
+    "alignment_name": "domain018",
+    "anchor": "1NN6:A",
+    "domain": "1nn6A01",
+    "observed_residues": 114,
+    "partition": "validation",
+    "segments": [
+      [
+        5,
+        14
+      ],
+      [
+        110,
+        215
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain019",
+    "anchor": "1NN6:A",
+    "domain": "1nn6A02",
+    "observed_residues": 107,
+    "partition": "validation",
+    "segments": [
+      [
+        15,
+        109
+      ],
+      [
+        216,
+        227
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain020",
+    "anchor": "1OS2:B",
+    "domain": "1os2B00",
+    "observed_residues": 165,
+    "partition": "validation",
+    "segments": [
+      [
+        1,
+        165
+      ]
+    ],
+    "superfamily": "3.40.390.10"
+  },
+  {
+    "alignment_name": "domain021",
+    "anchor": "1S8C:C",
+    "domain": "1s8cC00",
+    "observed_residues": 214,
+    "partition": "validation",
+    "segments": [
+      [
+        10,
+        223
+      ]
+    ],
+    "superfamily": "1.20.910.10"
+  },
+  {
+    "alignment_name": "domain022",
+    "anchor": "1T9R:A",
+    "domain": "1t9rA00",
+    "observed_residues": 301,
+    "partition": "validation",
+    "segments": [
+      [
+        25,
+        353
+      ]
+    ],
+    "superfamily": "1.10.1300.10"
+  },
+  {
+    "alignment_name": "domain023",
+    "anchor": "1TQN:A",
+    "domain": "1tqnA00",
+    "observed_residues": 468,
+    "partition": "train",
+    "segments": [
+      [
+        7,
+        478
+      ]
+    ],
+    "superfamily": "1.10.630.10"
+  },
+  {
+    "alignment_name": "domain024",
+    "anchor": "1U4P:A",
+    "domain": "1u4pA00",
+    "observed_residues": 67,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        67
+      ]
+    ],
+    "superfamily": "2.40.50.40"
+  },
+  {
+    "alignment_name": "domain025",
+    "anchor": "1YS0:A",
+    "domain": "1ys0A00",
+    "observed_residues": 171,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        175
+      ]
+    ],
+    "superfamily": "3.40.250.10"
+  },
+  {
+    "alignment_name": "domain026",
+    "anchor": "1Z7G:D",
+    "domain": "1z7gD00",
+    "observed_residues": 202,
+    "partition": "train",
+    "segments": [
+      [
+        4,
+        217
+      ]
+    ],
+    "superfamily": "3.40.50.2020"
+  },
+  {
+    "alignment_name": "domain027",
+    "anchor": "1ZN9:A",
+    "domain": "1zn9A00",
+    "observed_residues": 179,
+    "partition": "train",
+    "segments": [
+      [
+        2,
+        180
+      ]
+    ],
+    "superfamily": "3.40.50.2020"
+  },
+  {
+    "alignment_name": "domain028",
+    "anchor": "2B23:B",
+    "domain": "2b23B00",
+    "observed_residues": 233,
+    "partition": "train",
+    "segments": [
+      [
+        8,
+        250
+      ]
+    ],
+    "superfamily": "1.10.565.10"
+  },
+  {
+    "alignment_name": "domain029",
+    "anchor": "2CL3:A",
+    "domain": "2cl3A01",
+    "observed_residues": 188,
+    "partition": "validation",
+    "segments": [
+      [
+        38,
+        230
+      ]
+    ],
+    "superfamily": "3.90.79.10"
+  },
+  {
+    "alignment_name": "domain030",
+    "anchor": "2E3M:A",
+    "domain": "2e3mA00",
+    "observed_residues": 237,
+    "partition": "train",
+    "segments": [
+      [
+        19,
+        255
+      ]
+    ],
+    "superfamily": "3.30.530.20"
+  },
+  {
+    "alignment_name": "domain031",
+    "anchor": "2EXX:B",
+    "domain": "2exxB01",
+    "observed_residues": 193,
+    "partition": "train",
+    "segments": [
+      [
+        11,
+        160
+      ],
+      [
+        196,
+        222
+      ],
+      [
+        274,
+        289
+      ]
+    ],
+    "superfamily": "3.40.50.720"
+  },
+  {
+    "alignment_name": "domain032",
+    "anchor": "2EXX:B",
+    "domain": "2exxB02",
+    "observed_residues": 86,
+    "partition": "train",
+    "segments": [
+      [
+        161,
+        195
+      ],
+      [
+        223,
+        273
+      ],
+      [
+        290,
+        303
+      ]
+    ],
+    "superfamily": "3.90.25.10"
+  },
+  {
+    "alignment_name": "domain033",
+    "anchor": "2FIM:A",
+    "domain": "2fimA00",
+    "observed_residues": 224,
+    "partition": "train",
+    "segments": [
+      [
+        25,
+        270
+      ]
+    ],
+    "superfamily": "3.20.90.10"
+  },
+  {
+    "alignment_name": "domain034",
+    "anchor": "2FRS:B",
+    "domain": "2frsB00",
+    "observed_residues": 133,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        137
+      ]
+    ],
+    "superfamily": "2.40.128.20"
+  },
+  {
+    "alignment_name": "domain035",
+    "anchor": "2JDW:A",
+    "domain": "2jdwA00",
+    "observed_residues": 360,
+    "partition": "train",
+    "segments": [
+      [
+        64,
+        423
+      ]
+    ],
+    "superfamily": "3.75.10.10"
+  },
+  {
+    "alignment_name": "domain036",
+    "anchor": "2QLR:A",
+    "domain": "2qlrA02",
+    "observed_residues": 238,
+    "partition": "train",
+    "segments": [
+      [
+        73,
+        310
+      ]
+    ],
+    "superfamily": "3.40.640.10"
+  },
+  {
+    "alignment_name": "domain037",
+    "anchor": "2QLR:A",
+    "domain": "2qlrA03",
+    "observed_residues": 115,
+    "partition": "train",
+    "segments": [
+      [
+        311,
+        425
+      ]
+    ],
+    "superfamily": "3.90.1150.10"
+  },
+  {
+    "alignment_name": "domain038",
+    "anchor": "2RMB:E",
+    "domain": "2rmbE00",
+    "observed_residues": 165,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        165
+      ]
+    ],
+    "superfamily": "2.40.100.10"
+  },
+  {
+    "alignment_name": "domain039",
+    "anchor": "2X36:D",
+    "domain": "2x36D00",
+    "observed_residues": 178,
+    "partition": "train",
+    "segments": [
+      [
+        8,
+        196
+      ]
+    ],
+    "superfamily": "3.30.230.10"
+  },
+  {
+    "alignment_name": "domain040",
+    "anchor": "2XE6:A",
+    "domain": "2xe6A01",
+    "observed_residues": 185,
+    "partition": "train",
+    "segments": [
+      [
+        5,
+        189
+      ]
+    ],
+    "superfamily": "3.40.50.1260"
+  },
+  {
+    "alignment_name": "domain041",
+    "anchor": "2XE6:A",
+    "domain": "2xe6A02",
+    "observed_residues": 209,
+    "partition": "train",
+    "segments": [
+      [
+        196,
+        404
+      ]
+    ],
+    "superfamily": "3.40.50.1260"
+  },
+  {
+    "alignment_name": "domain042",
+    "anchor": "2Z15:B",
+    "domain": "2z15B00",
+    "observed_residues": 120,
+    "partition": "train",
+    "segments": [
+      [
+        4,
+        123
+      ]
+    ],
+    "superfamily": "3.90.640.90"
+  },
+  {
+    "alignment_name": "domain043",
+    "anchor": "2Z6W:B",
+    "domain": "2z6wB00",
+    "observed_residues": 164,
+    "partition": "train",
+    "segments": [
+      [
+        2,
+        165
+      ]
+    ],
+    "superfamily": "2.40.100.10"
+  },
+  {
+    "alignment_name": "domain044",
+    "anchor": "3B4V:F",
+    "domain": "3b4vF00",
+    "observed_residues": 114,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        116
+      ]
+    ],
+    "superfamily": "2.10.90.10"
+  },
+  {
+    "alignment_name": "domain045",
+    "anchor": "3B7W:A",
+    "domain": "3b7wA02",
+    "observed_residues": 107,
+    "partition": "train",
+    "segments": [
+      [
+        456,
+        562
+      ]
+    ],
+    "superfamily": "3.30.300.30"
+  },
+  {
+    "alignment_name": "domain046",
+    "anchor": "3B7W:A",
+    "domain": "3b7wA01",
+    "observed_residues": 430,
+    "partition": "train",
+    "segments": [
+      [
+        26,
+        455
+      ]
+    ],
+    "superfamily": "3.40.50.12780"
+  },
+  {
+    "alignment_name": "domain047",
+    "anchor": "3BGL:D",
+    "domain": "3bglD01",
+    "observed_residues": 78,
+    "partition": "train",
+    "segments": [
+      [
+        25,
+        102
+      ]
+    ],
+    "superfamily": "1.10.3270.10"
+  },
+  {
+    "alignment_name": "domain048",
+    "anchor": "3BGL:D",
+    "domain": "3bglD03",
+    "observed_residues": 117,
+    "partition": "train",
+    "segments": [
+      [
+        153,
+        269
+      ]
+    ],
+    "superfamily": "3.30.70.420"
+  },
+  {
+    "alignment_name": "domain049",
+    "anchor": "3BGL:D",
+    "domain": "3bglD02",
+    "observed_residues": 205,
+    "partition": "train",
+    "segments": [
+      [
+        103,
+        151
+      ],
+      [
+        270,
+        425
+      ]
+    ],
+    "superfamily": "3.90.770.10"
+  },
+  {
+    "alignment_name": "domain050",
+    "anchor": "3BL7:B",
+    "domain": "3bl7B01",
+    "observed_residues": 95,
+    "partition": "train",
+    "segments": [
+      [
+        4,
+        106
+      ]
+    ],
+    "superfamily": "3.30.200.40"
+  },
+  {
+    "alignment_name": "domain051",
+    "anchor": "3BL7:B",
+    "domain": "3bl7B02",
+    "observed_residues": 75,
+    "partition": "train",
+    "segments": [
+      [
+        107,
+        136
+      ],
+      [
+        256,
+        300
+      ]
+    ],
+    "superfamily": "3.30.2240.10"
+  },
+  {
+    "alignment_name": "domain052",
+    "anchor": "3BL7:B",
+    "domain": "3bl7B03",
+    "observed_residues": 119,
+    "partition": "train",
+    "segments": [
+      [
+        137,
+        255
+      ]
+    ],
+    "superfamily": "3.30.428.10"
+  },
+  {
+    "alignment_name": "domain053",
+    "anchor": "3BLJ:B",
+    "domain": "3bljB00",
+    "observed_residues": 198,
+    "partition": "train",
+    "segments": [
+      [
+        24,
+        221
+      ]
+    ],
+    "superfamily": "3.90.228.10"
+  },
+  {
+    "alignment_name": "domain054",
+    "anchor": "3BV9:B",
+    "domain": "3bv9B01",
+    "observed_residues": 139,
+    "partition": "validation",
+    "segments": [
+      [
+        1,
+        12
+      ],
+      [
+        118,
+        244
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain055",
+    "anchor": "3BV9:B",
+    "domain": "3bv9B02",
+    "observed_residues": 120,
+    "partition": "validation",
+    "segments": [
+      [
+        13,
+        117
+      ],
+      [
+        245,
+        259
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain056",
+    "anchor": "3CJJ:A",
+    "domain": "3cjjA01",
+    "observed_residues": 99,
+    "partition": "validation",
+    "segments": [
+      [
+        1,
+        99
+      ]
+    ],
+    "superfamily": "2.60.40.10"
+  },
+  {
+    "alignment_name": "domain057",
+    "anchor": "3CJJ:A",
+    "domain": "3cjjA02",
+    "observed_residues": 120,
+    "partition": "validation",
+    "segments": [
+      [
+        100,
+        219
+      ]
+    ],
+    "superfamily": "2.60.40.10"
+  },
+  {
+    "alignment_name": "domain058",
+    "anchor": "3CVM:B",
+    "domain": "3cvmB02",
+    "observed_residues": 156,
+    "partition": "train",
+    "segments": [
+      [
+        184,
+        293
+      ],
+      [
+        339,
+        348
+      ],
+      [
+        352,
+        392
+      ]
+    ],
+    "superfamily": "2.30.39.10"
+  },
+  {
+    "alignment_name": "domain059",
+    "anchor": "3CVM:B",
+    "domain": "3cvmB01",
+    "observed_residues": 216,
+    "partition": "train",
+    "segments": [
+      [
+        13,
+        183
+      ],
+      [
+        294,
+        338
+      ],
+      [
+        349,
+        351
+      ]
+    ],
+    "superfamily": "3.30.497.10"
+  },
+  {
+    "alignment_name": "domain060",
+    "anchor": "3DFJ:A",
+    "domain": "3dfjA01",
+    "observed_residues": 135,
+    "partition": "validation",
+    "segments": [
+      [
+        1,
+        12
+      ],
+      [
+        109,
+        231
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain061",
+    "anchor": "3DFJ:A",
+    "domain": "3dfjA02",
+    "observed_residues": 113,
+    "partition": "validation",
+    "segments": [
+      [
+        13,
+        108
+      ],
+      [
+        232,
+        248
+      ]
+    ],
+    "superfamily": "2.40.10.10"
+  },
+  {
+    "alignment_name": "domain062",
+    "anchor": "3HI6:A",
+    "domain": "3hi6A00",
+    "observed_residues": 180,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        180
+      ]
+    ],
+    "superfamily": "3.40.50.410"
+  },
+  {
+    "alignment_name": "domain063",
+    "anchor": "3P6E:A",
+    "domain": "3p6eA00",
+    "observed_residues": 139,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        139
+      ]
+    ],
+    "superfamily": "2.40.128.20"
+  },
+  {
+    "alignment_name": "domain064",
+    "anchor": "3RJ3:F",
+    "domain": "3rj3F01",
+    "observed_residues": 50,
+    "partition": "train",
+    "segments": [
+      [
+        14,
+        63
+      ]
+    ],
+    "superfamily": "2.10.70.10"
+  },
+  {
+    "alignment_name": "domain065",
+    "anchor": "3RJ3:F",
+    "domain": "3rj3F02",
+    "observed_residues": 48,
+    "partition": "train",
+    "segments": [
+      [
+        64,
+        126
+      ]
+    ],
+    "superfamily": "2.10.70.10"
+  },
+  {
+    "alignment_name": "domain066",
+    "anchor": "3UMI:A",
+    "domain": "3umiA00",
+    "observed_residues": 183,
+    "partition": "train",
+    "segments": [
+      [
+        17,
+        199
+      ]
+    ],
+    "superfamily": "1.20.120.770"
+  },
+  {
+    "alignment_name": "domain067",
+    "anchor": "3VJB:D",
+    "domain": "3vjbD00",
+    "observed_residues": 330,
+    "partition": "validation",
+    "segments": [
+      [
+        10,
+        342
+      ]
+    ],
+    "superfamily": "1.10.600.10"
+  },
+  {
+    "alignment_name": "domain068",
+    "anchor": "3VZC:A",
+    "domain": "3vzcA02",
+    "observed_residues": 202,
+    "partition": "validation",
+    "segments": [
+      [
+        148,
+        361
+      ]
+    ],
+    "superfamily": "2.60.200.40"
+  },
+  {
+    "alignment_name": "domain069",
+    "anchor": "3VZC:A",
+    "domain": "3vzcA01",
+    "observed_residues": 145,
+    "partition": "validation",
+    "segments": [
+      [
+        3,
+        147
+      ]
+    ],
+    "superfamily": "3.40.50.10330"
+  },
+  {
+    "alignment_name": "domain070",
+    "anchor": "3W59:D",
+    "domain": "3w59D00",
+    "observed_residues": 133,
+    "partition": "validation",
+    "segments": [
+      [
+        2,
+        134
+      ]
+    ],
+    "superfamily": "2.60.120.200"
+  },
+  {
+    "alignment_name": "domain071",
+    "anchor": "4D1N:A",
+    "domain": "4d1nA03",
+    "observed_residues": 89,
+    "partition": "train",
+    "segments": [
+      [
+        247,
+        269
+      ],
+      [
+        292,
+        357
+      ]
+    ],
+    "superfamily": "3.90.1230.10"
+  },
+  {
+    "alignment_name": "domain072",
+    "anchor": "4D1N:A",
+    "domain": "4d1nA01",
+    "observed_residues": 168,
+    "partition": "train",
+    "segments": [
+      [
+        18,
+        134
+      ],
+      [
+        161,
+        171
+      ],
+      [
+        275,
+        289
+      ],
+      [
+        359,
+        383
+      ]
+    ],
+    "superfamily": "3.90.340.10"
+  },
+  {
+    "alignment_name": "domain073",
+    "anchor": "4D1N:A",
+    "domain": "4d1nA02",
+    "observed_residues": 103,
+    "partition": "train",
+    "segments": [
+      [
+        135,
+        160
+      ],
+      [
+        175,
+        246
+      ],
+      [
+        410,
+        414
+      ]
+    ],
+    "superfamily": "3.90.440.10"
+  },
+  {
+    "alignment_name": "domain074",
+    "anchor": "4GOY:A",
+    "domain": "4goyA01",
+    "observed_residues": 130,
+    "partition": "validation",
+    "segments": [
+      [
+        7,
+        138
+      ]
+    ],
+    "superfamily": "2.80.10.50"
+  },
+  {
+    "alignment_name": "domain075",
+    "anchor": "4GOY:A",
+    "domain": "4goyA02",
+    "observed_residues": 121,
+    "partition": "validation",
+    "segments": [
+      [
+        139,
+        261
+      ]
+    ],
+    "superfamily": "2.80.10.50"
+  },
+  {
+    "alignment_name": "domain076",
+    "anchor": "4GOY:A",
+    "domain": "4goyA03",
+    "observed_residues": 119,
+    "partition": "validation",
+    "segments": [
+      [
+        262,
+        386
+      ]
+    ],
+    "superfamily": "2.80.10.50"
+  },
+  {
+    "alignment_name": "domain077",
+    "anchor": "4GOY:A",
+    "domain": "4goyA04",
+    "observed_residues": 105,
+    "partition": "validation",
+    "segments": [
+      [
+        387,
+        493
+      ]
+    ],
+    "superfamily": "2.80.10.50"
+  },
+  {
+    "alignment_name": "domain078",
+    "anchor": "4HC4:A",
+    "domain": "4hc4A02",
+    "observed_residues": 186,
+    "partition": "train",
+    "segments": [
+      [
+        189,
+        376
+      ]
+    ],
+    "superfamily": "2.70.160.11"
+  },
+  {
+    "alignment_name": "domain079",
+    "anchor": "4HC4:A",
+    "domain": "4hc4A01",
+    "observed_residues": 139,
+    "partition": "train",
+    "segments": [
+      [
+        49,
+        187
+      ]
+    ],
+    "superfamily": "3.40.50.150"
+  },
+  {
+    "alignment_name": "domain080",
+    "anchor": "4HON:B",
+    "domain": "4honB00",
+    "observed_residues": 330,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        330
+      ]
+    ],
+    "superfamily": "2.60.120.650"
+  },
+  {
+    "alignment_name": "domain081",
+    "anchor": "4JMI:A",
+    "domain": "4jmiA02",
+    "observed_residues": 112,
+    "partition": "train",
+    "segments": [
+      [
+        83,
+        194
+      ]
+    ],
+    "superfamily": "1.10.1000.11"
+  },
+  {
+    "alignment_name": "domain082",
+    "anchor": "4JMI:A",
+    "domain": "4jmiA01",
+    "observed_residues": 80,
+    "partition": "train",
+    "segments": [
+      [
+        3,
+        82
+      ]
+    ],
+    "superfamily": "1.10.220.20"
+  },
+  {
+    "alignment_name": "domain083",
+    "anchor": "4K76:C",
+    "domain": "4k76C00",
+    "observed_residues": 87,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        87
+      ]
+    ],
+    "superfamily": "2.30.42.10"
+  },
+  {
+    "alignment_name": "domain084",
+    "anchor": "4K86:A",
+    "domain": "4k86A03",
+    "observed_residues": 79,
+    "partition": "validation",
+    "segments": [
+      [
+        447,
+        534
+      ]
+    ],
+    "superfamily": "3.30.110.30"
+  },
+  {
+    "alignment_name": "domain085",
+    "anchor": "4K86:A",
+    "domain": "4k86A01",
+    "observed_residues": 281,
+    "partition": "validation",
+    "segments": [
+      [
+        39,
+        319
+      ]
+    ],
+    "superfamily": "3.30.930.10"
+  },
+  {
+    "alignment_name": "domain086",
+    "anchor": "4K86:A",
+    "domain": "4k86A02",
+    "observed_residues": 110,
+    "partition": "validation",
+    "segments": [
+      [
+        320,
+        429
+      ]
+    ],
+    "superfamily": "3.40.50.800"
+  },
+  {
+    "alignment_name": "domain087",
+    "anchor": "4KU8:A",
+    "domain": "4ku8A00",
+    "observed_residues": 150,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        150
+      ]
+    ],
+    "superfamily": "2.60.120.10"
+  },
+  {
+    "alignment_name": "domain088",
+    "anchor": "4MQE:A",
+    "domain": "4mqeA01",
+    "observed_residues": 219,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        124
+      ],
+      [
+        269,
+        371
+      ]
+    ],
+    "superfamily": "3.40.50.2300"
+  },
+  {
+    "alignment_name": "domain089",
+    "anchor": "4MQE:A",
+    "domain": "4mqeA02",
+    "observed_residues": 190,
+    "partition": "train",
+    "segments": [
+      [
+        125,
+        268
+      ],
+      [
+        372,
+        417
+      ]
+    ],
+    "superfamily": "3.40.50.2300"
+  },
+  {
+    "alignment_name": "domain090",
+    "anchor": "4MQJ:A",
+    "domain": "4mqjA00",
+    "observed_residues": 141,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        141
+      ]
+    ],
+    "superfamily": "1.10.490.10"
+  },
+  {
+    "alignment_name": "domain091",
+    "anchor": "4MZI:A",
+    "domain": "4mziA00",
+    "observed_residues": 193,
+    "partition": "train",
+    "segments": [
+      [
+        4,
+        196
+      ]
+    ],
+    "superfamily": "2.60.40.720"
+  },
+  {
+    "alignment_name": "domain092",
+    "anchor": "4N4A:A",
+    "domain": "4n4aA00",
+    "observed_residues": 398,
+    "partition": "train",
+    "segments": [
+      [
+        18,
+        423
+      ]
+    ],
+    "superfamily": "3.40.50.12760"
+  },
+  {
+    "alignment_name": "domain093",
+    "anchor": "4N5G:B",
+    "domain": "4n5gB00",
+    "observed_residues": 209,
+    "partition": "train",
+    "segments": [
+      [
+        13,
+        240
+      ]
+    ],
+    "superfamily": "1.10.565.10"
+  },
+  {
+    "alignment_name": "domain094",
+    "anchor": "4NB3:B",
+    "domain": "4nb3B00",
+    "observed_residues": 122,
+    "partition": "train",
+    "segments": [
+      [
+        2,
+        123
+      ]
+    ],
+    "superfamily": "2.40.50.140"
+  },
+  {
+    "alignment_name": "domain095",
+    "anchor": "4O7D:A",
+    "domain": "4o7dA00",
+    "observed_residues": 313,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        313
+      ]
+    ],
+    "superfamily": "3.40.710.10"
+  },
+  {
+    "alignment_name": "domain096",
+    "anchor": "4OS8:B",
+    "domain": "4os8B00",
+    "observed_residues": 162,
+    "partition": "train",
+    "segments": [
+      [
+        27,
+        188
+      ]
+    ],
+    "superfamily": "2.40.128.20"
+  },
+  {
+    "alignment_name": "domain097",
+    "anchor": "4PNT:D",
+    "domain": "4pntD00",
+    "observed_residues": 191,
+    "partition": "train",
+    "segments": [
+      [
+        27,
+        224
+      ]
+    ],
+    "superfamily": "3.90.228.10"
+  },
+  {
+    "alignment_name": "domain098",
+    "anchor": "4Z49:A",
+    "domain": "4z49A02",
+    "observed_residues": 77,
+    "partition": "train",
+    "segments": [
+      [
+        123,
+        212
+      ]
+    ],
+    "superfamily": "1.10.1470.20"
+  },
+  {
+    "alignment_name": "domain099",
+    "anchor": "4Z49:A",
+    "domain": "4z49A01",
+    "observed_residues": 185,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        122
+      ],
+      [
+        213,
+        282
+      ]
+    ],
+    "superfamily": "3.40.50.1820"
+  },
+  {
+    "alignment_name": "domain100",
+    "anchor": "5BSI:A",
+    "domain": "5bsiA00",
+    "observed_residues": 114,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        114
+      ]
+    ],
+    "superfamily": "3.30.429.10"
+  },
+  {
+    "alignment_name": "domain101",
+    "anchor": "5CXY:B",
+    "domain": "5cxyB00",
+    "observed_residues": 292,
+    "partition": "train",
+    "segments": [
+      [
+        32,
+        323
+      ]
+    ],
+    "superfamily": "3.90.1480.20"
+  },
+  {
+    "alignment_name": "domain102",
+    "anchor": "5F3K:B",
+    "domain": "5f3kB00",
+    "observed_residues": 203,
+    "partition": "validation",
+    "segments": [
+      [
+        26,
+        238
+      ]
+    ],
+    "superfamily": "3.30.565.10"
+  },
+  {
+    "alignment_name": "domain103",
+    "anchor": "5HI5:B",
+    "domain": "5hi5B00",
+    "observed_residues": 87,
+    "partition": "train",
+    "segments": [
+      [
+        36,
+        129
+      ]
+    ],
+    "superfamily": "2.10.90.10"
+  },
+  {
+    "alignment_name": "domain104",
+    "anchor": "5ICS:C",
+    "domain": "5icsC00",
+    "observed_residues": 259,
+    "partition": "train",
+    "segments": [
+      [
+        6,
+        273
+      ]
+    ],
+    "superfamily": "3.40.50.720"
+  },
+  {
+    "alignment_name": "domain105",
+    "anchor": "5IHB:A",
+    "domain": "5ihbA01",
+    "observed_residues": 123,
+    "partition": "validation",
+    "segments": [
+      [
+        3,
+        125
+      ]
+    ],
+    "superfamily": "2.60.40.10"
+  },
+  {
+    "alignment_name": "domain106",
+    "anchor": "5IHB:A",
+    "domain": "5ihbA02",
+    "observed_residues": 90,
+    "partition": "validation",
+    "segments": [
+      [
+        126,
+        215
+      ]
+    ],
+    "superfamily": "2.60.40.10"
+  },
+  {
+    "alignment_name": "domain107",
+    "anchor": "5K7K:A",
+    "domain": "5k7kA00",
+    "observed_residues": 455,
+    "partition": "train",
+    "segments": [
+      [
+        9,
+        475
+      ]
+    ],
+    "superfamily": "1.10.630.10"
+  },
+  {
+    "alignment_name": "domain108",
+    "anchor": "5LSO:A",
+    "domain": "5lsoA01",
+    "observed_residues": 85,
+    "partition": "train",
+    "segments": [
+      [
+        7,
+        91
+      ]
+    ],
+    "superfamily": "3.30.70.330"
+  },
+  {
+    "alignment_name": "domain109",
+    "anchor": "5NIA:A",
+    "domain": "5niaA03",
+    "observed_residues": 157,
+    "partition": "train",
+    "segments": [
+      [
+        312,
+        468
+      ]
+    ],
+    "superfamily": "1.10.390.10"
+  },
+  {
+    "alignment_name": "domain110",
+    "anchor": "5NIA:A",
+    "domain": "5niaA04",
+    "observed_residues": 148,
+    "partition": "train",
+    "segments": [
+      [
+        469,
+        616
+      ]
+    ],
+    "superfamily": "1.25.40.320"
+  },
+  {
+    "alignment_name": "domain111",
+    "anchor": "5NIA:A",
+    "domain": "5niaA01",
+    "observed_residues": 193,
+    "partition": "train",
+    "segments": [
+      [
+        22,
+        214
+      ]
+    ],
+    "superfamily": "2.60.40.1730"
+  },
+  {
+    "alignment_name": "domain112",
+    "anchor": "5NIA:A",
+    "domain": "5niaA02",
+    "observed_residues": 97,
+    "partition": "train",
+    "segments": [
+      [
+        215,
+        311
+      ]
+    ],
+    "superfamily": "3.30.2010.30"
+  },
+  {
+    "alignment_name": "domain113",
+    "anchor": "5NZX:A",
+    "domain": "5nzxA02",
+    "observed_residues": 142,
+    "partition": "train",
+    "segments": [
+      [
+        150,
+        297
+      ]
+    ],
+    "superfamily": "3.40.50.12650"
+  },
+  {
+    "alignment_name": "domain114",
+    "anchor": "5NZX:A",
+    "domain": "5nzxA01",
+    "observed_residues": 194,
+    "partition": "train",
+    "segments": [
+      [
+        2,
+        149
+      ],
+      [
+        298,
+        343
+      ]
+    ],
+    "superfamily": "3.60.15.10"
+  },
+  {
+    "alignment_name": "domain115",
+    "anchor": "5UZV:Z",
+    "domain": "5uzvZ02",
+    "observed_residues": 78,
+    "partition": "validation",
+    "segments": [
+      [
+        208,
+        285
+      ]
+    ],
+    "superfamily": "1.10.150.20"
+  },
+  {
+    "alignment_name": "domain116",
+    "anchor": "5UZV:Z",
+    "domain": "5uzvZ01",
+    "observed_residues": 206,
+    "partition": "validation",
+    "segments": [
+      [
+        2,
+        207
+      ]
+    ],
+    "superfamily": "3.40.50.1010"
+  },
+  {
+    "alignment_name": "domain117",
+    "anchor": "6BKX:B",
+    "domain": "6bkxB00",
+    "observed_residues": 416,
+    "partition": "train",
+    "segments": [
+      [
+        3,
+        418
+      ]
+    ],
+    "superfamily": "3.40.718.10"
+  },
+  {
+    "alignment_name": "domain118",
+    "anchor": "6CFS:A",
+    "domain": "6cfsA02",
+    "observed_residues": 102,
+    "partition": "train",
+    "segments": [
+      [
+        95,
+        196
+      ]
+    ],
+    "superfamily": "3.30.1240.20"
+  },
+  {
+    "alignment_name": "domain119",
+    "anchor": "6CFS:A",
+    "domain": "6cfsA01",
+    "observed_residues": 143,
+    "partition": "train",
+    "segments": [
+      [
+        12,
+        94
+      ],
+      [
+        197,
+        256
+      ]
+    ],
+    "superfamily": "3.40.50.1000"
+  },
+  {
+    "alignment_name": "domain120",
+    "anchor": "6ESN:A",
+    "domain": "6esnA00",
+    "observed_residues": 252,
+    "partition": "train",
+    "segments": [
+      [
+        16,
+        267
+      ]
+    ],
+    "superfamily": "1.10.565.10"
+  },
+  {
+    "alignment_name": "domain121",
+    "anchor": "6F4M:A",
+    "domain": "6f4mA00",
+    "observed_residues": 235,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        235
+      ]
+    ],
+    "superfamily": "2.60.120.650"
+  },
+  {
+    "alignment_name": "domain122",
+    "anchor": "6F56:B",
+    "domain": "6f56B00",
+    "observed_residues": 373,
+    "partition": "validation",
+    "segments": [
+      [
+        29,
+        410
+      ]
+    ],
+    "superfamily": "3.40.630.170"
+  },
+  {
+    "alignment_name": "domain123",
+    "anchor": "6G9Z:A",
+    "domain": "6g9zA00",
+    "observed_residues": 121,
+    "partition": "train",
+    "segments": [
+      [
+        6,
+        126
+      ]
+    ],
+    "superfamily": "3.30.428.10"
+  },
+  {
+    "alignment_name": "domain124",
+    "anchor": "6HGD:A",
+    "domain": "6hgdA02",
+    "observed_residues": 107,
+    "partition": "train",
+    "segments": [
+      [
+        203,
+        299
+      ],
+      [
+        360,
+        369
+      ]
+    ],
+    "superfamily": "2.30.39.10"
+  },
+  {
+    "alignment_name": "domain125",
+    "anchor": "6HGD:A",
+    "domain": "6hgdA01",
+    "observed_residues": 223,
+    "partition": "train",
+    "segments": [
+      [
+        34,
+        202
+      ],
+      [
+        300,
+        353
+      ]
+    ],
+    "superfamily": "3.30.497.10"
+  },
+  {
+    "alignment_name": "domain126",
+    "anchor": "6HL0:A",
+    "domain": "6hl0A00",
+    "observed_residues": 231,
+    "partition": "train",
+    "segments": [
+      [
+        1,
+        231
+      ]
+    ],
+    "superfamily": "1.10.565.10"
+  },
+  {
+    "alignment_name": "domain127",
+    "anchor": "6I5G:B",
+    "domain": "6i5gB00",
+    "observed_residues": 316,
+    "partition": "train",
+    "segments": [
+      [
+        19,
+        334
+      ]
+    ],
+    "superfamily": "3.40.50.1820"
+  },
+  {
+    "alignment_name": "domain128",
+    "anchor": "6Q8Z:D",
+    "domain": "6q8zD01",
+    "observed_residues": 206,
+    "partition": "train",
+    "segments": [
+      [
+        8,
+        212
+      ],
+      [
+        383,
+        392
+      ]
+    ],
+    "superfamily": "3.30.230.10"
+  },
+  {
+    "alignment_name": "domain129",
+    "anchor": "6Q8Z:D",
+    "domain": "6q8zD02",
+    "observed_residues": 170,
+    "partition": "train",
+    "segments": [
+      [
+        213,
+        382
+      ]
+    ],
+    "superfamily": "3.30.70.890"
+  }
+]

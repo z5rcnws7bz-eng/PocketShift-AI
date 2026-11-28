@@ -34,7 +34,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def workflow(study, benchmark, strict, expanded):
+def workflow(study, benchmark, strict, external):
     counts = study["candidate_chains"]
     fig, ax = plt.subplots(figsize=(8.7, 5.3), layout="constrained")
     ax.set(xlim=(0, 12), ylim=(0, 7.4))
@@ -72,7 +72,7 @@ def workflow(study, benchmark, strict, expanded):
     box(0.8, 0.14, 4.6, "Sequence-screened experiment",
         f"{counts['test']} original test chains · frozen scores")
     box(6.6, 0.14, 4.6, "Structural holdout and controls",
-        f"{expanded['retained_chains']['train']} screened training chains · {retained['test']} fixed test chains")
+        f"{retained['test']} internal test chains · {len(external['retained_keys'])} external test chains")
     arrow(5.97, 1.91, 3.1, 1.17)
     arrow(6.03, 1.91, 8.9, 1.17)
     save(fig, "study_design")
@@ -403,6 +403,91 @@ def expanded_pool_figure(screen, summary, fits):
     save(fig, "expanded_pool_controls")
 
 
+def external_figure(path):
+    screen = read_json(path / "screening_summary.json")
+    result = read_json(path / "heldout_metrics.json")["sources"]
+    individual = read_json(path / "per_protein_metrics.json")
+    cohort = {row["key"]: row["source"] for row in read_json(path / "cohort.json")}
+    fig, panels = plt.subplots(2, 2, figsize=(10, 7.1), layout="constrained")
+    sources = [("set_a", "Set A", BLUE), ("sets_bc", "Sets B+C", ORANGE)]
+
+    def style(ax, title):
+        ax.set_title(title, loc="left", weight="bold", color=INK, fontsize=11)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(color="#E5EBED", linewidth=.55)
+        ax.set_axisbelow(True)
+
+    ax = panels[0, 0]
+    style(ax, "A   External cohort screening")
+    stages = ("source_chain", "eligible_metadata", "retained")
+    y = np.arange(len(stages))
+    for offset, (name, label, color) in enumerate(sources):
+        values = [screen["sources"][name][stage] for stage in stages]
+        positions = y + (offset - .5) * .33
+        ax.barh(positions, values, color=color, height=.29, label=label)
+        for i, value in enumerate(values):
+            ax.text(value + .7, positions[i], str(value), va="center", fontsize=8)
+    ax.set_yticks(y, ["Source entries", "Eligible human metadata", "Passed domain screen"], fontsize=9)
+    ax.invert_yaxis()
+    ax.set(xlabel="Apo chains", xlim=(0, 65))
+    ax.legend(frameon=False, fontsize=8, loc="lower right")
+
+    ax = panels[0, 1]
+    style(ax, "B   AP by model and source")
+    names = {
+        "onehot": "Residue identity", "esm": "ESM-2", "static_contacts": "Contact counts",
+        "static_geometry": "Static geometry", "gnm": "Harmonic network",
+        "esm_static": "ESM-2 + static", "static_gnm": "Static + network", "full": "Full fusion",
+    }
+    y = np.arange(len(names))
+    for offset, (name, label, color) in enumerate(sources):
+        values = [result[name]["models"][model]["average_precision"] for model in names]
+        ax.scatter(values, y + (offset - .5) * .30, color=color, s=29, label=label)
+    ax.set_yticks(y, list(names.values()), fontsize=8.5)
+    ax.invert_yaxis()
+    ax.set(xlabel="Macro per-protein AP", xlim=(0, .27))
+    ax.legend(frameon=False, fontsize=8, loc="upper right")
+
+    ax = panels[1, 0]
+    style(ax, "C   Full fusion minus static geometry")
+    ax.axvline(0, color="#728994", linestyle="--", linewidth=1)
+    rng = np.random.default_rng(28)
+    for i, (name, label, color) in enumerate(sources):
+        changes = [metrics["full"]["average_precision"] - metrics["static_geometry"]["average_precision"]
+                   for key, metrics in individual.items() if cohort[key] == name]
+        ax.scatter(changes, i + rng.uniform(-.12, .12, len(changes)), color=color, alpha=.34, s=22)
+        effect = result[name]["full_minus_static"]
+        if effect["ci_95"]:
+            ax.hlines(i, *effect["ci_95"], color=color, linewidth=1.8)
+            ax.plot(effect["ci_95"], [i, i], color=color, marker="|", linestyle="none")
+        ax.scatter(effect["difference"], i, marker="D", color=color, s=42, zorder=4)
+    ax.set_yticks([0, 1], [
+        f"{label} · {result[name]['components']} "
+        f"component{'s' if result[name]['components'] != 1 else ''}"
+        for name, label, _ in sources
+    ], fontsize=9)
+    ax.set(ylim=(1.55, -.55), xlabel="Per-protein AP difference")
+
+    ax = panels[1, 1]
+    style(ax, "D   Closest development domains")
+    max_tm = {key: 0.0 for key in cohort}
+    with gzip.open(path / "domain_alignments.csv.gz", "rt", encoding="ascii") as source:
+        for row in csv.DictReader(source):
+            key = row["candidate"]
+            if key in max_tm:
+                max_tm[key] = max(max_tm[key], float(row["domain_tm"]))
+    keys = sorted(cohort, key=lambda key: (cohort[key], max_tm[key]))
+    color = {name: c for name, _, c in sources}
+    ax.axvline(.5, color="#728994", linestyle="--", linewidth=1, label="Exclusion threshold")
+    ax.scatter([max_tm[key] for key in keys], np.arange(len(keys)),
+               color=[color[cohort[key]] for key in keys], s=28)
+    ax.set_yticks(np.arange(len(keys)), keys, fontsize=8)
+    ax.invert_yaxis()
+    ax.set(xlim=(.10, .56), xlabel="Maximum domain-normalized TM-score")
+    ax.legend(frameon=False, fontsize=8, loc="upper left")
+    save(fig, "external_human_cohort")
+
+
 def bace1():
     path = ROOT / "results/pilot/bace1_residue_displacement.csv"
     summary = read_json(ROOT / "results/pilot/bace1_summary.json")
@@ -448,7 +533,10 @@ def main():
     control_summary = read_json(controls / "summary.json")
     expanded = ROOT / "results/expanded_controls"
     expanded_screen = read_json(expanded / "screening_summary.json")
-    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split, expanded_screen)
+    external = ROOT / "results/new_cohort"
+    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split,
+             read_json(external / "screening_summary.json"))
+    external_figure(external)
     expanded_pool_figure(expanded_screen, read_json(expanded / "summary.json"),
                          read_json(expanded / "per_fit_macro_ap.json"))
     size_controls(control_summary, read_json(controls / "per_fit_macro_ap.json"),

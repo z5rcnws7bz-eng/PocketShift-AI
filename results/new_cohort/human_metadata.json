@@ -1,0 +1,499 @@
+{
+  "pre_structure_dispositions": {
+    "11GX:A": "not_single_human_accession",
+    "12EC:J": "not_single_human_accession",
+    "29HB:e": "not_single_human_accession",
+    "8J0S:E": "not_single_human_accession",
+    "8JYL:A": "not_single_human_accession",
+    "8K8Y:A": "not_single_human_accession",
+    "8S38:B": "not_single_human_accession",
+    "8UDL:A": "ineligible_construct",
+    "8V35:A": "not_single_human_accession",
+    "8VIR:A": "not_single_human_accession",
+    "8WDQ:A": "not_single_human_accession",
+    "8WEU:A": "not_single_human_accession",
+    "8X6A:A": "not_single_human_accession",
+    "8XJ9:A": "not_single_human_accession",
+    "8XXD:B": "not_single_human_accession",
+    "8YH8:A": "not_single_human_accession",
+    "8YLG:A": "not_single_human_accession",
+    "8YYR:A": "not_single_human_accession",
+    "9B0X:F": "not_single_human_accession",
+    "9B77:A": "not_single_human_accession",
+    "9BB9:A": "not_single_human_accession",
+    "9BDQ:A": "not_single_human_accession",
+    "9BJI:F": "ineligible_construct",
+    "9BKQ:B": "not_single_human_accession",
+    "9CIR:A": "unresolved_author_chain",
+    "9D7L:A": "not_single_human_accession",
+    "9DIH:A": "not_single_human_accession",
+    "9E26:C": "not_single_human_accession",
+    "9EB7:A": "not_single_human_accession",
+    "9EBT:A": "not_single_human_accession",
+    "9FSG:A": "not_single_human_accession",
+    "9GCU:A": "not_single_human_accession",
+    "9GCY:A": "not_single_human_accession",
+    "9GXK:A": "not_single_human_accession",
+    "9HKB:B": "not_single_human_accession",
+    "9HLN:A": "not_single_human_accession",
+    "9HNP:A": "not_single_human_accession",
+    "9ISQ:A": "not_single_human_accession",
+    "9ITJ:D": "not_single_human_accession",
+    "9J2Z:A": "not_single_human_accession",
+    "9J3J:A": "not_single_human_accession",
+    "9J3O:A": "not_single_human_accession",
+    "9JC1:D": "not_single_human_accession",
+    "9JJU:A": "not_single_human_accession",
+    "9JNZ:K": "not_single_human_accession",
+    "9JPK:A": "not_single_human_accession",
+    "9JVD:B": "not_single_human_accession",
+    "9JZW:A": "not_single_human_accession",
+    "9K00:A": "not_single_human_accession",
+    "9KUQ:A": "not_single_human_accession",
+    "9KY9:A": "not_single_human_accession",
+    "9LMG:A": "not_single_human_accession",
+    "9M1Q:A": "not_single_human_accession",
+    "9MRQ:D": "not_single_human_accession",
+    "9N6C:A": "not_single_human_accession",
+    "9NMR:A": "not_single_human_accession",
+    "9NYE:A": "not_single_human_accession",
+    "9O9Q:A": "not_single_human_accession",
+    "9P8S:A": "not_single_human_accession",
+    "9PIO:A": "not_single_human_accession",
+    "9QH7:F": "not_single_human_accession",
+    "9QL9:A": "not_single_human_accession",
+    "9QYZ:A": "not_single_human_accession",
+    "9R7O:B": "not_single_human_accession",
+    "9SGY:A": "not_single_human_accession",
+    "9T0E:A": "not_single_human_accession",
+    "9TKV:A": "not_single_human_accession",
+    "9U6F:B": "not_single_human_accession",
+    "9UD2:C": "not_single_human_accession",
+    "9UKS:D": "not_single_human_accession",
+    "9V67:B": "not_single_human_accession",
+    "9VHE:D": "not_single_human_accession",
+    "9VIS:A": "not_single_human_accession",
+    "9WAJ:A": "ineligible_construct",
+    "9WHF:A": "not_single_human_accession",
+    "9X6I:A": "not_single_human_accession",
+    "9X94:B": "not_single_human_accession",
+    "9XAU:A": "not_single_human_accession",
+    "9YI3:A": "not_single_human_accession"
+  },
+  "rows": {
+    "7I7Y:A": {
+      "apo": "7I7Y",
+      "chain": "A",
+      "cluster": "11UC_1",
+      "entity": "7I7Y_1",
+      "key": "7I7Y:A",
+      "label_chain": "A",
+      "sequence": "SGPVPSRARVYTDVNTHRPSEYWDYESHVVEWGNQDDYQLVRKLGRGKYSEVFEAINITNNEKVVVKILKPVAAAKIKREIKILENLRGGPNIITLADIVKDPVSRTPALVFEHVNNTDFKQLYQTLTDYDIRFYMYEILKALDYCHSMGIMHRDVKPHNVMIDHEHRKLRLIDWGLAEFYHPGQEYNVRVASRYFKGPELLVDYQMYDYSLDMWSLGCMLASMIFRKEPFFHGHDNYDQLVRIAKVLGTEDLYDYIDKYNIELDPRFNDILGRHSRKRWERFVHSENQHLVSPEALDFLDKLLRYDHQSRLTAREAMEHPYFYTVVK",
+      "sequence_sha256": "e314686107a8aa87dc3412bd7107896368ad14fabb05afc4787c83cc0b4c5efe",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P68400"
+      ]
+    },
+    "8HZY:A": {
+      "apo": "8HZY",
+      "chain": "A",
+      "cluster": "8HZV_1",
+      "entity": "8HZY_1",
+      "key": "8HZY:A",
+      "label_chain": "A",
+      "sequence": "HHHHHHHHGSDYDIPTTENLYFQGSMTAPALSATAPAERCAHPGADLGAAVHAVGQTLAAGGLVPPDEAGTTARHLVRLAVRYGNSPFTPLEEARHDLGVDRDAFRRLLALFGQVPELRTAVETGPAGAYWKNTLLPLEQRGVFDAALARKPVFPYSVGLYPGPTCMFRCHFCVRVTGARYDPSALDAGNAMFRSVIDEIPAGNPSAMYFSGGLEPLTNPGLGSLAAHATDHGLRPTVYTNSFALTERTLERQPGLWGLHAIRTSLYGLNDEEYEQTTGKKAAFRRVRENLRRFQQLRAERESPINLGFAYIVLPGRASRLLDLVDFIADLNDAGQGRTIDFVNIREDYSGRDDGKLPQEERAELQEALNAFEERVRERTPGLHIDYGYALNSLRTGADAELLRIKPATMRPTAHPQVAVQVDLLGDVYLYREAGFPDLDGATRYIAGRVTPDTSLTEVVRDFVERGGEVAAVDGDEYFMDGFDQVVTARLNQLERDAADGWEEARGFLR",
+      "sequence_sha256": "0ee4444b0f0103de3301ef548c17a158bb64c3343bf198bbe8a5f80f13670cbe",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9ZGH1"
+      ]
+    },
+    "8R9A:A": {
+      "apo": "8R9A",
+      "chain": "A",
+      "cluster": "1UA2_1",
+      "entity": "8R9A_1",
+      "key": "8R9A:A",
+      "label_chain": "A",
+      "sequence": "MSYYHHHHHHDYDIPTTENLYFQGSMALDVKSRAKRYEKLDFLGEGQFATVYKARDKNTNQIVAIKKIKLGHRSEAKDGINRTALREIKLLQELSHPNIIGLLDAFGHKSNISLVFDFMETDLEVIIKDNSLVLTPSHIKAYMLMTLQGLEYLHQHRILHRDLKPNNLLLDENGVLKLADFGLAKSFGDPNRAYEHQVVTRWYRAPELLFGARMYGVGVDMWAVGCILAELLLRVPFLPGDSDLDQLTRIFETLGTPTEEQWPDMCSLPDYVTFKSFPGIPLHHIFSAAGDDLLDLIQGLFLFNPCARITATQALKMKYFSNRPGPTPGCQLPRPNCPVETLKEQSNPALAIKRKRTEALEQGGLPKKLIF",
+      "sequence_sha256": "ca7fadc2de9dcb13ed8ee7a4daa94e0d77096e1d90b145e7f6f974d815fa8275",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P50613"
+      ]
+    },
+    "8VRN:E": {
+      "apo": "8VRN",
+      "chain": "E",
+      "cluster": "6D6U_3",
+      "entity": "8VRN_3",
+      "key": "8VRN:E",
+      "label_chain": "E",
+      "sequence": "WSHPQFEKGGGSGGGSGGSSAWSHPQFEKLEVLFQGPQKSDDDYEDYASNKTWVLTPKVPEGDVTVILNNLLEGYDNKLRPDIGVKPTLIHTDMYVNSIGPVNAINMEYTIDIFFAQTWYDRRLKFNSTIKVLRLNSNMVGKIWIPDTFFRNSKKADAHWITTPNRMLRIWNDGRVLYTLRLTIDAECQLQLHNFPMDEHSCPLEFSSYGYPREEIVYQWKRSSVEVGDTRSWRLYQFSFVGLRNTTEVVKTTSGDYVVMSVYFDLSRRMGYFTIQTYIPCTLIVVLSWVSFWINKDAVPARTSLGITTVLTMTTLSTIARKSLPKVSYVTAMDLFVSVCFIFVFSALVEYGTLHYFVSSQPARAAKMDSYARIFFPTAFCLFNLVYWVSYLYLSRGSGATNFSLLKQAGDVEENPG",
+      "sequence_sha256": "7545a7563ff893b35c5336615ed27fb46e6a969efe4a5f96258ccb5a2fca3582",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P18507"
+      ]
+    },
+    "8XXU:A": {
+      "apo": "8XXU",
+      "chain": "A",
+      "cluster": "6D26_1",
+      "entity": "8XXU_1",
+      "key": "8XXU:A",
+      "label_chain": "A",
+      "sequence": "MSANATLKPLCPILEQMSRLQSHSNTSIRYIDHAAVLLHGLASLLGLVENGVILFVVGCRMRQTVVTTWVLHLALSDLLASASLPFFTYFLAVGHSWELGTTFCKLHSSIFFLNMFASGFLLSAISLDRCLQVVRPVWAQNHRTVAAAHKVCLVLWALAVLNTVPYFVFRDTISRLDGRIMCYYNVLLLNPGPDRDATCNSRQVALAVSKFLLAFLVPLAIIASSHAAVSLRLQHRGRRRPGRFVRLVAAVVAAFALCWGPYHVFSLLEARAHANPGLRPLVWRGLPFVTSLAFFNSVANPVLYVLTCPDMLRKLRRSLRTVLESVLVDDSELGGAGSSRRRRTSS",
+      "sequence_sha256": "9422117aced35b205f6818d5ce1cef3e6306085b9c3491405e0ca7d954df2834",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9Y5Y4"
+      ]
+    },
+    "9C9C:B": {
+      "apo": "9C9C",
+      "chain": "B",
+      "cluster": "1G0X_1",
+      "entity": "9C9C_1",
+      "key": "9C9C:B",
+      "label_chain": "B",
+      "sequence": "MQTGTIPKPTLWAEPDSVITQGSPVTLSCQGSLEAQEYRLYREKKSASWITRIRPELVKNGQFHIPSITWEHTGRYGCQYYSRARWSELSDPLVLVMTGAYPKPTLSAQPSPVVTSGGRVTLQCESQVAFGGFILCKEGEDEHPQCLNSQPHARGSSRAIFSVGPVSPNRRWSHRCYGYDLNSPYVWSSPSDLLELLVPGGSGSGHHHHHH",
+      "sequence_sha256": "1afec7dafad7f7e8884ed626aaea2e2a81c2edb8497e2c7e502617413762691a",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q8N423"
+      ]
+    },
+    "9CX8:A": {
+      "apo": "9CX8",
+      "chain": "A",
+      "cluster": "7WF6_1",
+      "entity": "9CX8_1",
+      "key": "9CX8:A",
+      "label_chain": "A",
+      "sequence": "AMEQLLRAELRTATLRAFGGPGAGCISEGRAYDTDAGPVFVKVNRRTQARQMFEGEVASLEALRSTGLVRVPRPMKVIDLPGGGAAFVMEHLKMKSLSSQASKLGEQMADLHLYNQKGSSYVDKFGFHTVTCCGFIPQVNEWQDDWPTFFARHRLQAQLDLIEKDYADREARELWSRLQVKIPDLFCGLEIVPALLHGDLWSGNVAEDDVGPIIYDPASFYGHSEFELAIALMFGGFPRSFFTAYHRKIPKAPGFDQRLLLYQLFNYLNHWNHFGREYRSPSLGTMRRLLK",
+      "sequence_sha256": "958d96e40bea0c4e43f4510ddeb67f71ed14859925c18d39f58e67fed38d7962",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q9H479"
+      ]
+    },
+    "9D5F:A": {
+      "apo": "9D5F",
+      "chain": "A",
+      "cluster": "2KBX_1",
+      "entity": "9D5F_1",
+      "key": "9D5F:A",
+      "label_chain": "A",
+      "sequence": "MNKHSGIDFKQLNFLTKLNENHSGELWKGRWQGNDIVVKVLKVRDWSTRKSRDFNEECPRLRIFSHPNVLPVLGACQSPPAPHPTLITHWMPYGSLYNVLHEGTNFVVDQSQAVKFALDMARGMAFLHTLEPLIPRHALNSRSVMIDEDMTARISMADVKFSFQSPGRMYAPAWVAPEALQKKPEDTNRRSADMWSFAVLLWELVTREVPFADLSNMEIGMKVALEGLRPTIPPGISPHVSKLMKICMNEDPAKRPKFDMIVPILEKMQDK",
+      "sequence_sha256": "4a1468d47d3c8538e964357b644b2d3a0e69847f7c111e769804d834429fadf6",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q13418"
+      ]
+    },
+    "9EFQ:B": {
+      "apo": "9EFQ",
+      "chain": "B",
+      "cluster": "4D10_2",
+      "entity": "9EFQ_2",
+      "key": "9EFQ:B",
+      "label_chain": "B",
+      "sequence": "MSDMEDDFMCDDEEDYDLEYSEDSNSEPNVDLENQYYNSKALKEDDPKAALSSFQKVLELEGEKGEWGFKALKQMIKINFKLTNFPEMMNRYKQLLTYIRSAVTRNYSEKSINSILDYISTSKQMDLLQEFYETTLEALKDAKNDRLWFKTNTKLGKLYLEREEYGKLQKILRQLHQSCQTDDGEDDLKKGTQLLEIYALEIQMYTAQKNNKKLKALYEQSLHIKSAIPHPLIMGVIRECGGKMHLREGEFEKAHTDFFEAFKNYDESGSPRRTTCLKYLVLANMLMKSGINPFDSQEAKPYKNDPEILAMTNLVSAYQNNDITEFEKILKTNHSNIMDDPFIREHIEELLRNIRTQVLIKLIKPYTRIHIPFISKELNIDVADVESLLVQCILDNTIHGRIDQVNQLLELDHQKRGGARYTALDKWTNQLNSLNQAVVSKLA",
+      "sequence_sha256": "1cbfc7a592eae4c7f04477299ceaeb467d18f650ac250a6c31ace2888df83951",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P61201"
+      ]
+    },
+    "9GU8:B": {
+      "apo": "9GU8",
+      "chain": "B",
+      "cluster": "1BJF_1",
+      "entity": "9GU8_1",
+      "key": "9GU8:B",
+      "label_chain": "A",
+      "sequence": "MGKSNSKLKPEVVEELTRKTYFTEKEVQQWYKGFIKDCPSGQLDAAGFQKIYKQFFPFGDPTKFATFVFNVFDENKDGRIEFSEFIQALSVTSRGTLDEKLRWAFKLYDLDNDGYITRNEMLDIVDAIYQMVGNTVELPEEENTPEKRVDRIFAMMDKNADGKLTLQEFQEGSKADP",
+      "sequence_sha256": "339d6fae38e3ff3ff577f7340c2bf8c4e7b4b6d5ed5e028d8dbcc4d2717fd6d9",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P62166"
+      ]
+    },
+    "9HIB:A": {
+      "apo": "9HIB",
+      "chain": "A",
+      "cluster": "14CK_1",
+      "entity": "9HIB_1",
+      "key": "9HIB:A",
+      "label_chain": "A",
+      "sequence": "MSKPHSEAGTAFIQTQQLHAAMADTFLEHMCRLDIDSPPITARNTGIICTIGPASRSVETLKEMIKSGMNVARLNFSHGTHEYHAETIKNVRTATESFASDPILYRPVAVALDTKGPEIRTGLIKGSGTAEVELKKGATLKITLDNAYMEKCDENILWLDYKNICKVVEVGSKIYVDDGLISLQVKQKGADFLVTEVENGGSLGSKKGVNLPGAAVDLPAVSEKDIQDLKFGVEQDVDMVFASFIRKASDVHEVRKVLGEKGKNIKIISKIENHEGVRRFDEILEASDGIMVARGDLGIEIPAEKVFLAQKMMIGRCNRAGKPVICATQMLESMIKKPRPTRAEGSDVANAVLDGADCIMLSGETAKGDYPLEAVRMQHLIAREAEAAIYHLQLFEELRRLAPITSDPTEATAVGAVEASFKCCSGAIIVLTKSGRSAHQVARYRPRAPIIAVTRNPQTARQAHLYRGIFPVLCKDPVQEAWAEDVDLRVNFAMNVGKARGFFKKGDVVIVLTGWRPGSGFTNTMRVVPVPHHHHHH",
+      "sequence_sha256": "f173d3c44d095a7711e9345b4270eadaa6835bdce3ed30e365490feb9ba28e94",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P14618"
+      ]
+    },
+    "9HVE:O": {
+      "apo": "9HVE",
+      "chain": "O",
+      "cluster": "1KJZ_1",
+      "entity": "9HVE_4",
+      "key": "9HVE:O",
+      "label_chain": "E",
+      "sequence": "MAGGEAGVTLGQPHLSRQDLTTLDVTKLTPLSHEVISRQATINIGTIGHVAHGKSTVVKAISGVHTVRFKNELERNITIKLGYANAKIYKLDDPSCPRPECYRSCGSSTPDEFPTDIPGTKGNFKLVRHVSFVDCPGHDILMATMLNGAAVMDAALLLIAGNESCPQPQTSEHLAAIEIMKLKHILILQNKIDLVKESQAKEQYEQILAFVQGTVAEGAPIIPISAQLKYNIEVVCEYIVKKIPVPPRDFTSEPRLIVIRSFDVNKPGCEVDDLKGGVAGGSILKGVLKVGQEIEVRPGIVSKDSEGKLMCKPIFSKIVSLFAEHNDLQYAAPGGLIGVGTKIDPTLCRADRMVGQVLGAVGALPEIFTELEISYFLLRRLLGVRTEGDKKAAKVQKLSKNEVLMVNIGSLSTGGRVSAVKADLGKIVLTNPVCTEVGEKIALSRRVEKHWRLIGWGQIRRGVTIKPTVDDD",
+      "sequence_sha256": "c437f0b772fe90cc6359394156aaa7836bfefa33511554d148b9dc90960a69a9",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P41091"
+      ]
+    },
+    "9I9G:A": {
+      "apo": "9I9G",
+      "chain": "A",
+      "cluster": "1FUK_1",
+      "entity": "9I9G_1",
+      "key": "9I9G:A",
+      "label_chain": "A",
+      "sequence": "GSEELTLEGIRQFYINVEREEWKLDTLCDLYETLTITQAVIFINTRRKVDWLTEKMHARDFTVSAMHGDMDQKERDVIMREFRSGSSRVLITTDLLARGIDVQQVSLVINYDLPTNRENYIHRIGRGGRFGRKGVAINMVTEEDKRTLRDIETFYNTSIEEMPLNVADLI",
+      "sequence_sha256": "a2e4d91cf756bd49285fb17aad6db25a1f5fc6bbba98229f9a009a1bdb790ca9",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P60842"
+      ]
+    },
+    "9IFK:A": {
+      "apo": "9IFK",
+      "chain": "A",
+      "cluster": "1DS6_1",
+      "entity": "9IFK_1",
+      "key": "9IFK:A",
+      "label_chain": "A",
+      "sequence": "MQAIKCVVVGDGAVGKTCLLISYTTNAFPGEYIPTVFDNYSANVMVDGKPVNLGLWDTAGQEDYDRLRPLSYPQTDVFLICFSLVSPASFENVRAKWYPEVRHHCPNTPIILVGTKLDLRDDKDTIEKLKEKKLTPITYPQGLAMAKEIGAVKYLECSALTQRGLKTVFDEAIRAVL",
+      "sequence_sha256": "764d1949aab5e31e3d6e8b765ee8485a0561cb734315f7a0718c7774d8bb09c5",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P63000"
+      ]
+    },
+    "9K53:E": {
+      "apo": "9K53",
+      "chain": "E",
+      "cluster": "12BM_5",
+      "entity": "9K53_5",
+      "key": "9K53:E",
+      "label_chain": "E",
+      "sequence": "MAIPGIPYERRLLIMADPRDKALQDYRKKLLEHKEIDGRLKELREQLKELTKQYEKSENDLKALQSVGQIVGEVLKQLTEEKFIVKATNGPRYVVGCRRQLDKSKLKPGTRVALDMTTLTIMRYLPREVDPLVYNMSHEDPGNVSYSEIGGLSEQIRELREVIELPLTNPELFQRVGIIPPKGCLLYGPPGTGKTLLARAVASQLDCNFLKVVSSSIVDKYIGESARLIREMFNYARDHQPCIIFMDEIDAIGGRRFSEGTSADREIQRTLMELLNQMDGFDTLHRVKMIMATNRPDTLDPALLRPGRLDRKIHIDLPNEQARLDILKIHAGPITKHGEIDYEAIVKLSDGFNGADLRNVCTEAGMFAIRADHDFVVQEDFMKAVRKVADSKKLESKLDYKPV",
+      "sequence_sha256": "08a92403650b07919ee2e25d25cf24764263b889d5eccf6eaf461c29d15fe948",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "A0A087X2I1"
+      ]
+    },
+    "9L92:A": {
+      "apo": "9L92",
+      "chain": "A",
+      "cluster": "2MC2_1",
+      "entity": "9L92_1",
+      "key": "9L92:A",
+      "label_chain": "A",
+      "sequence": "SFIPCPVDTSQVILPPHLEKIRDRLAENIHELWGMNKIELGWTFGKIRDDNKRQHPCLVEFSKLPETEKNYNLQMSTETLKTLLALGCHIAHVNPAAEEDLKKVKLPKNYMMSNGYKPAPLDLSDVKLLPPQEILVDKLAENAHNVWAKDRIKQGWTYGIQQDLKNKRNPRLVPYALLDERTKKSNRDSLREAVRTFVGYGYNIEPSDQELADSA",
+      "sequence_sha256": "944268430ae5dad58c3ea7492e97809898c36df5ceea4b06926ac237746ffea6",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q15413"
+      ]
+    },
+    "9LIO:A": {
+      "apo": "9LIO",
+      "chain": "A",
+      "cluster": "22UK_1",
+      "entity": "9LIO_1",
+      "key": "9LIO:A",
+      "label_chain": "A",
+      "sequence": "DAAPGASKLRAVLEKLKLSRDDISTAAGMVKGVVDHLLLRLKCDSAFRGVGLLNTGSYYEHVKISAPNEFDVMFKLEVPRIQLEEYSNTRAYYFVKFKRNPKENPLSQFLEGEILSASKMLSKFRKIIKEEINDIKDTDVIMKRKRGGSPAVTLLISEKISVDITLALESKSSWPASTQEGLRIQNWLSAKVRKQLRLKPFYLVPKHAKEGNGFQEETWRLSFSHIEKEILNNHGKSKTCCENKEEKCCRKDCLKLMKYLLEQLKERFKDKKHLDKFSSYHVKTAFFHVCTQNPQDSQWDRKDLGLCFDNCVTYFLQCLRTEKLENYFIPEFNLFSSNLIDKRSKEFLTKQIEYERNNEFPVFDEF",
+      "sequence_sha256": "04368d24c02e33d6e2137d0c0b10a7bbb5b6618efb4ce18c05e375075b405238",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q8N884"
+      ]
+    },
+    "9M1J:G": {
+      "apo": "9M1J",
+      "chain": "G",
+      "cluster": "1KSG_1",
+      "entity": "9M1J_3",
+      "key": "9M1J:G",
+      "label_chain": "C",
+      "sequence": "MGLLTILKKMKQKERELRLLMLGLDNAGKTTILKKFNGEDIDTISPTLGFNIKTLEHRGFKLNIWDVGGQKSLRSYWRNYFESTDGLIWVVDSADRQRMQDCQRELQSLLVEERLAGATLLIFANKQDLPGALSSNAIREVLELDSIRSHHWCIQGCSAVTGENLLPGIDWLLDDISSRIFTAD",
+      "sequence_sha256": "3d6a32c366a4f06dc663ab0ad3f6bc4a68444f0ef99821b4a2a127be4c334bcf",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P36404"
+      ]
+    },
+    "9MHB:A": {
+      "apo": "9MHB",
+      "chain": "A",
+      "cluster": "11OY_1",
+      "entity": "9MHB_1",
+      "key": "9MHB:A",
+      "label_chain": "A",
+      "sequence": "SNASQERPTFYRQELNKTIWEVPERYQNLSPVGSGAYGSVCAAFDTKTGLRVAVKKLSRPFQSIIHAKRTYRELRLLKHMKHENVIGLLDVFTPARSLEEFNDVYLVTHLMGADLNNIVKCQKLTDDHVQFLIYQILRGLKYIHSADIIHRDLKPSNLAVNEDCELKILDFGLARHTDDEMTGYVATRWYRAPEIMLNWMHYNQTVDIWSVGCIMAELLTGRTLFPGTDHIDQLKLILRLVGTPGAELLKKISSESARNYIQSLTQMPKMNFANVFIGANPLAVDLLEKMLVLDSDKRITAAQALAHAYFAQYHDPDDEPVADPYDQSFESRDLLIDEWKSLTYDEVISFVPPPLDQEEMES",
+      "sequence_sha256": "f3b9a5f553deb769323732522679318a87e14ca6cff03d17f626ca036cfca157",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "Q16539"
+      ]
+    },
+    "9N4C:A": {
+      "apo": "9N4C",
+      "chain": "A",
+      "cluster": "1A2B_1",
+      "entity": "9N4C_1",
+      "key": "9N4C:A",
+      "label_chain": "A",
+      "sequence": "MAAIRKKLVIVGDGACGKTCLLIVFSKDQFPEVYVPTVFENYVADIEVDGKQVELALWDTAGQEDYDRLRPLSYPDTDVILMCFSIDSPDSLENIPEKWTPAVKHFCPNVPIILVGNKKDLRNDEHTRRELAKMKQEPVKPEEGRDMANRIGAFGYMECSAKTKDGVREVFEMATRAALQA",
+      "sequence_sha256": "772035a94e957335b7a983c6915fd35ebc7c6c38f720fc5e05552aec9d0fdc93",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P61586"
+      ]
+    },
+    "9NKG:C": {
+      "apo": "9NKG",
+      "chain": "C",
+      "cluster": "12BM_3",
+      "entity": "9NKG_17",
+      "key": "9NKG:C",
+      "label_chain": "EA",
+      "sequence": "MALDGPEQMELEEGKAGSGLRQYYLSKIEELQLIVNDKSQNLRRLQAQRNELNAKVRLLREELQLLQEQGSYVGEVVRAMDKKKVLVKVHPEGKFVVDVDKNIDINDVTPNCRVALRNDSYTLHKILPNKVDPLVSLMMVEKVPDSTYEMIGGLDKQIKEIKEVIELPVKHPELFEALGIAQPKGVLLYGPPGTGKTLLARAVAHHTDCTFIRVSGSELVQKFIGEGARMVRELFVMAREHAPSIIFMDEIDSIGSSRLEGGSGGDSEVQRTMLELLNQLDGFEATKNIKVIMATNRIDILDSALLRPGRIDRKIEFPPPNEEARLDILKIHSRKMNLTRGINLRKIAELMPGASGAEVKGVCTEAGMYALRERRVHVTQEDFEMAVAKVMQKDSEKNMSIKKLWK",
+      "sequence_sha256": "38dd0e034006f9625447d69b20ab4936b0d30ce4ee9172a7fc882437dd9a6007",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P62195"
+      ]
+    },
+    "9RGD:B": {
+      "apo": "9RGD",
+      "chain": "B",
+      "cluster": "1RMM_1",
+      "entity": "9RGD_2",
+      "key": "9RGD:B",
+      "label_chain": "B",
+      "sequence": "GNMSFVKETVDKLLKGYDIRLRPDFGGPPVCVGMNIDIASIDMVSEVNMDYTLTMYFQQYWRDKRLAYSGIPLNLTLDNRVADQLWVPDTYFLNDKKSFVHGVTVKNRMIRLHPDGTVLYGLRITTTAACMMDLRRYPLDEQNCTLEIESYGYTTDDIEFYWRGGDKAVTGVERIELPQFSIVEHRLVSRNVVFATGAYPRLSLSFRLKRNIGYFILQTYMPSILITILSWVSFWINYDASAARVALGITTVLTMTTINTHLRETLPKIPYVKAIDMYLMGCFVFVFLALLEYAFVNYIFFGRGPQRQKKLAEKTAKAKNDRSKSESNRVDAHGNILLTSLEVHNEMNEVSGGIGDTRNSAISFDNSGIQYRKQSMPREGHGRFLGDRSLPHKKTHLRRRSSQLKIKIPDLTDVNAIDRWSRIVFPFTFSLFNLVYWLYYV",
+      "sequence_sha256": "fc06a6df1fc51d5502ed958be72d67001318fdc2a6d63db157718be74771ff81",
+      "source": "sets_bc",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P28472"
+      ]
+    },
+    "9TFD:A": {
+      "apo": "9TFD",
+      "chain": "A",
+      "cluster": "11UE_1",
+      "entity": "9TFD_1",
+      "key": "9TFD:A",
+      "label_chain": "A",
+      "sequence": "GSMPMYEVQWKVVEESNGNNYSYIDPTQLPYDHKWEFPRNRLSFGKTLGAGAFGKVVEATAQGLIKSDAAMTVAVKMLKPSAHSTEREALMSELKVLSYLGNHENIVNLLGACTHGGPTLVITEYCCYGDLLNFLRRKRDEFVPYKVAPEDLYKDFLTLEHLLSFSYQVAKGMAFLASKNCIHRDLAARNILLTHGNITKICDFGLARDIKNDSNYVDKGNARLPVKWMAPESIFNSVYTFESDVWSYGIFLWELFSLGSSPYPGMPVDSKFYKMIKEGFRMSSPEYAPAEMYDIMKTCWDADPDKRPTFKQIVQDIEKQISESTNH",
+      "sequence_sha256": "e9fe05412533442f59280e4eb92ecfdb4b291d8d9a26ae5cbf74a2a00389ea8f",
+      "source": "set_a",
+      "split": "test",
+      "taxonomy": [
+        9606
+      ],
+      "uniprot": [
+        "P10721"
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "all_candidate_development_domain_pairs": 2967,
+  "anchor_counts": {
+    "train": 67,
+    "validation": 21
+  },
+  "anchor_domains_aligned": 129,
+  "cross_links_in_retained": 0,
+  "domain_flags_by_candidate": {
+    "8HZY:A": 1,
+    "8VRN:E": 2,
+    "8XXU:A": 1,
+    "9C9C:B": 5,
+    "9EFQ:B": 1,
+    "9HIB:A": 3,
+    "9HVE:O": 3,
+    "9IFK:A": 2,
+    "9L92:A": 1,
+    "9LIO:A": 6,
+    "9M1J:G": 3,
+    "9N4C:A": 3,
+    "9RGD:B": 3
+  },
+  "domain_pairs_sha256": "33d17ced7a21e769f4728012b19480fba52bacb6ef615a9b74ba4e870cb824ae",
+  "expanded_cohort_sha256": "5721137ceec775223530ed1e5d5e5284fd8781479dbc5d7a35567452a79f6324",
+  "model_sha256": "e2521a6554ee0315dd3e2941c4e528537ea2ff8c627d170a0188704be9fc98cb",
+  "new_pairs_sha256": "b96dfb4fbe3a8580b73dd87bc238ae808df2d44efd11de5e2bd19cedd9012c29",
+  "retained_components": 4,
+  "retained_development_domain_pairs": 1161,
+  "retained_development_pairs": 792,
+  "retained_keys": [
+    "7I7Y:A",
+    "8R9A:A",
+    "9CX8:A",
+    "9D5F:A",
+    "9GU8:B",
+    "9K53:E",
+    "9MHB:A",
+    "9NKG:C",
+    "9TFD:A"
+  ],
+  "short_chain_flags_by_candidate": {
+    "9C9C:B": 1,
+    "9I9G:A": 4,
+    "9IFK:A": 6,
+    "9LIO:A": 2,
+    "9M1J:G": 5,
+    "9N4C:A": 5
+  },
+  "sources": {
+    "set_a": {
+      "adequate_published_cath": 0,
+      "eligible_metadata": 15,
+      "retained": 7,
+      "source_chain": 57,
+      "valid_coordinates": 15
+    },
+    "sets_bc": {
+      "adequate_published_cath": 0,
+      "eligible_metadata": 8,
+      "retained": 2,
+      "source_chain": 45,
+      "valid_coordinates": 8
+    }
+  }
+}

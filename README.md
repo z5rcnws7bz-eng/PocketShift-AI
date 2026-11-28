@@ -26,6 +26,13 @@ structural comparison of two deposited human BACE1 structures.
   **0.239** for static geometry. The paired gain was **0.006 AP** (95%
   component-bootstrap interval **−0.044 to 0.064**). This retrospective
   rerun retained 34 original test chains. [Stricter holdout](results/strict_holdout/README.md)
+- **Frozen external evaluation.** Nine human apo chains from an independent
+  source passed the whole-chain and domain screen against all 67 training
+  and 21 validation chains. Recovered parameters and original predictions
+  matched the archived hashes. In Set A, full fusion scored **0.183 AP**
+  versus **0.226** for static geometry, a difference of **−0.044 AP** (95%
+  component interval **−0.068 to 0.083**). Two cryo-EM chains were reported
+  separately. [External results and audit](results/new_cohort/README.md)
 - **Expanded screened training pool.** Adding 12 structurally screened
   human chains grew the training pool to 67. On the same 34 test chains,
   the 64-chain controls gained **0.0068 AP** over their nested 55-chain

@@ -1,0 +1,124 @@
+{
+  "evaluation_lock": {
+    "cohort_sha256": "adcd4724d4f63e2f6a20cb9bde85da848c4805fe5a577c88a048a6ad6941d93e",
+    "frozen_models_sha256": "e2521a6554ee0315dd3e2941c4e528537ea2ff8c627d170a0188704be9fc98cb",
+    "matches_archived_reference_parameters_and_scores": true,
+    "predictions_sha256": "06f01dc4815f5a206615f72824257b01327df4260aa046d3d942d9c819229ea2",
+    "screen_sha256": "bc55caf26e8833c3048f66d640bc014ae556a1f0b8848e3e33875c74a748be07"
+  },
+  "sources": {
+    "set_a": {
+      "components": 3,
+      "constant_score_macro_ap": 0.07648937944583552,
+      "evaluable_chains": 7,
+      "evaluated_residues": 1963,
+      "full_minus_static": {
+        "ci_95": [
+          -0.06837329916936558,
+          0.08265989238107152
+        ],
+        "difference": -0.043527525708604686,
+        "groups": 3,
+        "proteins": 7
+      },
+      "models": {
+        "esm": {
+          "average_precision": 0.1554922686577526,
+          "brier_calibrated": 0.0685761330102213,
+          "brier_raw": 0.08538749130978847
+        },
+        "esm_static": {
+          "average_precision": 0.18630432323856808,
+          "brier_calibrated": 0.06756959122550933,
+          "brier_raw": 0.07955200286399514
+        },
+        "full": {
+          "average_precision": 0.18278235836985873,
+          "brier_calibrated": 0.0674927130356822,
+          "brier_raw": 0.08053609681457333
+        },
+        "gnm": {
+          "average_precision": 0.1407517511720195,
+          "brier_calibrated": 0.06884812915878531,
+          "brier_raw": 0.06882693107429831
+        },
+        "onehot": {
+          "average_precision": 0.09749784944433929,
+          "brier_calibrated": 0.06937950776951603,
+          "brier_raw": 0.06936382984611025
+        },
+        "static_contacts": {
+          "average_precision": 0.183911403990013,
+          "brier_calibrated": 0.06714929981223887,
+          "brier_raw": 0.0675131539774698
+        },
+        "static_geometry": {
+          "average_precision": 0.22630988407846342,
+          "brier_calibrated": 0.06566096490029937,
+          "brier_raw": 0.06505113839850207
+        },
+        "static_gnm": {
+          "average_precision": 0.2283378322078924,
+          "brier_calibrated": 0.06571864328150157,
+          "brier_raw": 0.06536341248518418
+        }
+      },
+      "positive_residues": 147
+    },
+    "sets_bc": {
+      "components": 1,
+      "constant_score_macro_ap": 0.03470437017994858,
+      "evaluable_chains": 2,
+      "evaluated_residues": 778,
+      "full_minus_static": {
+        "ci_95": null,
+        "difference": 0.01600674644244659,
+        "groups": 1,
+        "proteins": 2
+      },
+      "models": {
+        "esm": {
+          "average_precision": 0.09346188258723452,
+          "brier_calibrated": 0.034224321064001174,
+          "brier_raw": 0.04380739008813175
+        },
+        "esm_static": {
+          "average_precision": 0.07515359246566944,
+          "brier_calibrated": 0.03343126713397526,
+          "brier_raw": 0.03902250309535589
+        },
+        "full": {
+          "average_precision": 0.06465335109770345,
+          "brier_calibrated": 0.03420328279995802,
+          "brier_raw": 0.04427229331269581
+        },
+        "gnm": {
+          "average_precision": 0.06815474719736371,
+          "brier_calibrated": 0.033120664955147816,
+          "brier_raw": 0.03335061235440455
+        },
+        "onehot": {
+          "average_precision": 0.0419321125735536,
+          "brier_calibrated": 0.03471573254054488,
+          "brier_raw": 0.03514292446980365
+        },
+        "static_contacts": {
+          "average_precision": 0.10739445522822516,
+          "brier_calibrated": 0.03321678626539148,
+          "brier_raw": 0.03364450776614459
+        },
+        "static_geometry": {
+          "average_precision": 0.04864660465525687,
+          "brier_calibrated": 0.03560393334966166,
+          "brier_raw": 0.03770383410583551
+        },
+        "static_gnm": {
+          "average_precision": 0.042671410871459294,
+          "brier_calibrated": 0.036768251779871766,
+          "brier_raw": 0.04002534883120778
+        }
+      },
+      "positive_residues": 27
+    }
+  }
+}

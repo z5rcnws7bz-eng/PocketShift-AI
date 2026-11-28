@@ -115,8 +115,11 @@ cross-partition separation by both criteria. On the same 34 test chains
 and 21 validation chains, 64 paired controls compared matched 55-chain
 training samples that allowed structural relatives of test with nested
 72-chain extensions. We repeated the size comparison in an expanded,
-structurally screened training pool of 67 chains. UniSave was used to
-audit historical sequence availability.
+structurally screened training pool of 67 chains. We evaluated the
+frozen 67-chain fit on new human apo structures from two external source
+strata after direct chain and domain screening against all 67 training
+and 21 validation chains. UniSave was used to audit historical sequence
+availability.
 
 \textbf{Results.} Across 47 test structures in the original
 sequence-screened analysis, full fusion achieved 0.329 macro per-protein
@@ -130,14 +133,18 @@ on average (95\% test-component interval −0.034 to 0.153). Adding 17
 chains in the mixed-pool controls increased it by 0.013 (0.007 to
 0.018). In the expanded screened pool, increasing from 55 to 64 chains
 raised AP by 0.0068 (0.0030 to 0.0118). The full 67-chain fit and
-original filtered 55-chain fit both rounded to 0.245 AP.
+original filtered 55-chain fit both rounded to 0.245 AP. On seven
+external Set A chains, frozen full fusion achieved 0.183 AP versus 0.226
+for static geometry, a difference of −0.044 (95\% component interval
+−0.068 to 0.083). The two external cryo-EM chains formed one component.
 
 \textbf{Conclusions.} The fusion advantage seen in the original split
 was small and uncertain after structural screening and refitting.
 Increasing training size within the screened pool modestly improved mean
 AP across nested draws. The full screened pool performed similarly to
 the original 55-chain reference, indicating sensitivity to which chains
-were included. ESM-2 checkpoint membership remains unresolved.
+were included. The external evaluation did not establish a fusion
+advantage. ESM-2 checkpoint membership remains unresolved.
 
 \section{Introduction}\label{introduction}
 
@@ -421,6 +428,43 @@ throughout. We froze predictions before remapping test outcomes for this
 replay and used the same per-protein AP and paired test-component
 bootstrap as for the earlier size controls. {[}22{]}
 
+\subsection{External human cohort and frozen-model
+evaluation}\label{external-human-cohort-and-frozen-model-evaluation}
+
+We sourced candidate apo--holo records from Set A and the separately
+curated cryo-EM Sets B+C of the ACF study. We required a single human
+UniProt accession, study construct eligibility, usable apo C\(\alpha\)
+coordinates, and an RCSB 30\% sequence cluster. We excluded previously
+used PocketShift apo entries and UniProt accessions, including those of
+the original internal test set. Source receptor and residue annotation
+files were deferred until predictions were locked. {[}8, 23, 24{]}
+
+Initial screening required at least 70\% PDBe CATH coverage of the
+external chains and yielded an empty cohort. Before reviewing
+predictions or source outcomes, we amended the screen to use direct
+alignment to every development chain and every mapped development CATH
+domain with at least 20 observed C\(\alpha\) positions. We excluded
+candidate components linked to development by exact sequence, UniProt
+accession, a sequence cluster, a mapped CATH superfamily where
+available, a whole-chain US-align TM-score of at least 0.50 normalized
+by the shorter chain, or a candidate-to-domain TM-score of at least 0.50
+normalized by the development domain. For equal-length chains we used
+the larger normalized score. The graph included links among eligible
+candidates so that indirect development links also triggered exclusion.
+{[}12, 13, 24{]}
+
+The 67-chain analysis archived hashes of the fitted parameters and the
+original 34-chain predictions. We recovered the eight fits from the same
+67 training chains and their 21 validation chains, required exact
+equality to both archived hashes, and applied the recovered parameters
+and calibration maps to external apo features. We froze predictions
+before retrieving the source receptor and labels. We evaluated the
+intersection of observed residues with unambiguous author numbers and
+matching amino-acid identities. Each source stratum retained its
+published computational labels. We report macro per-protein AP by
+stratum and a paired component-bootstrap interval for strata with more
+than one eligible structural component. {[}22--24{]}
+
 \subsection{Alzheimer-associated structures and
 implementation}\label{alzheimer-associated-structures-and-implementation}
 
@@ -693,6 +737,41 @@ contrasts with 95\% test-component intervals. D, full-fusion AP minus
 static-geometry AP. Small markers represent training draws. Diamonds
 mark draw means or single reference fits.
 
+\subsection{External human evaluation of the frozen 67-chain
+fit}\label{external-human-evaluation-of-the-frozen-67-chain-fit}
+
+Of 57 Set A and 45 scorable Sets B+C source entries, 15 Set A and eight
+Sets B+C human chains met metadata and structure eligibility before the
+direct alignment screen. Nine passed the amended screen. The nine chains
+yielded 792 comparisons with whole development chains and 1,161
+comparisons with 129 annotated development domains, with zero detected
+cross-partition links. The seven Set A chains occupied three structural
+components. Both cryo-EM chains occupied a single component. On the
+intersected receptor universe, 1,963 Set A residues contained 147
+positives, and 778 Sets B+C residues contained 27 positives. All 174
+source positives mapped. {[}23, 24{]}
+
+On Set A, full fusion achieved \textbf{0.183 AP} and static geometry
+achieved \textbf{0.226 AP}. The paired difference was \textbf{−0.044 AP}
+(descriptive 95\% component-bootstrap interval −0.068 to 0.083). Static
+geometry with harmonic features had the highest observed mean AP
+(0.228). On Sets B+C, full fusion achieved \textbf{0.065 AP} and static
+geometry \textbf{0.049 AP}, a difference of \textbf{0.016 AP}. One
+component supported only a descriptive contrast. The two strata were
+analyzed separately. {[}24{]}
+
+\pandocbounded{\includegraphics[keepaspectratio,alt={External human
+cohort screening and frozen-model
+results}]{figures/external_human_cohort.png}}
+
+\textbf{Figure 7.} A, screening attrition by source. B, macro
+per-protein AP for the eight frozen fits by source. C, individual chain
+differences and source-level mean differences between full fusion and
+static geometry. Whiskers show the descriptive 95\% component interval
+for Set A. D, highest TM-score to a development domain for each retained
+chain, normalized by the development domain length. The dashed line
+marks the 0.50 exclusion threshold.
+
 \subsection{Exploratory human BACE1
 comparison}\label{exploratory-human-bace1-comparison}
 
@@ -708,7 +787,7 @@ structure-catalog cases. {[}5, 15, 19{]}
 \pandocbounded{\includegraphics[keepaspectratio,alt={BACE1 coordinate
 comparison}]{figures/bace1_coordinates.png}}
 
-\textbf{Figure 7.} Deposited BACE1 structures 3TPJ and 3TPP. A, matched
+\textbf{Figure 8.} Deposited BACE1 structures 3TPJ and 3TPP. A, matched
 C\(\alpha\) traces projected onto the first two apo principal axes after
 superposition. B, matched-residue displacement. Gaps indicate missing
 correspondences.
@@ -752,8 +831,7 @@ could add test relatives in absolute terms. The 55-chain filtered fit is
 a single reference cohort, and the mixed-pool contrast does not identify
 the effect of structural proximity in isolation. CATH coverage remains
 partial for some retained chains, and cross-domain similarity outside
-the adopted thresholds can still go undetected. An independently curated
-structural holdout would provide a stronger test of transfer.
+the adopted thresholds can still go undetected.
 
 The expanded screened pool provides a separate size contrast under the
 structural exclusions. Nested additions improved average full-fusion AP
@@ -767,14 +845,26 @@ under this chain-level label policy. The fixed validation and test
 chains were already used in the earlier analyses, and the structural
 exclusion cannot resolve unknown ESM-2 exposure.
 
-The UniSave audit likewise distinguishes historical sequence
-availability from confirmed model exposure. Coverage of the historical
-human sequences was high, making pretraining novelty an unsupported
-interpretation of the ESM-2 result. The benchmark evaluates transfer of
-a frozen representation to residue annotations. Demonstrating
-generalization to sequences outside ESM-2's training distribution would
-require an exact training membership record or a separately justified
-temporal and homology exclusion design.
+The independently sourced external assessment provides a check on
+transfer of the frozen 67-chain models. The Set A point estimate favored
+static geometry, with substantial uncertainty across three structural
+components. The two cryo-EM chains offer one component of evidence.
+Differences in experimental modality, guard-band policy and
+computational label construction constrain comparisons across the
+external strata and the internal test set. External chains lacked
+adequate CATH coverage. Direct alignments addressed similarity to whole
+development chains and mapped development domains, with residual
+uncertainty for unannotated development regions and similarities below
+the adopted threshold. {[}23, 24{]}
+
+The UniSave audit distinguishes historical sequence availability from
+confirmed model exposure. Coverage of the historical human sequences was
+high, making pretraining novelty an unsupported interpretation of the
+ESM-2 result. The benchmark evaluates transfer of a frozen
+representation to residue annotations. Demonstrating generalization to
+sequences outside ESM-2's training distribution would require an exact
+training membership record or a separately justified temporal and
+homology exclusion design.
 
 The eligible human cohort is small and selected based on deposited
 structures, resolved residues, and recorded paired conformations. Some
@@ -801,9 +891,11 @@ mixed-pool controls showed a larger point shift at fixed size than from
 adding 17 chains, with uncertainty in the fixed-size contrast. Within
 the expanded screened pool, adding nine chains increased mean AP by
 0.0068 across paired draws, while the full 67-chain fit performed
-similarly to the original 55-chain reference. These estimates remain
-conditional on the training composition and retrospectively reused test
-chains.
+similarly to the original 55-chain reference. The training-size
+estimates remain conditional on the training composition and
+retrospectively reused internal test chains. The frozen external
+evaluation found no clear fusion advantage across the screened human
+strata.
 
 \section{Declarations}\label{declarations}
 
@@ -811,8 +903,10 @@ chains.
 the experimental structures are available through the Protein Data Bank.
 PocketShift AI provides executed notebooks, input manifests, frozen
 predictions, per-protein AP, the retrospective audit, the stricter
-holdout artifacts, and per-chain AP for all training-size controls.
-{[}1, 16--22{]}
+holdout artifacts, per-chain AP for all training-size controls, and
+external screening and frozen evaluation artifacts. External source
+manifests and data are available through the ACF study repository. {[}1,
+16--24{]}
 
 \textbf{Ethics and scope.} The project used public molecular structures,
 protein sequences, and annotations. It involved no participant
@@ -947,6 +1041,16 @@ the verified artifacts and the draft before submission.
   \href{../protocols/expanded_structural_pool.md}{Specification} ·
   \href{../results/expanded_controls/README.md}{Screening and repeated
   control results}
+\item
+  Yu S, Wu X. Auditable Algebraic Counting Field for Cryptic-Pocket
+  Detection from Apo Structures. arXiv:2610.00988. 2026.
+  \href{https://arxiv.org/abs/2610.00988}{Preprint} ·
+  \href{https://github.com/shaneraphel/geoaudit-cryptobench/tree/b2da11bfbf926861f91bbb8e3328fe4415e9c565/data/external}{Pinned
+  external datasets}
+\item
+  PocketShift AI. Frozen-model external human evaluation.
+  \href{../protocols/new_human_cohort.md}{Screening and evaluation
+  protocol} · \href{../results/new_cohort/README.md}{Results}
 \end{enumerate}
 
 \end{document}

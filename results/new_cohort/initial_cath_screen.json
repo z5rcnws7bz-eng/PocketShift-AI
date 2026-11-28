@@ -1,0 +1,25 @@
+{
+  "cross_pairs_checked_for_retained": 0,
+  "expanded_cohort_sha256": "5721137ceec775223530ed1e5d5e5284fd8781479dbc5d7a35567452a79f6324",
+  "model_sha256": "e2521a6554ee0315dd3e2941c4e528537ea2ff8c627d170a0188704be9fc98cb",
+  "new_pairs_sha256": "eba8f06ffcbeb668fcb749a1c4cebacaa2c79cb40c33af85afe190e20ddaf9a5",
+  "retained_components": 0,
+  "retained_keys": [],
+  "source_counts": {
+    "set_a": {
+      "adequate_cath": 0,
+      "eligible_metadata": 15,
+      "retained": 0,
+      "source_chain": 57
+    },
+    "sets_bc": {
+      "adequate_cath": 0,
+      "eligible_metadata": 8,
+      "retained": 0,
+      "source_chain": 45
+    }
+  },
+  "structural_or_sequence_links_for_retained": 0,
+  "training_anchors": 67,
+  "validation_anchors": 21
+}
