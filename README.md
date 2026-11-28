@@ -27,9 +27,10 @@ structural comparison of two deposited human BACE1 structures.
   component-bootstrap interval **−0.044 to 0.064**). This retrospective
   rerun retained 34 original test chains. [Stricter holdout](results/strict_holdout/README.md)
 - **Expanded external human evaluation.** The frozen 67-chain models were
-  scored on **20 additional structural components** with evaluable outcomes.
-  The full-fusion minus static-geometry difference was **+0.016 AP** in
-  CryptoBank and **−0.002 AP** in D3PM. Both component intervals spanned zero.
+  scored on **20 additional structural components** using the same 5 Å holo
+  ligand-contact projection rule for both sources. The full-fusion minus
+  static-geometry difference was **+0.007 AP** in CryptoBank and
+  **−0.002 AP** in D3PM. Both component intervals spanned zero.
   [Expanded results and audit](results/expanded_external_human/README.md)
 - **Frozen external evaluation.** Nine human apo chains from an independent
   source passed the whole-chain and domain screen against all 67 training

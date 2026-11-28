@@ -119,8 +119,9 @@ structurally screened training pool of 67 chains. We evaluated the
 frozen 67-chain fit on new human apo structures from two external source
 strata after direct chain and domain screening against all 67 training
 and 21 validation chains. A second external evaluation added human
-structural components from CryptoBank and D3PM and kept their distinct
-residue outcomes separate. UniSave was used to audit historical sequence
+structural components from CryptoBank and D3PM using the same holo
+ligand-contact residue-labeling rule while reporting the two source
+strata separately. UniSave was used to audit historical sequence
 availability.
 
 \textbf{Results.} Across 47 test structures in the original
@@ -139,8 +140,8 @@ original filtered 55-chain fit both rounded to 0.245 AP. On seven
 external Set A chains, frozen full fusion achieved 0.183 AP versus 0.226
 for static geometry, a difference of −0.044 (95\% component interval
 −0.068 to 0.083). The two external cryo-EM chains formed one component.
-Twenty additional external components yielded a paired gain of 0.016 AP
-in CryptoBank (12 chains, 95\% interval −0.059 to 0.085) and −0.002 AP
+Twenty additional external components yielded a paired gain of 0.007 AP
+in CryptoBank (12 chains, 95\% interval −0.057 to 0.068) and −0.002 AP
 in D3PM (eight chains, −0.055 to 0.054).
 
 \textbf{Conclusions.} The fusion advantage seen in the original split
@@ -494,15 +495,14 @@ before prediction. We verified the archived parameter and original-test
 prediction hashes again and froze new apo-only scores before evaluating
 either residue endpoint. {[}22, 24, 27{]}
 
-CryptoBank positives were released apo pocket residues with exact author
-identifiers and residue identity in the observed apo chain. D3PM
-positives were residues with a heavy atom within 5 Å of the specified
-holo ligand, projected onto corresponding observed apo residues. D3PM
-required an unambiguous sequence alignment, adequate contact mapping,
-and no contact by the same ligand at the apo site. Each evaluable chain
-had at least three mapped positives and a comparison residue. We
-calculated macro AP and paired 95\% component-bootstrap intervals
-separately for the two endpoints. {[}25--27{]}
+Both CryptoBank and D3PM used the same residue-labeling rules. Positives
+were residues with a heavy atom within 5 Å of the specified holo ligand,
+projected onto corresponding observed apo residues. Both strata required
+an unambiguous sequence alignment, adequate contact mapping, and no
+contact by the same ligand at the apo site. Each evaluable chain had at
+least three mapped positives and a comparison residue. We calculated
+macro AP and paired 95\% component-bootstrap intervals separately for
+the two source strata. {[}25--27{]}
 
 \subsection{Alzheimer-associated structures and
 implementation}\label{alzheimer-associated-structures-and-implementation}
@@ -824,10 +824,10 @@ from nine chains in four components to 29 chains in 24 components across
 sources. One CryptoBank and four D3PM representatives failed outcome
 mapping. {[}27{]}
 
-CryptoBank included 12 chains with 128 positives among 2,710 evaluated
-residues. Full fusion achieved \textbf{0.165 AP} versus \textbf{0.149}
-for static geometry, a difference of \textbf{+0.016 AP} (95\%
-component-bootstrap interval −0.059 to 0.085). D3PM included eight
+CryptoBank included 12 chains with 163 positives among 2,645 evaluated
+residues. Full fusion achieved \textbf{0.181 AP} versus \textbf{0.175}
+for static geometry, a difference of \textbf{+0.007 AP} (95\%
+component-bootstrap interval −0.057 to 0.068). D3PM included eight
 chains with 124 positives among 1,529 evaluated residues. Full fusion
 achieved \textbf{0.275 AP} versus \textbf{0.277}, a difference of
 \textbf{−0.002 AP} (95\% interval −0.055 to 0.054). {[}27{]}
@@ -928,12 +928,13 @@ uncertainty for unannotated development regions and similarities below
 the adopted threshold. {[}23, 24{]}
 
 The two added datasets increased the number of independent structural
-components, with paired intervals spanning zero for both endpoints.
-CryptoBank ascertainment depends on a structural classifier, while D3PM
-outcomes identify ligand contacts in expanding apo--holo pockets. Those
-differences motivate source-specific reporting. The samples remain
-conditional on deposited structure pairs, outcome mapping, and
-still-detectable relatedness. {[}25--27{]}
+components under a unified 5 Å holo ligand-contact labeling rule, with
+paired intervals spanning zero for both strata. CryptoBank ascertainment
+depends on a structural classifier, while D3PM pairs are selected for
+expanding apo--holo pockets. Those pair-selection differences motivate
+source-specific reporting. The samples remain conditional on deposited
+structure pairs, outcome mapping, and still-detectable relatedness.
+{[}25--27{]}
 
 The UniSave audit distinguishes historical sequence availability from
 confirmed model exposure. Coverage of the historical human sequences was

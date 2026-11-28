@@ -1,7 +1,6 @@
 """Verify and lock the frozen fit, then score the two external outcome strata."""
 import argparse
 import gzip
-import json
 from pathlib import Path
 
 import gemmi
@@ -15,36 +14,8 @@ from pocketshift.features import observed_atoms
 from pocketshift.model import digest
 from pocketshift.provenance import write_json
 from pocketshift.study_data import download
-from prepare_expanded_external_human import cryptobank_release
 from prepare_new_cohort import expanded_inputs
 from screen_expanded_external_human import ARCHIVE, ROOT, WORK
-
-
-def cryptobank_contacts(sources, release_path):
-    filename = "cryptobank_apo_contacts.json"
-    archived = ARCHIVE / filename
-    if archived.is_file():
-        contacts = read_json(archived)
-    elif sources:
-        table = cryptobank_release(release_path)
-        contacts = {}
-        for key, source in sources.items():
-            record = table.iloc[source["source_ordinal"]]
-            if (
-                record["structureId_apo"] != key.replace(":", "_")
-                or record["structureId"] != f"{source['holo_pdb']}_{source['holo_chain']}"
-                or record["ligandId"] != source["ligand"]
-                or record["resid"] != source["ligand_author_id"]
-                or record["selected_score"] != source["source_score"]
-            ):
-                raise ValueError(f"CryptoBank ordinal and metadata differ: {key}")
-            contacts[key] = json.loads(record["apo_lig_seq"])
-    else:
-        contacts = {}
-    if set(contacts) != sources.keys():
-        raise ValueError("The CryptoBank apo annotation archive differs from the locked cohort")
-    write_json(WORK / filename, contacts)
-    return contacts
 
 
 def aligned_indices(apo, holo):
@@ -87,9 +58,9 @@ def ligand_contacts(path, chain, ligand):
     ]
 
 
-def mapper(contacts, holo_manifest):
+def mapper(holo_manifest):
     def map_chain(row, score, feature, source):
-        key, group = row["key"], row["source"]
+        group = row["source"]
         authors = score["author_residues"]
         seq = feature["seq"].tolist()
         record = {"source": group, "observed_apo_residues": len(seq)}
@@ -97,43 +68,32 @@ def mapper(contacts, holo_manifest):
         def excluded(reason):
             return None, None, {**record, "exclusion": reason}
 
-        if group == "cryptobank":
-            source_positive = contacts[key]
-            positives = {
-                idx for idx, (author, position) in enumerate(zip(authors, seq, strict=True))
-                if author in source_positive
-                and gemmi.find_tabulated_residue(source_positive[author]).one_letter_code.upper()
-                == row["sequence"][position]
-            }
-            eligible = list(range(len(seq)))
-            positive_count = len(source_positive)
-        else:
-            holo = source["holo_construct"]
-            correspondence = aligned_indices(row["sequence"], holo["sequence"])
-            if not correspondence:
-                return excluded("constructs_not_unambiguously_aligned")
-            path = WORK / "holo_coordinates" / f"{holo['apo']}.cif.gz"
-            expected = holo_manifest.get(holo["apo"])
-            holo_manifest[holo["apo"]] = download(
-                f"https://files.rcsb.org/download/{holo['apo']}.cif.gz", path, expected,
-            )
-            holo_pos, _, _ = observed_atoms(path, holo)
-            observed = set(holo_pos)
-            candidates = [sites & observed for sites in ligand_contacts(path, holo["label_chain"], source["ligand"])]
-            if not candidates:
-                return excluded("no_observed_holo_ligand")
-            pocket = max(candidates, key=len)
-            if any(other != pocket and len(other) == len(pocket) for other in candidates):
-                return excluded("ambiguous_holo_ligand_copy")
-            positive_count = len(pocket)
-            eligible = [i for i, pos in enumerate(seq) if correspondence.get(pos) in observed]
-            positives = {i for i in eligible if correspondence[seq[i]] in pocket}
-            if len(positives) < 0.8 * positive_count:
-                return excluded("insufficient_apo_contact_coverage")
-            apo = ROOT / "data/raw/study" / f"{row['apo']}.cif.gz"
-            local_sites = ligand_contacts(apo, row["label_chain"], source["ligand"])
-            if any({seq[i] for i in positives} & site for site in local_sites):
-                return excluded("same_ligand_contacts_apo_site")
+        holo = source["holo_construct"]
+        correspondence = aligned_indices(row["sequence"], holo["sequence"])
+        if not correspondence:
+            return excluded("constructs_not_unambiguously_aligned")
+        path = WORK / "holo_coordinates" / f"{holo['apo']}.cif.gz"
+        expected = holo_manifest.get(holo["apo"])
+        holo_manifest[holo["apo"]] = download(
+            f"https://files.rcsb.org/download/{holo['apo']}.cif.gz", path, expected,
+        )
+        holo_pos, _, _ = observed_atoms(path, holo)
+        observed = set(holo_pos)
+        candidates = [sites & observed for sites in ligand_contacts(path, holo["label_chain"], source["ligand"])]
+        if not candidates:
+            return excluded("no_observed_holo_ligand")
+        pocket = max(candidates, key=len)
+        if any(other != pocket and len(other) == len(pocket) for other in candidates):
+            return excluded("ambiguous_holo_ligand_copy")
+        positive_count = len(pocket)
+        eligible = [i for i, pos in enumerate(seq) if correspondence.get(pos) in observed]
+        positives = {i for i in eligible if correspondence[seq[i]] in pocket}
+        if len(positives) < 0.8 * positive_count:
+            return excluded("insufficient_apo_contact_coverage")
+        apo = ROOT / "data/raw/study" / f"{row['apo']}.cif.gz"
+        local_sites = ligand_contacts(apo, row["label_chain"], source["ligand"])
+        if any({seq[i] for i in positives} & site for site in local_sites):
+            return excluded("same_ligand_contacts_apo_site")
 
         record["source_positive_residues"] = positive_count
         if len(positives) < 3 or len(eligible) <= len(positives):
@@ -150,7 +110,6 @@ def mapper(contacts, holo_manifest):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cryptobank-release", type=Path, default=WORK / "cryptobank.zip")
     parser.add_argument("--lock-only", action="store_true")
     args = parser.parse_args()
     cohort_path = WORK / "cohort.json"
@@ -184,12 +143,10 @@ def main():
 
     pair_manifest = read_json(manifest_path)["source_pairs"]
     sources = {key: pair_manifest[key] for key in predictions}
-    contacts = cryptobank_contacts({k: v for k, v in sources.items() if v["source"] == "cryptobank"},
-                                   args.cryptobank_release)
     holo_lock_path = ARCHIVE / "holo_coordinate_hashes.json"
     holo_hashes = read_json(holo_lock_path) if holo_lock_path.is_file() else {}
     evaluate(
-        rows, predictions, lock, work=WORK, sources=sources, mapper=mapper(contacts, holo_hashes),
+        rows, predictions, lock, work=WORK, sources=sources, mapper=mapper(holo_hashes),
         source_groups=("cryptobank", "d3pm"),
     )
     write_json(WORK / holo_lock_path.name, holo_hashes)

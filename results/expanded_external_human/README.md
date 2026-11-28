@@ -9,12 +9,13 @@ structural components. Each source retains its own endpoint.
 
 | Source | Evaluable chains and components | Matched residues | Positives | Full fusion AP | Static geometry AP | Paired difference (95% component interval) |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| CryptoBank | 12 | 2,710 | 128 | 0.165 | 0.149 | +0.016 (−0.059 to +0.085) |
+| CryptoBank | 12 | 2,645 | 163 | 0.181 | 0.175 | +0.007 (−0.057 to +0.068) |
 | D3PM | 8 | 1,529 | 124 | 0.275 | 0.277 | −0.002 (−0.055 to +0.054) |
 
-Both intervals span zero. CryptoBank uses source-classified apo pocket
-annotations. D3PM tests holo ligand-site localization in pairs selected
-for apo–holo pocket motion and expansion. AP is averaged per chain.
+Both intervals span zero. Both sources use the same residue-labeling rule:
+5 Å holo ligand heavy-atom contacts projected onto identical observed
+apo–holo positions, with the two source strata kept separate because
+their pair-selection rules differ. AP is averaged per chain.
 [All model metrics](heldout_metrics.json) ·
 [Per-chain metrics](per_protein_metrics.json) ·
 [Figure](../../manuscript/figures/expanded_external_human.png)
@@ -35,9 +36,10 @@ remain unresolved.
 The recovered model and original 34-chain predictions matched their
 archived hashes. Predictions for the 25 external representatives were
 locked before residue outcomes were mapped. Five representatives failed
-outcome mapping. One CryptoBank chain had too few mapped positives.
-Two D3PM construct alignments were unresolved, one chain had ambiguous
-holo ligand copies, and one had inadequate apo contact coverage.
+outcome mapping. One CryptoBank chain had inadequate apo contact
+coverage. Two D3PM construct alignments were unresolved, one chain had
+ambiguous holo ligand copies, and one had inadequate apo contact
+coverage.
 
 [Candidate and source manifest](candidate_manifest.json) ·
 [Screening summary](screening_summary.json) ·
