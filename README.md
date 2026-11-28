@@ -26,6 +26,11 @@ structural comparison of two deposited human BACE1 structures.
   **0.239** for static geometry. The paired gain was **0.006 AP** (95%
   component-bootstrap interval **−0.044 to 0.064**). This retrospective
   rerun retained 34 original test chains. [Stricter holdout](results/strict_holdout/README.md)
+- **Repeated size-matched controls.** On the same 34 test chains, full
+  fusion averaged **0.296 AP** in 64 matched 55-chain controls, versus
+  **0.245** for the filtered 55-chain fit. Nested 72-chain controls
+  averaged **0.309**. The fixed-size effect had a test-component interval
+  spanning zero. [Control results](results/size_controls/README.md)
 - **Original held-out evaluation.** Full fusion reached **0.329** macro average
   precision versus **0.232** for the validation-selected static model.
   The paired gain was **0.097 AP** (95% family-bootstrap interval

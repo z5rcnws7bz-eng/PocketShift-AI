@@ -1,0 +1,8 @@
+{
+  "seed": 20261129,
+  "replicates": 64,
+  "larger_training_chains": 72,
+  "mean_observed_residue_tolerance_fraction": 0.05,
+  "linked_fraction_tolerance": 0.03,
+  "maximum_attempts": 250000
+}

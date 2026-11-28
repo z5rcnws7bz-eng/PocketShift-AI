@@ -55,25 +55,11 @@ def macro_ap(labels, scores):
     return float(np.mean(terms)) if terms else None
 
 
-def fit(root: Path, *, baselines_only: bool = False):
-    output = root / "build/study"
-    config = read_json(root / "configs/study.json")
-    development_labels = output / "development_labels.npz"
-    with np.load(development_labels) as arrays:
-        labels = dict(arrays)
-    train = load_features(root, {"train"})
-    validation = load_features(root, {"validation"})
-    test = [] if baselines_only else load_features(root, {"test"})
-    if set(labels) != {row["key"] for row, _ in (*train, *validation)}:
-        raise ValueError("Staged label keys differ from the development feature cohort")
+def fit_models(train, validation, test, labels, config, *, baselines_only=False):
+    """Fit the fixed model specifications and score apo-only feature blocks."""
     train_y = np.concatenate([labels[row["key"]] for row, _ in train])
     val_y = [labels[row["key"]] for row, _ in validation]
-    frozen = {
-        "schema": "pocketshift.study.v1", "seed": config["seed"],
-        "study_config_sha256": digest(root / "configs/study.json"),
-        "cohort_sha256": digest(output / "cohort.json"),
-        "models": {},
-    }
+    models = {}
     predictions = {item["key"]: {
         "family": item["family"], "author_residues": values["author"].tolist(),
         "scores": {}, "calibrated": {},
@@ -99,7 +85,7 @@ def fit(root: Path, *, baselines_only: bool = False):
         validation_logits = [logits(values) for _, values in validation]
         calibration = LogisticRegression(C=1.0, max_iter=1000, random_state=config["seed"])
         calibration.fit(np.concatenate(validation_logits).reshape(-1, 1), np.concatenate(val_y))
-        frozen["models"][name] = {
+        models[name] = {
             "feature_blocks": list(blocks),
             "feature_count": int(train_x.shape[1]),
             "validation_macro_ap": macro_ap(val_y, validation_logits),
@@ -113,13 +99,36 @@ def fit(root: Path, *, baselines_only: bool = False):
             score = logits(values)
             p["scores"][name] = np.round(expit(score), 8).tolist()
             p["calibrated"][name] = np.round(calibration.predict_proba(score[:, None])[:, 1], 8).tolist()
+    return models, predictions, len(train_y)
+
+
+def fit(root: Path, *, baselines_only: bool = False):
+    output = root / "build/study"
+    config = read_json(root / "configs/study.json")
+    development_labels = output / "development_labels.npz"
+    with np.load(development_labels) as arrays:
+        labels = dict(arrays)
+    train = load_features(root, {"train"})
+    validation = load_features(root, {"validation"})
+    test = [] if baselines_only else load_features(root, {"test"})
+    if set(labels) != {row["key"] for row, _ in (*train, *validation)}:
+        raise ValueError("Staged label keys differ from the development feature cohort")
+    models, predictions, training_residues = fit_models(
+        train, validation, test, labels, config, baselines_only=baselines_only
+    )
+    frozen = {
+        "schema": "pocketshift.study.v1", "seed": config["seed"],
+        "study_config_sha256": digest(root / "configs/study.json"),
+        "cohort_sha256": digest(output / "cohort.json"),
+        "models": models,
+    }
     validation_scores = {name: d["validation_macro_ap"] for name, d in frozen["models"].items()}
     if baselines_only:
         write_json(output / "validation_baselines.json", validation_scores)
         return validation_scores
     static = ("static_contacts", "static_geometry")
     frozen["selected_static"] = max(static, key=lambda name: frozen["models"][name]["validation_macro_ap"])
-    frozen["training_residues"] = len(train_y)
+    frozen["training_residues"] = training_residues
     frozen["model_counts"] = {"train": len(train), "validation": len(validation), "test": len(test)}
     write_json(output / "frozen_models.json", frozen)
     write_json(output / "frozen_test_scores.json", predictions)

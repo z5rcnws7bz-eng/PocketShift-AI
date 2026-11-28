@@ -10,11 +10,11 @@ Author names, affiliations, and corresponding author are to be confirmed.
 
 **Background.** Ligand-associated conformations can expose binding regions that are difficult to identify in a single apo structure. Protein language model embeddings and structural descriptors may improve residue ranking, but benchmark relatedness and pretraining exposure complicate interpretation.
 
-**Methods.** We compared eight logistic models on a human subset of CryptoBench. Development and test partitions were separated by components based on RCSB 30% sequence clusters, exact sequences, UniProt accessions, and co-occurring annotated chains. The primary comparison was full fusion of frozen ESM-2 embeddings, apo C$\alpha$ geometry, and harmonic network features versus a static model selected on validation. A retrospective follow-up audited structural relatedness using US-align and CATH, then refit all models after enforcing cross-partition separation by both criteria. UniSave was used to check historical sequence availability in the ESM-2 source-release period.
+**Methods.** We compared eight logistic models on a human subset of CryptoBench. Development and test partitions were separated by components based on RCSB 30% sequence clusters, exact sequences, UniProt accessions, and co-occurring annotated chains. The primary comparison was full fusion of frozen ESM-2 embeddings, apo C$\alpha$ geometry, and harmonic network features versus a static model selected on validation. A retrospective follow-up audited structural relatedness using US-align and CATH, then refit all models after enforcing cross-partition separation by both criteria. On the same 34 test chains and 21 validation chains, 64 paired controls compared matched 55-chain training samples that allowed structural relatives of test with nested 72-chain extensions. UniSave was used to audit historical sequence availability.
 
-**Results.** Across 47 test structures in the original sequence-screened analysis, full fusion achieved 0.329 macro per-protein average precision (AP) versus 0.232 for static geometry. The paired gain was 0.097 AP (95% component-bootstrap interval 0.044 to 0.153). The stricter structural split retained 55 training, 21 validation, and 34 test chains. After refitting, full fusion achieved 0.245 AP versus 0.239 for static geometry, a gain of 0.006 AP (95% interval −0.044 to 0.064). Forty-six of 47 original test constructs closely matched historical UniProtKB sequences. ESM-2 checkpoint membership remains unresolved.
+**Results.** Across 47 test structures in the original sequence-screened analysis, full fusion achieved 0.329 macro per-protein average precision (AP) versus 0.232 for static geometry. The paired gain was 0.097 AP (95% component-bootstrap interval 0.044 to 0.153). The stricter structural split retained 55 training, 21 validation, and 34 test chains. After refitting, full fusion achieved 0.245 AP versus 0.239 for static geometry, a gain of 0.006 AP (95% interval −0.044 to 0.064). At fixed size, the 55-chain controls increased full-fusion AP by 0.051 on average (95% test-component interval −0.034 to 0.153). Adding 17 chains in the nested controls increased it by 0.013 (0.007 to 0.018). ESM-2 checkpoint membership remains unresolved.
 
-**Conclusions.** The fusion advantage seen in the original split was small and uncertain after structural screening and refitting. The stricter rerun reused eligible original test chains, and the reduced development cohort limits attribution of the change to structural relatedness alone.
+**Conclusions.** The fusion advantage seen in the original split was small and uncertain after structural screening and refitting. The size-matched controls suggest that the filtering policy and development set size both warrant attention. The fixed-size comparison remains uncertain across test components.
 
 # Introduction
 
@@ -36,7 +36,7 @@ The modeling cohort consisted of entries with one annotated apo chain, one match
 
 ![Study workflow and model design](figures/study_design.png)
 
-**Figure 1.** Executed PocketShift workflow. The original experiment screened sequence families. After auditing its frozen holdout, the follow-up redefined the cohort and refit the same model specifications.
+**Figure 1.** Executed PocketShift workflow. The original experiment screened sequence families. After auditing its frozen holdout, the follow-up redefined the cohort, refit the same model specifications, and ran repeated size controls on the same validation and test chains.
 
 ## Coordinate mapping and study outcome
 
@@ -73,6 +73,14 @@ We defined a stricter retrospective split using the same candidate human chains,
 We kept eligible original test chains, removed their components from development, then kept the remaining original validation chains and removed their components from training. No chain moved to another split. We verified the absence of all three relation types across the retained partitions. Membership used structural and accession information. Test outcomes had been analyzed in the original experiment, so the result is a retrospective sensitivity analysis. [20]
 
 We refit all eight model specifications, with fresh standardization, logistic coefficients, and calibration on the stricter development data. We reselected the static comparator on validation, hashed predictions before mapping outcomes for this rerun, and recomputed intervals using the stricter connected components. We also extracted the original frozen models’ AP on the same retained test proteins. That matched descriptive comparison holds test membership constant while both the size and composition of development change. [20]
+
+## Repeated training-size controls
+
+We fixed the stricter holdout’s 34 test and 21 validation chains. The control training pool contained the 55 filtered training chains plus 33 CATH-eligible chains originally removed because their connected components contained a test chain. Training chains in components assigned to the fixed validation set remained excluded. This diagnostic comparison deliberately permits test relatives in the control training pool. [21]
+
+We drew 64 distinct 55-chain training sets, preserving original source-fold counts and matching mean observed C$\alpha$ count within 5% of the filtered set. Each draw had a nested 72-chain extension, with approximately proportional source-fold counts and the same length tolerance. The fraction of test-linked training chains was matched within three percentage points between paired sizes. This design preserves the smaller sample and approximately matches the composition of test linkage while increasing sample size. We separately fit the full 88-chain pool with the same validation and test cohorts. [21]
+
+We refit all eight models for every arm and fixed static geometry as the comparator for the contrasts. The original regularization, score processing, and calibration procedure were used throughout. Fit and score digests were recorded before this replay extracted test labels. We report average AP and the central 95% range across training draws. For paired effects, we first averaged per-chain differences across draws and then resampled the 28 stricter test components. These intervals incorporate variation across test components conditional on the realized training draws. They differ from the empirical range across resampled training sets. [21]
 
 ## Alzheimer-associated structures and implementation
 
@@ -135,13 +143,32 @@ On these same 34 test chains, the original frozen models scored 0.334 for full f
 
 **Figure 4.** Follow-up results. A, chain counts before and after structural filtering. B, original and refit model AP on the same 34 retained test chains. C, full-fusion gain over static geometry for each experiment, with 95% component-bootstrap intervals. D, raw and validation-calibrated Brier error in the stricter holdout.
 
+## Size-matched controls on the fixed test chains
+
+The 55-chain control draws averaged 13,967 observed training residues versus 14,031 for the filtered 55-chain fit. These controls contained 17–22 test-linked training chains each, and their nested 72-chain extensions contained 22–28. Static geometry remained the validation-selected comparator in all 130 fits. Table 2 summarizes mean AP. For full fusion, the central range across 55-chain draws was 0.278–0.309 and across 72-chain draws was 0.297–0.317. [21]
+
+| Training arm | Full-fusion macro AP | Static-geometry macro AP | Fusion gain |
+|---|---:|---:|---:|
+| Filtered, 55 chains | 0.245 | 0.239 | 0.006 |
+| Matched controls, 55 chains | 0.296 | 0.234 | 0.062 |
+| Nested extensions, 72 chains | 0.309 | 0.234 | 0.075 |
+| Full eligible pool, 88 chains | 0.318 | 0.234 | 0.084 |
+
+Table 2. Held-out AP on the same 34 chains for full fusion and static geometry. The control rows average 64 training draws.
+
+At 55 chains, allowing test-linked training components was associated with **+0.051** full-fusion AP relative to the filtered fit (95% test-component interval −0.034 to 0.153). Static geometry changed by −0.005 (−0.017 to 0.006), and the fusion-minus-static gap changed by +0.056 (−0.024 to 0.149). The paired addition of 17 chains increased full-fusion AP by **+0.013** (0.007 to 0.018) and the fusion gap by +0.013 (0.008 to 0.017). Static geometry changed by less than 0.001. [21]
+
+![Full-fusion performance and paired effects from the training-size controls](figures/size_matched_controls.png)
+
+**Figure 5.** A, full-fusion AP across training arms. B, AP difference between full fusion and static geometry. Small markers represent individual draws and diamonds mark the draw means or single reference fits. C, paired contrasts with 95% test-component bootstrap intervals. D, test-linked training fractions within paired draws.
+
 ## Exploratory human BACE1 comparison
 
 Both entries report an engineered BACE1 construct with K75A and E77A mutations. The apo and bound entries retained 377 and 375 observed C$\alpha$ atoms, respectively. Superposition of 375 matched atoms gave a global RMSD of 0.421 Å. The maximum matched displacement was 3.650 Å at author residue Ser10. The comparison demonstrates a reproducible mapping and quantifies structural differences between the deposits. It does not identify a cryptic pocket. GSK3B and CDK5 remained structure-catalog cases. [5, 15, 19]
 
 ![BACE1 coordinate comparison](figures/bace1_coordinates.png)
 
-**Figure 5.** Deposited BACE1 structures 3TPJ and 3TPP. A, matched C$\alpha$ traces projected onto the first two apo principal axes after superposition. B, matched-residue displacement. Gaps indicate missing correspondences.
+**Figure 6.** Deposited BACE1 structures 3TPJ and 3TPP. A, matched C$\alpha$ traces projected onto the first two apo principal axes after superposition. B, matched-residue displacement. Gaps indicate missing correspondences.
 
 # Discussion
 
@@ -149,7 +176,7 @@ Full fusion improved residue ranking in the original sequence-screened analysis.
 
 Validation calibration affected the two experiments differently. It modestly worsened full-model Brier error in the original analysis and reduced it in the stricter rerun, where the calibrated static geometry model still had lower error. These probabilities target benchmark annotations and depend on their prevalence and quality. They cannot be interpreted as physical pocket-opening probabilities.
 
-The original structural audit showed residual global and domain relatedness after sequence-family screening. Filtering on observed CATH superfamilies and bidirectional TM-scores removed those detected cross-partition links in the rerun. The original models' large AP gap persisted when evaluated on exactly the retained 34 test chains. That descriptive contrast supports distinguishing restriction of the test sample from refitting with a different development sample. The stricter split simultaneously removed related examples and reduced training and validation size. These changes prevent isolating either cause of the smaller effect. CATH coverage remains partial for some retained chains, and cross-domain similarity outside the adopted thresholds can still go undetected. An independently curated structural holdout would provide a stronger test of transfer.
+The original structural audit showed residual global and domain relatedness after sequence-family screening. Filtering on observed CATH superfamilies and bidirectional TM-scores removed those detected cross-partition links in the rerun. The original models' large AP gap persisted when evaluated on exactly the retained 34 test chains. That descriptive contrast supports distinguishing restriction of the test sample from refitting with a different development sample. The stricter split simultaneously removed related examples and reduced training and validation size. The size-matched analysis separated two comparisons on a common test cohort. At equal training size, the controls that admitted structural relatives gave a larger mean shift than adding 17 chains to the mixed training pool. The fixed-size interval crossed zero across test components despite consistently higher full-fusion AP across the observed training draws. Those results are compatible because the empirical training-draw range and test-component interval describe different sources of variation. The nested comparison held the fraction of test-linked training chains approximately constant, so larger sets could add test relatives in absolute terms. The 55-chain filtered fit is a single reference cohort, and the study cannot attribute its result uniquely to structural proximity or extrapolate the size effect to a larger fully filtered training set. CATH coverage remains partial for some retained chains, and cross-domain similarity outside the adopted thresholds can still go undetected. An independently curated structural holdout would provide a stronger test of transfer.
 
 The UniSave audit likewise distinguishes historical sequence availability from confirmed model exposure. Coverage of the historical human sequences was high, making pretraining novelty an unsupported interpretation of the ESM-2 result. The benchmark evaluates transfer of a frozen representation to residue annotations. Demonstrating generalization to sequences outside ESM-2’s training distribution would require an exact training membership record or a separately justified temporal and homology exclusion design.
 
@@ -159,11 +186,11 @@ The BACE1 comparison illustrates good residue mapping practice and provides a bo
 
 # Conclusion
 
-The original human CryptoBench analysis found a 0.097 AP gain for full fusion over static geometry. The stricter structural refit found a 0.006 AP gain with a component-bootstrap interval spanning zero. The rerun therefore provides limited evidence of an advantage from full fusion under the stricter screening rules. Historical sequence evidence leaves possible ESM-2 pretraining exposure unresolved.
+The original human CryptoBench analysis found a 0.097 AP gain for full fusion over static geometry. The stricter structural refit found a 0.006 AP gain with a component-bootstrap interval spanning zero. The matched controls showed a larger point shift at fixed size than from adding 17 chains within the mixed pool, with substantial uncertainty for the fixed-size contrast. The results remain conditional on this retrospective benchmark, and ESM-2 checkpoint membership remains unresolved.
 
 # Declarations
 
-**Data and code availability.** CryptoBench is archived in OSF and the experimental structures are available through the Protein Data Bank. PocketShift AI provides executed notebooks, input manifests, frozen predictions, per-protein AP, the retrospective audit, and the stricter holdout artifacts. [1, 16–20]
+**Data and code availability.** CryptoBench is archived in OSF and the experimental structures are available through the Protein Data Bank. PocketShift AI provides executed notebooks, input manifests, frozen predictions, per-protein AP, the retrospective audit, the stricter holdout artifacts, and per-chain AP for all training-size controls. [1, 16–21]
 
 **Ethics and scope.** The project used public molecular structures, protein sequences, and annotations. It involved no participant recruitment, patient records, or new wet-lab experiments.
 
@@ -193,3 +220,4 @@ The original human CryptoBench analysis found a 0.097 AP gain for full fusion ov
 18. PocketShift AI. Retrospective structural and historical-sequence overlap audit. [Audit](../results/overlap/README.md) · [Summary](../results/overlap/overlap_summary.json)
 19. PocketShift AI. Exploratory BACE1 structural pilot. [Structural summary](../results/pilot/bace1_summary.json) · [Source displacement table](../results/pilot/bace1_residue_displacement.csv)
 20. PocketShift AI. Stricter structural holdout. [Split specification](../protocols/structural_holdout.md) · [Results and frozen artifacts](../results/strict_holdout/README.md)
+21. PocketShift AI. Repeated size-matched controls. [Specification](../protocols/size_matched_controls.md) · [Results](../results/size_controls/README.md) · [Membership and fold budgets](../results/size_controls/membership_plan.json)

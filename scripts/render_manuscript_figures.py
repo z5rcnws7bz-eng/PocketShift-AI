@@ -34,7 +34,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def workflow(study, benchmark, strict):
+def workflow(study, benchmark, strict, controls):
     counts = study["candidate_chains"]
     fig, ax = plt.subplots(figsize=(8.7, 5.3), layout="constrained")
     ax.set(xlim=(0, 12), ylim=(0, 7.4))
@@ -71,8 +71,8 @@ def workflow(study, benchmark, strict):
     retained = strict["retained_chains"]
     box(0.8, 0.14, 4.6, "Sequence-screened experiment",
         f"{counts['test']} original test chains · frozen scores")
-    box(6.6, 0.14, 4.6, "Structural-holdout rerun",
-        f"{retained['train']} train · {retained['validation']} validation · {retained['test']} test")
+    box(6.6, 0.14, 4.6, "Structural holdout and controls",
+        f"{retained['test']} test chains · {controls['repeated_pairs']} paired size controls")
     arrow(5.97, 1.91, 3.1, 1.17)
     arrow(6.03, 1.91, 8.9, 1.17)
     save(fig, "study_design")
@@ -280,6 +280,67 @@ def strict_holdout(original, result, split, comparison):
     save(fig, "strict_holdout")
 
 
+def size_controls(summary, fits, membership):
+    fig, panels = plt.subplots(2, 2, figsize=(10.1, 7.45), layout="constrained")
+    n = summary["repeated_pairs"]
+    noise = np.random.default_rng(17)
+
+    def style(ax, title):
+        ax.set_title(title, loc="left", weight="bold", color=INK, fontsize=11)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(color="#E5EBED", linewidth=0.6)
+        ax.set_axisbelow(True)
+
+    for ax, label, model, title, axis in (
+        (panels[0, 0], "A", "full", "Full-fusion AP", "Macro per-protein AP"),
+        (panels[0, 1], "B", "full_minus_static", "Fusion gain over static geometry", "Macro AP difference"),
+    ):
+        style(ax, f"{label}   {title}")
+        for j, arm in enumerate(("small", "large"), 1):
+            points = [fits[f"{arm}_{i:03d}"][model] for i in range(1, n + 1)]
+            jitter = noise.uniform(-.14, .14, n)
+            ax.scatter(j + jitter, points, s=11, color=BLUE, alpha=.33)
+            ax.scatter(j, np.mean(points), s=43, marker="D", color=BLUE, zorder=3)
+        ax.scatter(0, summary["strict"][model], s=46, marker="D", color=TEAL, zorder=4)
+        ax.scatter(3, summary["full_pool"][model], s=46, marker="D", color=ORANGE, zorder=4)
+        ax.set_xticks(range(4), ("Filtered\n55", "Matched\n55", "Nested\n72", "Full pool\n88"), fontsize=9)
+        ax.set(xlim=(-.36, 3.36), ylabel=axis, xlabel="Training arm and chain count")
+
+    ax = panels[1, 0]
+    style(ax, "C   Paired AP contrasts")
+    ax.axvline(0, color="#728994", linestyle="--", linewidth=1)
+    for i, model in enumerate(("full", "static_geometry", "full_minus_static")):
+        for offset, (name, color, label) in enumerate((
+            ("matched_55_minus_strict_55", BLUE, "Matched 55 − filtered 55"),
+            ("nested_72_minus_matched_55", ORANGE, "Nested 72 − matched 55"),
+        )):
+            row = summary["paired_effects"][model][name]
+            y = i + (offset - .5) * .32
+            low, high = row["ci_95"]
+            ax.hlines(y, low, high, color=color, linewidth=1.7)
+            ax.plot([low, high], [y, y], color=color, marker="|", linestyle="none")
+            ax.scatter(row["difference"], y, color=color, label=label if i == 0 else None, zorder=3)
+    ax.set_yticks([0, 1, 2], ("Full fusion", "Static geometry", "Fusion gain"), fontsize=9)
+    ax.set(xlim=(-.055, .175), ylim=(2.84, -.65), xlabel="AP difference (95% test-component interval)")
+    ax.legend(frameon=False, fontsize=8, loc="lower right")
+
+    ax = panels[1, 1]
+    style(ax, "D   Test-linked training fraction")
+    pairs = np.array([
+        [draw[arm]["linked_training_chains"] / len(draw[arm]["train_keys"]) for arm in ("small", "large")]
+        for draw in membership["draws"]
+    ])
+    lo, hi = .27, .42
+    line = np.array([lo, hi])
+    tolerance = membership["config"]["linked_fraction_tolerance"]
+    ax.fill_between(line, line - tolerance, line + tolerance, color="#E9F1F1", label="Matching tolerance")
+    ax.plot(line, line, color="#728994", linestyle="--", linewidth=1)
+    ax.scatter(*pairs.T, color=BLUE, alpha=.42, s=23, label="Paired draw")
+    ax.set(xlim=(lo, hi), ylim=(lo, hi), xlabel="55-chain control", ylabel="72-chain extension")
+    ax.legend(frameon=False, fontsize=8, loc="upper left")
+    save(fig, "size_matched_controls")
+
+
 def bace1():
     path = ROOT / "results/pilot/bace1_residue_displacement.csv"
     summary = read_json(ROOT / "results/pilot/bace1_summary.json")
@@ -321,7 +382,11 @@ def main():
     strict = ROOT / "results/strict_holdout"
     split = read_json(strict / "split_summary.json")
     original = read_json(study / "heldout_metrics.json")
-    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split)
+    controls = ROOT / "results/size_controls"
+    control_summary = read_json(controls / "summary.json")
+    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split, control_summary)
+    size_controls(control_summary, read_json(controls / "per_fit_macro_ap.json"),
+                  read_json(controls / "membership_plan.json"))
     strict_holdout(original, read_json(strict / "heldout_metrics.json"), split,
                    read_json(strict / "matched_test_comparison.json"))
     overlap_figure(overlap)
