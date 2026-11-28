@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the underlying data sources."
+title: "PocketShift AI"
+type: software
+authors:
+  - name: "Qevora Research"
+version: 0.1.0
+date-released: 2026-11-28
+repository-code: "https://github.com/z5rcnws7bz-eng/PocketShift-AI"
+license: MIT

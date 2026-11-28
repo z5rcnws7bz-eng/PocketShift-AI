@@ -1,0 +1,6 @@
+date,source,query_or_basis,scope,outcome
+2026-11-28,Crossref,Exact DOI lookups from brief and citation follow-up,12 identified items,12 DOI metadata records retrieved
+2026-11-28,PubMed and PubMed Central,Exact titles and accessions from brief,Seed verification,Checked metadata and record types for selected articles and preprint
+2026-11-28,Publisher sites,CryptoBench PocketMiner P2Rank Agora and Seq2Pocket,Primary-source follow-up,Verified benchmark and method context and publication venues
+2026-11-28,Europe PMC,Exact first-pass identifier API requests,Metadata lookup,API requests returned HTTP 404 and Crossref lookup was used
+2026-11-28,Web search,CryptoBench benchmark and cryptic pocket prediction related methods,Non-exhaustive novelty scan,Identified Seq2Pocket for citation and follow-up

@@ -1,0 +1,40 @@
+{
+  "files": {
+    "cryptobench/README.md": {
+      "bytes": 2971,
+      "license": "MIT (OSF project metadata)",
+      "project": "https://doi.org/10.17605/OSF.IO/PZ4A9",
+      "sha256": "a6448854a33bdcfea9326c6ed092951f4c579e2b161638f845189d824e7476de",
+      "url": "https://osf.io/download/x9dce/"
+    },
+    "cryptobench/dataset.json": {
+      "bytes": 8386019,
+      "license": "MIT (OSF project metadata)",
+      "project": "https://doi.org/10.17605/OSF.IO/PZ4A9",
+      "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c",
+      "url": "https://osf.io/download/ta2ju/"
+    },
+    "cryptobench/folds.json": {
+      "bytes": 17826,
+      "license": "MIT (OSF project metadata)",
+      "project": "https://doi.org/10.17605/OSF.IO/PZ4A9",
+      "sha256": "ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d",
+      "url": "https://osf.io/download/5s93p/"
+    },
+    "rcsb/3TPJ.cif": {
+      "bytes": 414230,
+      "license": "CC0-1.0 (PDB archive coordinate files)",
+      "project": "https://www.rcsb.org/",
+      "sha256": "6d27a1bba363b9c3396067fc1d7a773025f91e3f53a5d29d6bf352f6604734d8",
+      "url": "https://files.rcsb.org/download/3TPJ.cif"
+    },
+    "rcsb/3TPP.cif": {
+      "bytes": 418380,
+      "license": "CC0-1.0 (PDB archive coordinate files)",
+      "project": "https://www.rcsb.org/",
+      "sha256": "893069395a58f8d0094f763469f423ed946873a920d4a5e0e2d5b8f89a1c923c",
+      "url": "https://files.rcsb.org/download/3TPP.cif"
+    }
+  },
+  "verified_on": "2026-11-28"
+}

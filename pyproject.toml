@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pocketshift-ai"
+version = "0.1.0"
+description = "Reproducible cryptic-pocket benchmark auditing and human BACE1 structure analysis"
+requires-python = ">=3.11,<3.13"
+dependencies = ["biopython==1.85", "numpy==2.2.6", "matplotlib==3.10.3"]
+
+[project.optional-dependencies]
+dev = ["ipykernel==6.29.5", "nbconvert==7.16.6", "pytest==8.4.0"]
+
+[project.scripts]
+pocketshift = "pocketshift.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

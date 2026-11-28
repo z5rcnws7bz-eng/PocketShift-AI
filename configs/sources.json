@@ -1,0 +1,34 @@
+{
+  "cryptobench": {
+    "project": "https://doi.org/10.17605/OSF.IO/PZ4A9",
+    "license": "MIT (OSF project metadata)",
+    "files": {
+      "dataset.json": {
+        "url": "https://osf.io/download/ta2ju/",
+        "sha256": "79519369a1d32b63efd86b907013cacb5e02a68e4d711cdde20a23cdfe16ba7c"
+      },
+      "folds.json": {
+        "url": "https://osf.io/download/5s93p/",
+        "sha256": "ced97a50b55504007216165167a1b3995312434ee50f7f93f8728fca3c6ac67d"
+      },
+      "README.md": {
+        "url": "https://osf.io/download/x9dce/",
+        "sha256": "a6448854a33bdcfea9326c6ed092951f4c579e2b161638f845189d824e7476de"
+      }
+    }
+  },
+  "rcsb": {
+    "project": "https://www.rcsb.org/",
+    "license": "CC0-1.0 (PDB archive coordinate files)",
+    "files": {
+      "3TPJ.cif": {
+        "url": "https://files.rcsb.org/download/3TPJ.cif",
+        "sha256": "6d27a1bba363b9c3396067fc1d7a773025f91e3f53a5d29d6bf352f6604734d8"
+      },
+      "3TPP.cif": {
+        "url": "https://files.rcsb.org/download/3TPP.cif",
+        "sha256": "893069395a58f8d0094f763469f423ed946873a920d4a5e0e2d5b8f89a1c923c"
+      }
+    }
+  }
+}

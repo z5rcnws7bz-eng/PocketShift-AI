@@ -1,0 +1,11 @@
+{
+  "machine": "arm64",
+  "packages": {
+    "biopython": "1.85",
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pocketshift-ai": "0.1.0"
+  },
+  "python": "3.11.17",
+  "system": "Darwin"
+}

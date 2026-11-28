@@ -1,0 +1,9 @@
+name: pocketshift
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - make
+  - pip
+  - pip:
+      - -e .[dev]

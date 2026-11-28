@@ -1,0 +1,75 @@
+{
+  "apo_structures": 1107,
+  "bace1_uniprot_present_in": [
+    "train-0"
+  ],
+  "case_3tpj_in_official_apo_partition": null,
+  "cross_partition_apo_holo_author_chain_overlap": {},
+  "cross_partition_apo_holo_role_overlap": {
+    "8oqp": {
+      "apo_fold": "train-1",
+      "holo_folds": [
+        "test"
+      ]
+    }
+  },
+  "cross_partition_holo_author_chains": {},
+  "cross_partition_holo_pdb_ids": {
+    "2fzc": [
+      "test",
+      "train-1"
+    ],
+    "2fzg": [
+      "test",
+      "train-1"
+    ],
+    "4f04": [
+      "test",
+      "train-1"
+    ],
+    "5qya": [
+      "test",
+      "train-0"
+    ],
+    "6a5y": [
+      "train-1",
+      "train-3"
+    ],
+    "7fo6": [
+      "test",
+      "train-0"
+    ]
+  },
+  "cross_partition_uniprot_ids": {},
+  "held_out_residue_labels_evaluated": false,
+  "partitions": {
+    "test": {
+      "apo_chains": 231,
+      "apo_structures": 222,
+      "pair_rows": 1100
+    },
+    "train-0": {
+      "apo_chains": 223,
+      "apo_structures": 219,
+      "pair_rows": 1233
+    },
+    "train-1": {
+      "apo_chains": 228,
+      "apo_structures": 222,
+      "pair_rows": 1327
+    },
+    "train-2": {
+      "apo_chains": 226,
+      "apo_structures": 222,
+      "pair_rows": 1112
+    },
+    "train-3": {
+      "apo_chains": 228,
+      "apo_structures": 222,
+      "pair_rows": 721
+    }
+  },
+  "sequence_and_structure_family_independence_checked": false,
+  "unique_holo_structures": 3899,
+  "unique_uniprot_ids": 1110
+}
