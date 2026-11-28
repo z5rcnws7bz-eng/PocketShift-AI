@@ -26,6 +26,11 @@ structural comparison of two deposited human BACE1 structures.
   **0.239** for static geometry. The paired gain was **0.006 AP** (95%
   component-bootstrap interval **−0.044 to 0.064**). This retrospective
   rerun retained 34 original test chains. [Stricter holdout](results/strict_holdout/README.md)
+- **Expanded screened training pool.** Adding 12 structurally screened
+  human chains grew the training pool to 67. On the same 34 test chains,
+  the 64-chain controls gained **0.0068 AP** over their nested 55-chain
+  controls. The full pool and the original 55-chain fit both rounded
+  to **0.245 AP**. [Expanded pool and control results](results/expanded_controls/README.md)
 - **Repeated size-matched controls.** On the same 34 test chains, full
   fusion averaged **0.296 AP** in 64 matched 55-chain controls, versus
   **0.245** for the filtered 55-chain fit. Nested 72-chain controls

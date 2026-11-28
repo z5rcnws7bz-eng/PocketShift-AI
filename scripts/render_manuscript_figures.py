@@ -34,7 +34,7 @@ def save(fig, name):
     plt.close(fig)
 
 
-def workflow(study, benchmark, strict, controls):
+def workflow(study, benchmark, strict, expanded):
     counts = study["candidate_chains"]
     fig, ax = plt.subplots(figsize=(8.7, 5.3), layout="constrained")
     ax.set(xlim=(0, 12), ylim=(0, 7.4))
@@ -72,7 +72,7 @@ def workflow(study, benchmark, strict, controls):
     box(0.8, 0.14, 4.6, "Sequence-screened experiment",
         f"{counts['test']} original test chains · frozen scores")
     box(6.6, 0.14, 4.6, "Structural holdout and controls",
-        f"{retained['test']} test chains · {controls['repeated_pairs']} paired size controls")
+        f"{expanded['retained_chains']['train']} screened training chains · {retained['test']} fixed test chains")
     arrow(5.97, 1.91, 3.1, 1.17)
     arrow(6.03, 1.91, 8.9, 1.17)
     save(fig, "study_design")
@@ -341,6 +341,68 @@ def size_controls(summary, fits, membership):
     save(fig, "size_matched_controls")
 
 
+def expanded_pool_figure(screen, summary, fits):
+    fig, panels = plt.subplots(2, 2, figsize=(9.7, 7.1), layout="constrained")
+    repeats = summary["repeated_pairs"]
+    positions = ("original_filtered", "small", "large", "full_pool")
+    sizes = summary["training_chains"]
+    names = ("Original", "Expanded", "Nested", "Full pool")
+    noise = np.random.default_rng(17)
+
+    def style(ax, title):
+        ax.set_title(title, loc="left", weight="bold", color=INK, fontsize=11)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(color="#E5EBED", linewidth=0.6)
+        ax.set_axisbelow(True)
+
+    ax = panels[0, 0]
+    style(ax, "A   Additional training entries")
+    values = [screen["candidate_apo_entries"], screen["cath_eligible_representatives"],
+              len(screen["added_train_chains"])]
+    labels = ["Candidate apo entries", "Coverage and label checks", "Retained after screening"]
+    y = np.arange(len(values))
+    ax.barh(y, values, color=["#AABBC2", "#74A3AE", BLUE], height=.50)
+    for i, value in enumerate(values):
+        ax.text(value + .5, i, str(value), fontsize=9, va="center")
+    ax.set_yticks(y, labels, fontsize=9)
+    ax.invert_yaxis()
+    ax.set(xlim=(0, 31), xlabel="Apo entries")
+
+    for ax, title, model, ylabel in (
+        (panels[0, 1], "B   Full-fusion AP on 34 fixed chains", "full", "Macro per-protein AP"),
+        (panels[1, 1], "D   Fusion gain over static geometry", "full_minus_static", "Macro AP difference"),
+    ):
+        style(ax, title)
+        for i, arm in enumerate(positions):
+            if arm in ("small", "large"):
+                values = [fits[f"{arm}_{j:03d}"][model] for j in range(1, repeats + 1)]
+                ax.scatter(i + noise.uniform(-.14, .14, repeats), values, color=BLUE, alpha=.30, s=11)
+                value = np.mean(values)
+                color = BLUE
+            else:
+                value = summary[arm][model]
+                color = TEAL if arm == "original_filtered" else ORANGE
+            ax.scatter(i, value, marker="D", color=color, s=42, zorder=4)
+        ax.set_xticks(range(4), [f"{label}\n{sizes[arm]}" for label, arm in zip(names, positions, strict=True)], fontsize=9)
+        ax.set(xlim=(-.35, 3.35), ylabel=ylabel, xlabel="Training arm and chain count")
+
+    ax = panels[1, 0]
+    style(ax, "C   Paired full-fusion AP contrasts")
+    ax.axvline(0, color="#728994", linestyle="--", linewidth=1)
+    for y, (key, color) in enumerate((
+        ("expanded_55_minus_original_55", TEAL), ("nested_64_minus_expanded_55", BLUE)
+    )):
+        row = summary["paired_effects"]["full"][key]
+        left, right = row["ci_95"]
+        ax.hlines(y, left, right, color=color, linewidth=2)
+        ax.plot([left, right], [y, y], marker="|", linestyle="none", color=color)
+        ax.scatter(row["difference"], y, color=color, zorder=3)
+    ax.set_yticks([0, 1], ["Expanded 55 − original 55", "Nested 64 − expanded 55"], fontsize=9)
+    ax.set(ylim=(1.60, -.60), xlim=(-.022, .018), xticks=[-.02, -.01, 0, .01],
+           xlabel="AP difference (95% test-component interval)")
+    save(fig, "expanded_pool_controls")
+
+
 def bace1():
     path = ROOT / "results/pilot/bace1_residue_displacement.csv"
     summary = read_json(ROOT / "results/pilot/bace1_summary.json")
@@ -384,7 +446,11 @@ def main():
     original = read_json(study / "heldout_metrics.json")
     controls = ROOT / "results/size_controls"
     control_summary = read_json(controls / "summary.json")
-    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split, control_summary)
+    expanded = ROOT / "results/expanded_controls"
+    expanded_screen = read_json(expanded / "screening_summary.json")
+    workflow(read_json(study / "cohort_summary.json"), read_json(study / "family_audit.json"), split, expanded_screen)
+    expanded_pool_figure(expanded_screen, read_json(expanded / "summary.json"),
+                         read_json(expanded / "per_fit_macro_ap.json"))
     size_controls(control_summary, read_json(controls / "per_fit_macro_ap.json"),
                   read_json(controls / "membership_plan.json"))
     strict_holdout(original, read_json(strict / "heldout_metrics.json"), split,

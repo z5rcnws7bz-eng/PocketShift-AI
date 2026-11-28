@@ -121,15 +121,17 @@ def make_plan(config):
     }
 
 
-def prepare_workers(plan):
-    global data, labels, study_config
+def prepare_workers(plan, feature_root=ROOT, workspace=WORK):
+    global data, labels, study_config, score_workspace
+    score_workspace = workspace
     planned = set(plan["full_pool"]["train_keys"] + plan["validation_keys"] + plan["test_keys"])
     data = {row["key"]: (row, features)
-            for row, features in load_features(ROOT, {"train", "validation", "test"}) if row["key"] in planned}
+            for row, features in load_features(feature_root, {"train", "validation", "test"}) if row["key"] in planned}
     if set(data) != planned:
         raise ValueError("Run the original notebooks to regenerate the frozen apo feature cache")
-    path = ROOT / "build/study/development_labels.npz"
-    if digest(path) != plan["original_development_labels_sha256"]:
+    path = feature_root / "build/study/development_labels.npz"
+    expected = plan.get("development_labels_sha256") or plan["original_development_labels_sha256"]
+    if digest(path) != expected:
         raise ValueError("Original development labels do not match their lock")
     with np.load(path) as vectors:
         labels = {key: vectors[key] for key in plan["full_pool"]["train_keys"] + plan["validation_keys"]}
@@ -147,7 +149,7 @@ def fit_arm(job):
         return json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False).encode("ascii")
 
     archive = serialize(scores)
-    path = WORK / "frozen_scores" / f"{name}.json.gz"
+    path = score_workspace / "frozen_scores" / f"{name}.json.gz"
     path.write_bytes(gzip.compress(archive, compresslevel=3, mtime=0))
     return name, {
         "models_sha256": sha(serialize(models)),
@@ -157,8 +159,8 @@ def fit_arm(job):
     }
 
 
-def arm_evaluation(name, lock, test_keys, truth, author_residues):
-    raw = gzip.decompress((WORK / "frozen_scores" / f"{name}.json.gz").read_bytes())
+def arm_evaluation(name, lock, test_keys, truth, author_residues, workspace=WORK):
+    raw = gzip.decompress((workspace / "frozen_scores" / f"{name}.json.gz").read_bytes())
     if sha(raw) != lock[name]["test_scores_sha256"]:
         raise ValueError(f"Frozen control scores changed: {name}")
     scores = json.loads(raw)

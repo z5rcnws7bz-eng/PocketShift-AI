@@ -1,0 +1,67 @@
+{
+  "added_train_chains": [
+    "1D7K:B",
+    "1G1O:D",
+    "1JLH:A",
+    "1ZN9:A",
+    "2QLR:A",
+    "2RMB:E",
+    "3B4V:F",
+    "3BGL:D",
+    "4MQJ:A",
+    "5BSI:A",
+    "6BKX:B",
+    "6HGD:A"
+  ],
+  "additional_alignments": 2968,
+  "additional_structural_pairs_sha256": "827a035e6f2ca9119eee80169036e68fa5a0414424654b332a6eabe3cd1bb196",
+  "attrition": {
+    "test": {
+      "retained": 34
+    },
+    "train": {
+      "component_reserved_for_test": 36,
+      "component_reserved_for_validation": 17,
+      "retained": 67
+    },
+    "validation": {
+      "component_reserved_for_test": 19,
+      "retained": 21
+    }
+  },
+  "bridging_new_chains_removed": [],
+  "candidate_apo_entries": 27,
+  "candidate_chains": 54,
+  "cath_eligible_representatives": 16,
+  "config_sha256": "52054249521a0678942ef23ca42cfc357c7e79272df3b5abfb70623e2277c1dc",
+  "cross_partition_checks": {
+    "high_tm": 0,
+    "pairs_checked": 4399,
+    "shared_cath": 0,
+    "shared_sequence": 0
+  },
+  "eligible_chains": 194,
+  "eligible_components": 93,
+  "eligible_pairs": 18721,
+  "high_similarity_pairs": 488,
+  "label_eligible_representatives": 16,
+  "original_chains": {
+    "test": 34,
+    "train": 120,
+    "validation": 40
+  },
+  "original_cohort_sha256": "ff12db8ad02a692a6b6b0aae266cba31cd5b473bcdbace978e44c37b5382caf4",
+  "original_train_chains_removed": [],
+  "original_train_chains_retained": 55,
+  "previous_strict_cohort_sha256": "37f75f80e7fbef257c79c1b646b787186359bc9827a0336db3824a9c1f3ebdca",
+  "retained_chains": {
+    "test": 34,
+    "train": 67,
+    "validation": 21
+  },
+  "retained_components": {
+    "test": 28,
+    "train": 49,
+    "validation": 16
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "candidate_source_folds": ["train-0", "train-1", "train-2", "train-3"],
+  "seed": 20261130,
+  "replicates": 64,
+  "small_training_chains": 55,
+  "mean_observed_residue_tolerance_fraction": 0.05,
+  "maximum_attempts": 250000
+}

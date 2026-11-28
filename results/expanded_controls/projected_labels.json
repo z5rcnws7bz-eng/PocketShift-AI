@@ -1,0 +1,82 @@
+{
+  "1D7K:B": {
+    "annotated_positives": 19,
+    "matched_positives": 19,
+    "observed": 407
+  },
+  "1G1O:D": {
+    "annotated_positives": 27,
+    "matched_positives": 27,
+    "observed": 116
+  },
+  "1JLH:A": {
+    "annotated_positives": 17,
+    "matched_positives": 17,
+    "observed": 556
+  },
+  "1ZN9:A": {
+    "annotated_positives": 17,
+    "matched_positives": 17,
+    "observed": 179
+  },
+  "2AQZ:B": {
+    "annotated_positives": 3,
+    "matched_positives": 3,
+    "observed": 141
+  },
+  "2QLR:A": {
+    "annotated_positives": 35,
+    "matched_positives": 35,
+    "observed": 425
+  },
+  "2RMB:E": {
+    "annotated_positives": 3,
+    "matched_positives": 3,
+    "observed": 165
+  },
+  "3B4V:F": {
+    "annotated_positives": 2,
+    "matched_positives": 2,
+    "observed": 114
+  },
+  "3BGL:D": {
+    "annotated_positives": 9,
+    "matched_positives": 9,
+    "observed": 410
+  },
+  "3RPP:B": {
+    "annotated_positives": 21,
+    "matched_positives": 21,
+    "observed": 217
+  },
+  "3ZGC:A": {
+    "annotated_positives": 19,
+    "matched_positives": 19,
+    "observed": 285
+  },
+  "4MQJ:A": {
+    "annotated_positives": 19,
+    "matched_positives": 19,
+    "observed": 141
+  },
+  "5BSI:A": {
+    "annotated_positives": 4,
+    "matched_positives": 4,
+    "observed": 114
+  },
+  "6BKX:B": {
+    "annotated_positives": 26,
+    "matched_positives": 26,
+    "observed": 416
+  },
+  "6G0S:B": {
+    "annotated_positives": 25,
+    "matched_positives": 25,
+    "observed": 125
+  },
+  "6HGD:A": {
+    "annotated_positives": 12,
+    "matched_positives": 12,
+    "observed": 336
+  }
+}

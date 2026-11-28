@@ -1,0 +1,110 @@
+{
+  "1D7K": {
+    "sha256": "ad39c257b7e4dc3bc50614bd9972323867779e3837b5f2933fed8d58bd7a2c82",
+    "url": "https://files.rcsb.org/download/1D7K.cif.gz"
+  },
+  "1G1O": {
+    "sha256": "acffe0cd6bae1e83949fd19918c0f57a6d8ccc9cea068c55983f4cf4de5459f3",
+    "url": "https://files.rcsb.org/download/1G1O.cif.gz"
+  },
+  "1JLH": {
+    "sha256": "31ea87d7f468e3ee0e9cabe9fd4cd02883640d52962d41285c910d0fd5772b3e",
+    "url": "https://files.rcsb.org/download/1JLH.cif.gz"
+  },
+  "1ZN9": {
+    "sha256": "6526fca1ac9c6e3a3f700015d20f6b98bd121e7e9ddd2e21261b373181494af7",
+    "url": "https://files.rcsb.org/download/1ZN9.cif.gz"
+  },
+  "2AQZ": {
+    "sha256": "3263db3fad0bd1a3da8fe7e6cfa2763a9f4d8821a3be4290edb15ee332d675e8",
+    "url": "https://files.rcsb.org/download/2AQZ.cif.gz"
+  },
+  "2QLR": {
+    "sha256": "76b7195d50772f3a9abbbc5a9c8cefc1b2a7777c4bb8313926c2aa7d05af5b98",
+    "url": "https://files.rcsb.org/download/2QLR.cif.gz"
+  },
+  "2RMB": {
+    "sha256": "5fc54b1e97d69866dbdb24cf83f18934095a5efb843c399c94e11f3300ce83bc",
+    "url": "https://files.rcsb.org/download/2RMB.cif.gz"
+  },
+  "3B4V": {
+    "sha256": "2574cffa0c04ccba9617459f74cbd012ee452479c44e8e73cadf2efe8ea7a63d",
+    "url": "https://files.rcsb.org/download/3B4V.cif.gz"
+  },
+  "3BGL": {
+    "sha256": "9f7e844e104a03f83a14fbc736d746e3620ed2aaffcf7c7d5507895adca5e043",
+    "url": "https://files.rcsb.org/download/3BGL.cif.gz"
+  },
+  "3RPP": {
+    "sha256": "e93f4b55421aaaa16d338fc40ccc492fbaa02b8db77d340d93a4d3a4e60ef543",
+    "url": "https://files.rcsb.org/download/3RPP.cif.gz"
+  },
+  "3ZGC": {
+    "sha256": "08b3b7c682a275794f965368e5840a4a61882c68c2ad6c33be8be23389eb69e9",
+    "url": "https://files.rcsb.org/download/3ZGC.cif.gz"
+  },
+  "4MQJ": {
+    "sha256": "fc357dbce7e004a73c637d540c63a7d5f7e8a5ba6a252914c86544360de74f77",
+    "url": "https://files.rcsb.org/download/4MQJ.cif.gz"
+  },
+  "5BSI": {
+    "sha256": "15b4e453f0527e117f8e1cd89b4f3b74a5a85f97b31a4f702f4bccbdeccba06e",
+    "url": "https://files.rcsb.org/download/5BSI.cif.gz"
+  },
+  "5U9M": {
+    "sha256": "35fbb24fa9266b3b38eeb16e8c9169b8e0af8a566b8b6f5cb736196c97bcae6e",
+    "url": "https://files.rcsb.org/download/5U9M.cif.gz"
+  },
+  "6BKX": {
+    "sha256": "44798e500145c7aa93e96532b223d686d5df42afadb791419b6269231dd071c0",
+    "url": "https://files.rcsb.org/download/6BKX.cif.gz"
+  },
+  "6G0S": {
+    "sha256": "aea8c0977c282478102d80d816b088dfd9ad3450955662c4afcd7a2c633628be",
+    "url": "https://files.rcsb.org/download/6G0S.cif.gz"
+  },
+  "6HGD": {
+    "sha256": "73b5a5513a63b1dddb46db008ffb341ec7324f136a9969a725c46e665f2b5644",
+    "url": "https://files.rcsb.org/download/6HGD.cif.gz"
+  },
+  "6PXO": {
+    "sha256": "9753373eba3021bc7816c6cf7ebcde564c42b96e4f7c9085c0349e8a5d99f970",
+    "url": "https://files.rcsb.org/download/6PXO.cif.gz"
+  },
+  "6XXH": {
+    "sha256": "0bc26c29bd3858595d6d58785dbc8cb6324e969753f621206d71906eff98c404",
+    "url": "https://files.rcsb.org/download/6XXH.cif.gz"
+  },
+  "6Z2H": {
+    "sha256": "38160404a059365cf99022a7128edaeff6f571e08084b2f5da5d9aa80e7d218d",
+    "url": "https://files.rcsb.org/download/6Z2H.cif.gz"
+  },
+  "6Z89": {
+    "sha256": "b3a561e6958a5e2d1933ca3ea43808357852fc8cd186241e12459d1eef402fa0",
+    "url": "https://files.rcsb.org/download/6Z89.cif.gz"
+  },
+  "7EP1": {
+    "sha256": "61130abe2f62cd174dca807d178195f6dba3803bf6327aa5dc6a7da414dc2581",
+    "url": "https://files.rcsb.org/download/7EP1.cif.gz"
+  },
+  "7UCV": {
+    "sha256": "e08f4c56ff440f1dc00c580947aa9a4d78e57b8452aa51fa33e8c012c372148b",
+    "url": "https://files.rcsb.org/download/7UCV.cif.gz"
+  },
+  "7Y4C": {
+    "sha256": "c4c0317c29a7104142261c1e29d6c9c7f3491e5bdc3011a4e1f3e1e38a4fe1a9",
+    "url": "https://files.rcsb.org/download/7Y4C.cif.gz"
+  },
+  "7YYE": {
+    "sha256": "478faf44b722dcca0d9802d3b9d9993df0509c9a35e28bd009fefd38391a084e",
+    "url": "https://files.rcsb.org/download/7YYE.cif.gz"
+  },
+  "7ZZO": {
+    "sha256": "b018c0d3e4acf2598a1ab3d05793d1a1193b02243bcae4e65c9a4495df0bd466",
+    "url": "https://files.rcsb.org/download/7ZZO.cif.gz"
+  },
+  "8H6P": {
+    "sha256": "f3352a5d9dc006d43d2d3a1f77d43329c3134a1cea6a797b33a016aa0a8890e0",
+    "url": "https://files.rcsb.org/download/8H6P.cif.gz"
+  }
+}
